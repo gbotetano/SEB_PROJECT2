@@ -1,0 +1,13 @@
+model,n_params,MACs_per_input_day,train_s_per_run_median,inference_s_per_glacier_year,device
+"ML1 (LSTM, glacier-wide T and P)",4641,1588512.0,15.473722219467163,0.024187007357657758,"CPU, 1 core"
+"ML2 (dense, Bolibar features)",1377,1312.0,0.166795015335083,3.5048956781621345e-05,"CPU, 1 core"
+ML1 multi-glacier (LOGO),6561,2289312.0,15.11295998096466,,"GPU (H100), 70 runs in 20 min"
+"ForcingNet (hourly, per glacier)",5892,135168.0,5.350544333457947,,GPU (H100)
+DD,2,,,,CPU grid search (401 x 361)
+PDD,3,,,,CPU grid search (13 x 16 x 21)
+Oerlemans annual (main),9,,,0.008085431754105062,"CPU, LHS 2000 sets x 10 starts"
+Oerlemans albedo_free / LUPI L2 / L2_annual,9,,,0.008085431754105062,"CPU, LHS 4000 sets x 10 starts"
+LUPI L1,9,,,0.008085431754105062,"CPU, LHS 2000 sets x 10 starts"
+"COSIPY teacher (HRU, 1 worker)",9 calibrated (of the constants),,,,"CPU, 1 core"
+"COSIPY teacher (AWS point, 1 worker)",,,,,"CPU, 1 core"
+"TropSEB (HRU, 500 m column)",11 LHS (10 free in gate ii),,,,GPU H100 / CPU

@@ -1,0 +1,67 @@
+model,glacier,resource,seconds_per_glacier_year,n,source,note
+COSIPY HRU (one member),ZON,"CPU, 1 core(s) (dask workers x threads)",115.63925461418793,14,hru_ext_v1/runs_t2*/ZON/m*/cosipy.log,median over logs; core-s per glacier-year; range 109-121
+COSIPY HRU (one member),AG,"CPU, 1 core(s) (dask workers x threads)",149.83612480562755,36,hru_ext_v1/runs_t2*/AG/m*/cosipy.log,median over logs; core-s per glacier-year; range 136-166
+COSIPY HRU (one member),SG,"CPU, 1 core(s) (dask workers x threads)",146.77606333345392,56,hru_ext_v1/runs_t2*/SG/m*/cosipy.log,median over logs; core-s per glacier-year; range 137-162
+COSIPY HRU (one member),YAN,"CPU, 1 core(s) (dask workers x threads)",89.20340079580089,14,hru_ext_v1/runs_t2*/YAN/m*/cosipy.log,median over logs; core-s per glacier-year; range 83-99
+COSIPY HRU (one member),QQG,"CPU, 1 core(s) (dask workers x threads)",63.104310878538314,2,hru_ext_v1/runs_t2*/QQG/m*/cosipy.log,median over logs; core-s per glacier-year; range 61-65
+COSIPY HRU (one member),QIC,"CPU, 1 core(s) (dask workers x threads)",70.04786553145813,22,hru_ext_v1/runs_t2*/QIC/m*/cosipy.log,median over logs; core-s per glacier-year; range 66-77
+COSIPY HRU (one member),ANT,"CPU, 1 core(s) (dask workers x threads)",189.3994588485741,24,hru_ext_v1/runs_t2*/ANT/m*/cosipy.log,median over logs; core-s per glacier-year; range 178-205
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),ZON,"CPU, 1 core(s) (dask workers x threads)",2.7829258917237087,473,benchmark_v8/runs/ZON/*/m*/cosipy.log,median over logs; core-s per glacier-year; range 2-3
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),AG,"CPU, 1 core(s) (dask workers x threads)",4.02544322641446,520,benchmark_v8/runs/AG/*/m*/cosipy.log,median over logs; core-s per glacier-year; range 3-5
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),SG,"CPU, 1 core(s) (dask workers x threads)",8.834850569805724,585,benchmark_v8/runs/SG/*/m*/cosipy.log,median over logs; core-s per glacier-year; range 8-10
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),YAN,CPU,,0,${gia_root}/benchmark_v8/runs/YAN/*/m*/cosipy.log,no log found
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),QQG,"CPU, 1 core(s) (dask workers x threads)",5.87501541892447,585,benchmark_v8/runs/QQG/*/m*/cosipy.log,median over logs; core-s per glacier-year; range 5-6
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),QIC,"CPU, 1 core(s) (dask workers x threads)",3.855213296948648,583,benchmark_v8/runs/QIC/*/m*/cosipy.log,median over logs; core-s per glacier-year; range 3-5
+COSIPY point at the AWS (one member; logs say 'Glacier gridpoints: 1'),ANT,"CPU, 1 core(s) (dask workers x threads)",6.2325176328825815,585,benchmark_v8/runs/ANT/*/m*/cosipy.log,median over logs; core-s per glacier-year; range 5-8
+TropSEB HRU CPU (one member),ZON,"CPU, 1 core",52.63515680278596,120,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_ZON_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU CPU (one member),AG,"CPU, 1 core",75.11264670862391,150,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_AG_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU CPU (one member),SG,"CPU, 1 core",65.85698353475544,150,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_SG_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU CPU (one member),YAN,"CPU, 1 core",47.70786547837021,100,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_YAN_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU CPU (one member),QQG,"CPU, 1 core",30.343432064788285,67,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_QQG_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU CPU (one member),QIC,"CPU, 1 core",37.48884413915793,75,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_QIC_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU CPU (one member),ANT,"CPU, 1 core",105.98202025959222,200,model_v8_dev/m2/seb/pfisica_cpu/logs_hru_ANT_pfisica_*.txt,P fisica blocks; all done in / years / members per block
+TropSEB HRU GPU (600 members at once),ZON,"GPU, 1 H100",778.185976825607,1,model_v8_dev/m2/tropseb/out/hru_Afin/ZON.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+TropSEB HRU GPU (600 members at once),AG,"GPU, 1 H100",949.516252916723,1,model_v8_dev/m2/tropseb/out/hru_Afin/AG.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+TropSEB HRU GPU (600 members at once),SG,"GPU, 1 H100",1455.3642919152328,1,model_v8_dev/m2/tropseb/out/hru_Afin/SG.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+TropSEB HRU GPU (600 members at once),YAN,"GPU, 1 H100",922.7706104942871,1,model_v8_dev/m2/tropseb/out/hru_Afin/YAN.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+TropSEB HRU GPU (600 members at once),QQG,"GPU, 1 H100",1366.5730614151116,1,model_v8_dev/m2/tropseb/out/hru_Afin/QQG.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+TropSEB HRU GPU (600 members at once),QIC,"GPU, 1 H100",1285.4343737467966,1,model_v8_dev/m2/tropseb/out/hru_Afin/QIC.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+TropSEB HRU GPU (600 members at once),ANT,"GPU, 1 H100",1405.8816361661902,1,model_v8_dev/m2/tropseb/out/hru_Afin/ANT.npz,"wall seconds of ONE process with the 7 glaciers together (latency-bound, per glacier-year of this glacier); per member: divide by 600"
+"LSTM (ML1, P0b) training (one seed)",ZON,"CPU, 1 core (AMD EPYC 9334)",3.009619436407224,70,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) training (one seed)",AG,"CPU, 1 core (AMD EPYC 9334)",3.2962185076625374,180,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) training (one seed)",SG,"CPU, 1 core (AMD EPYC 9334)",12.175142266201389,280,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) training (one seed)",YAN,"CPU, 1 core (AMD EPYC 9334)",4.156458881332584,70,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) training (one seed)",QQG,"CPU, 1 core (AMD EPYC 9334)",5.473248119347174,10,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) training (one seed)",QIC,"CPU, 1 core (AMD EPYC 9334)",4.666292801912741,110,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) training (one seed)",ANT,"CPU, 1 core (AMD EPYC 9334)",7.697555128388137,120,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"LSTM (ML1, P0b) inference",ZON (measured),"CPU, 1 thread",0.024187007357657758,1,model_v8_dev/m2/seb/dasc/efficiency.csv,measured on the login node
+"Dense (ML2, P0b) training (one seed)",ZON,"CPU, 1 core (AMD EPYC 9334)",0.033540043886022705,70,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) training (one seed)",AG,"CPU, 1 core (AMD EPYC 9334)",0.032816947286921125,180,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) training (one seed)",SG,"CPU, 1 core (AMD EPYC 9334)",0.14571849201940384,280,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) training (one seed)",YAN,"CPU, 1 core (AMD EPYC 9334)",0.05477653010427927,70,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) training (one seed)",QQG,"CPU, 1 core (AMD EPYC 9334)",0.038020850200681376,10,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) training (one seed)",QIC,"CPU, 1 core (AMD EPYC 9334)",0.04276219677657401,110,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) training (one seed)",ANT,"CPU, 1 core (AMD EPYC 9334)",0.07708196869953224,120,model_v8_dev/m2/seb/ml_student_stop15n/rows (sec),per glacier-year of training data
+"Dense (ML2, P0b) inference",ZON (measured),"CPU, 1 thread",3.5048956781621345e-05,1,model_v8_dev/m2/seb/dasc/efficiency.csv,measured on the login node
+ForcingNet training (one seed),ZON,"GPU, 1 H100",0.8475579625327653,10,model_v8_dev/m2/seb/forcingnet_hist*/<CODE>_seed*_summary.json (seconds),per glacier-year of train data
+ForcingNet training (one seed),AG,"GPU, 1 H100",0.4303459102748837,10,model_v8_dev/m2/seb/forcingnet_hist*/<CODE>_seed*_summary.json (seconds),per glacier-year of train data
+ForcingNet training (one seed),SG,"GPU, 1 H100",1.7672309897440885,10,model_v8_dev/m2/seb/forcingnet_hist*/<CODE>_seed*_summary.json (seconds),per glacier-year of train data
+ForcingNet training (one seed),YAN,"GPU, 1 H100",,0,-,no station (YAN)
+ForcingNet training (one seed),QQG,"GPU, 1 H100",2.7018184692976193,10,model_v8_dev/m2/seb/forcingnet_hist*/<CODE>_seed*_summary.json (seconds),per glacier-year of train data
+ForcingNet training (one seed),QIC,"GPU, 1 H100",2.821590594758103,10,model_v8_dev/m2/seb/forcingnet_hist*/<CODE>_seed*_summary.json (seconds),per glacier-year of train data
+ForcingNet training (one seed),ANT,"GPU, 1 H100",2.210111706470051,10,model_v8_dev/m2/seb/forcingnet_hist*/<CODE>_seed*_summary.json (seconds),per glacier-year of train data
+ForcingNet inference,all,-,,0,-,not measured
+"COSIPY 2D (one member, 50 m cells)",ZON,"CPU, 32.0 threads (dask)",2598.0338779340386,8,eq2d_v1/runs/<CODE>/*/cosipy.log,core-s per glacier-year (wall 81 s x threads); 952 grid points
+"COSIPY HRU (one member), H2 run",ZON,"CPU, 1 core",,3,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 11.1 min per HRU run (H2 window)
+"COSIPY 2D (one member, 50 m cells)",AG,"CPU, 32.0 threads (dask)",4826.074058819965,7,eq2d_v1/runs/<CODE>/*/cosipy.log,core-s per glacier-year (wall 151 s x threads); 1801 grid points
+"COSIPY HRU (one member), H2 run",AG,"CPU, 1 core",,3,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 6.4 min per HRU run (H2 window)
+"COSIPY 2D (one member, 50 m cells)",SG,"CPU, 32.0 threads (dask)",5135.816887319561,2,eq2d_v1/runs/<CODE>/*/cosipy.log,core-s per glacier-year (wall 160 s x threads); 1870 grid points
+"COSIPY HRU (one member), H2 run",SG,"CPU, 1 core",,3,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 2.2 min per HRU run (H2 window)
+"COSIPY 2D (one member, 50 m cells)",YAN,"CPU, 32.0 threads (dask)",2203.219241882831,2,eq2d_v1/runs/<CODE>/*/cosipy.log,core-s per glacier-year (wall 69 s x threads); 880 grid points
+"COSIPY HRU (one member), H2 run",YAN,"CPU, 1 core",,3,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 4.6 min per HRU run (H2 window)
+"COSIPY 2D (one member, 50 m cells)",QQG,"CPU, 32.0 threads (dask)",3089.498855642716,2,eq2d_v1/runs/<CODE>/*/cosipy.log,core-s per glacier-year (wall 97 s x threads); 1154 grid points
+"COSIPY HRU (one member), H2 run",QQG,"CPU, 1 core",,1,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 1.9 min per HRU run (H2 window)
+"COSIPY 2D (one member, 50 m cells)",QIC,CPU,,0,eq2d_v1/runs/<CODE>/*/cosipy.log,no 2D log
+"COSIPY HRU (one member), H2 run",QIC,"CPU, 1 core",,3,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 3.7 min per HRU run (H2 window)
+"COSIPY 2D (one member, 50 m cells)",ANT,CPU,,0,eq2d_v1/runs/<CODE>/*/cosipy.log,no 2D log
+"COSIPY HRU (one member), H2 run",ANT,"CPU, 1 core",,3,hru_v1/results/verify_hru_vs_2d_<CODE>.csv minutes_wall,median wall 4.2 min per HRU run (H2 window)

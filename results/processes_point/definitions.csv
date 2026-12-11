@@ -1,0 +1,16 @@
+item,definition
+Ts_obs,"Ts_LW of the on-glacier AWS QC file = (LWout / 5.67e-8)^(1/4) - 273.15 (emissivity 1, no reflected LWin), capped at 0 degC; notebook 15"
+Ts_mean,"daily mean of Ts (<= 0 degC) over the local day, >= 22 h; local day = (t_utc + tz - 1 h).floor('D'), tz -4 ZON, -5 others"
+Ts_night,"mean over local hour-ending labels 20-23, 0, 1-5 of the same local day (evening + early morning), >= 8 h (notebook 15; cosipy_data.NIGHT)"
+albedo_noon,"sum(albedo SWin) / sum SWin over labels 11-14 with SWin > 100 W m-2, >= 3 h (obs: SWout / SWin; models: forcing G)"
+dh_m,"day-to-day change of the daily mean surface height (obs: AG SR50 x -1, QIC SNOWD; models: total height)"
+bias,mean(model - obs) over days with both; RMSE same days; r = Pearson; n >= 5
+selected,"TropSEB main of sel500 (ZON 487, AG 495, SG 576, QQG 445, QIC 565, ANT 536); COSIPY best by val without test overlap (ZON 915, AG 113, SG 172, QQG 123, QIC 561, ANT 795)"
+ensemble,"TropSEB parametric set of sel500 (ZON 4, AG 1, SG 7, QQG 5, QIC 2, ANT 2 members); COSIPY accepted v21 (ZON 7, AG 18, SG 28, QQG 1, QIC 11, ANT 12); median / p10 / p90 of the per-member metric"
+p_class,"noon-albedo day d: 24 h ending at local label 14 of d; all hours P measured (src_RRR = 0); no_precip < 0.1 mm, light 0.1-1 mm, snow >= 1 mm with P-weighted T2 <= 1.0 degC, rain_mixed > 1.0 degC, phase_unknown if a wet hour has filled T2"
+event_v2,"ZON, AG, ANT: day inside [start, end] of an observed event of snowdiag_v2/events_v2_obs.csv"
+frac_wrong_state_0p45,fraction of days where model and obs disagree on albedo > 0.45 (snow) vs <= 0.45 (ice)
+energy terms,"daily means, W m-2, positive towards the surface; sw_net = G (1 - albedo) (incl. penetrating SW), lw_net = LWin + LWout, H, LE, B ground flux, QR rain heat, Qmelt melt energy"
+pct_sublimation,"100 x sublimation / (surface + sub-surface melt + sublimation + evaporation), sums over the period"
+periods,energy: record_train_to_val = first TRAIN day to last VAL day; val; days with 24 valid hours in both selected members. TropSEB has no test (not simulated by protocol)
+radiation_obs_constraint,"observed daily SWnet = mean(SWin - SWout), LWnet = mean(LWin - LWout) with >= 22 h; models on the same days; forcing_in_mean = model SWin / LWin forcing"

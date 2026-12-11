@@ -1,0 +1,12 @@
+item,definition
+analysis,"sensitivity without recalibration: one process changed at a time, member parameters fixed; no variant is selected; NO test anywhere (amendment 1)"
+mb_trval_rmse / mb_trval_bias,"annual glacier-wide MB (calendar year, sum daily x 8766 / hours, series cut at the last VAL day) vs reference_mb_v8 over the eligible train+val years of the LOYO coverage rule (>= 95 % of the year in window_start..last val; seb/loyo/year_coverage.csv): ZON 17, AG 6, SG 1, YAN 9, QQG 3, QIC 5, ANT 3; n_trval_years per glacier"
+mb_val_rmse / mb_val_bias,"same, eligible val years only: ZON 2020-2021, AG 2010, YAN 2019, ANT 2007 (AG 2011 not eligible: 91.5 %)"
+point metrics,"AWS POINT column of M2Data (point_abl.py = protocol of point_main_col / point500, ends at the last VAL day), not the AWS HRU; albedo_noon = SW-weighted labels 11-14 (G > 100, >= 3 h)"
+Ts,"daily Ts_mean / Ts_night (clamped at 0) vs eval_daily Ts_mean / Ts_night (from measured outgoing LW), val days"
+alb_event / alb_other,"val days inside [start, peak_window_end] of events_v2_obs.csv (ZON, AG, ANT) / other val days with obs"
+snowday_*,p_class == snow days of processes_point/albedo_phase_days.csv; frac_obs_snow_mod_ice = mean(obs > 0.45 and model <= 0.45); frac_wrong_state_sym = mean((obs > 0.45) != (model > 0.45)) as processes_point.py; val and train+val; n >= 5
+dSMB_T2,"glacier-wide, window start to the last VAL day, sum x 365.25 / days, (+2 K, D1) - control"
+*_base_same_glaciers,"base mean over the same glaciers as the variant (paired comparison; v-SPICE only ZON, ANT)"
+nocatch,calibration factor (not a process): rrr_mult = 1; COSIPY also calibrates mult_factor_RRR 0.8-1.6 (cosipy_hpc_v8/PROGRESO.md 2026-11-30 Fase A; REPORTE_COSIPY_v8.md)
+spice,"physical process: WMO-SPICE unshielded undercatch factor as rrr_mult (ZON 1.23, ANT 1.36; seb/spice/spice_factor_v2.csv, configs/pfisica.yaml); only ZON, ANT"

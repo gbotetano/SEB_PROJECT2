@@ -1,0 +1,2008 @@
+code,model,family,teacher,member,seed,split,year,rate,obs
+AG,COSIPY,COSIPY,-,16,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,81,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,113,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,135,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,141,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,159,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,202,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,328,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,356,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,376,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,436,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,448,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,563,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,623,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,791,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,898,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,920,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,927,-1,train,2004,,-0.848
+AG,COSIPY,COSIPY,-,16,-1,train,2005,-1.3040772609411744,-1.257
+AG,COSIPY,COSIPY,-,81,-1,train,2005,-1.4940607471776377,-1.257
+AG,COSIPY,COSIPY,-,113,-1,train,2005,-1.2597653714263821,-1.257
+AG,COSIPY,COSIPY,-,135,-1,train,2005,-1.2781084474101883,-1.257
+AG,COSIPY,COSIPY,-,141,-1,train,2005,-1.2251686529499792,-1.257
+AG,COSIPY,COSIPY,-,159,-1,train,2005,-1.1718728866424495,-1.257
+AG,COSIPY,COSIPY,-,202,-1,train,2005,-1.3540618932528659,-1.257
+AG,COSIPY,COSIPY,-,328,-1,train,2005,-1.108841577477459,-1.257
+AG,COSIPY,COSIPY,-,356,-1,train,2005,-1.0938805019768874,-1.257
+AG,COSIPY,COSIPY,-,376,-1,train,2005,-1.609679298994052,-1.257
+AG,COSIPY,COSIPY,-,436,-1,train,2005,-1.5796148055681414,-1.257
+AG,COSIPY,COSIPY,-,448,-1,train,2005,-1.009487696602857,-1.257
+AG,COSIPY,COSIPY,-,563,-1,train,2005,-1.5476871361240754,-1.257
+AG,COSIPY,COSIPY,-,623,-1,train,2005,-1.1552363180831324,-1.257
+AG,COSIPY,COSIPY,-,791,-1,train,2005,-1.1416275915066418,-1.257
+AG,COSIPY,COSIPY,-,898,-1,train,2005,-1.191174841835503,-1.257
+AG,COSIPY,COSIPY,-,920,-1,train,2005,-1.383521257131493,-1.257
+AG,COSIPY,COSIPY,-,927,-1,train,2005,-0.9018321563604641,-1.257
+AG,COSIPY,COSIPY,-,16,-1,train,2006,-0.9873421543502301,-1.388
+AG,COSIPY,COSIPY,-,81,-1,train,2006,-1.0042214831322192,-1.388
+AG,COSIPY,COSIPY,-,113,-1,train,2006,-0.9268321204829374,-1.388
+AG,COSIPY,COSIPY,-,135,-1,train,2006,-0.9317102124428948,-1.388
+AG,COSIPY,COSIPY,-,141,-1,train,2006,-0.8184147088755409,-1.388
+AG,COSIPY,COSIPY,-,159,-1,train,2006,-0.8905573915564136,-1.388
+AG,COSIPY,COSIPY,-,202,-1,train,2006,-0.8644158605105332,-1.388
+AG,COSIPY,COSIPY,-,328,-1,train,2006,-0.7541301900048063,-1.388
+AG,COSIPY,COSIPY,-,356,-1,train,2006,-0.7056712198404475,-1.388
+AG,COSIPY,COSIPY,-,376,-1,train,2006,-1.172320800715418,-1.388
+AG,COSIPY,COSIPY,-,436,-1,train,2006,-1.2975551135125414,-1.388
+AG,COSIPY,COSIPY,-,448,-1,train,2006,-0.8949047057912581,-1.388
+AG,COSIPY,COSIPY,-,563,-1,train,2006,-1.1736509182775192,-1.388
+AG,COSIPY,COSIPY,-,623,-1,train,2006,-0.7848733139290236,-1.388
+AG,COSIPY,COSIPY,-,791,-1,train,2006,-0.8755599959874021,-1.388
+AG,COSIPY,COSIPY,-,898,-1,train,2006,-0.8177297336871022,-1.388
+AG,COSIPY,COSIPY,-,920,-1,train,2006,-0.9385767629886733,-1.388
+AG,COSIPY,COSIPY,-,927,-1,train,2006,-0.6176838630300786,-1.388
+AG,COSIPY,COSIPY,-,16,-1,train,2007,-1.0501846839789322,-1.231
+AG,COSIPY,COSIPY,-,81,-1,train,2007,-1.0424288885514605,-1.231
+AG,COSIPY,COSIPY,-,113,-1,train,2007,-0.9970041396084443,-1.231
+AG,COSIPY,COSIPY,-,135,-1,train,2007,-1.072322290091353,-1.231
+AG,COSIPY,COSIPY,-,141,-1,train,2007,-0.9001918662810459,-1.231
+AG,COSIPY,COSIPY,-,159,-1,train,2007,-0.7852309866294881,-1.231
+AG,COSIPY,COSIPY,-,202,-1,train,2007,-0.9008301283655906,-1.231
+AG,COSIPY,COSIPY,-,328,-1,train,2007,-0.8392093865258676,-1.231
+AG,COSIPY,COSIPY,-,356,-1,train,2007,-0.8436836140472246,-1.231
+AG,COSIPY,COSIPY,-,376,-1,train,2007,-1.3226755271212172,-1.231
+AG,COSIPY,COSIPY,-,436,-1,train,2007,-1.1396581837868127,-1.231
+AG,COSIPY,COSIPY,-,448,-1,train,2007,-0.692010455361647,-1.231
+AG,COSIPY,COSIPY,-,563,-1,train,2007,-1.1625388445111635,-1.231
+AG,COSIPY,COSIPY,-,623,-1,train,2007,-0.7818378240631896,-1.231
+AG,COSIPY,COSIPY,-,791,-1,train,2007,-1.0181780008329353,-1.231
+AG,COSIPY,COSIPY,-,898,-1,train,2007,-0.9596880723284298,-1.231
+AG,COSIPY,COSIPY,-,920,-1,train,2007,-0.7702503732338932,-1.231
+AG,COSIPY,COSIPY,-,927,-1,train,2007,-0.678939273516978,-1.231
+AG,COSIPY,COSIPY,-,16,-1,train,2008,0.27393277822775447,0.762
+AG,COSIPY,COSIPY,-,81,-1,train,2008,0.6632693885736768,0.762
+AG,COSIPY,COSIPY,-,113,-1,train,2008,0.41455424462918405,0.762
+AG,COSIPY,COSIPY,-,135,-1,train,2008,0.21897713792020984,0.762
+AG,COSIPY,COSIPY,-,141,-1,train,2008,0.14247478560008658,0.762
+AG,COSIPY,COSIPY,-,159,-1,train,2008,0.3649356942859152,0.762
+AG,COSIPY,COSIPY,-,202,-1,train,2008,0.7236641841809203,0.762
+AG,COSIPY,COSIPY,-,328,-1,train,2008,0.26031000756777256,0.762
+AG,COSIPY,COSIPY,-,356,-1,train,2008,0.3014476481134725,0.762
+AG,COSIPY,COSIPY,-,376,-1,train,2008,-0.07114398231193429,0.762
+AG,COSIPY,COSIPY,-,436,-1,train,2008,-0.07037908879452498,0.762
+AG,COSIPY,COSIPY,-,448,-1,train,2008,0.5387830797073846,0.762
+AG,COSIPY,COSIPY,-,563,-1,train,2008,0.17904571429616828,0.762
+AG,COSIPY,COSIPY,-,623,-1,train,2008,0.36273960515992093,0.762
+AG,COSIPY,COSIPY,-,791,-1,train,2008,0.23532435351907507,0.762
+AG,COSIPY,COSIPY,-,898,-1,train,2008,0.35424601519261834,0.762
+AG,COSIPY,COSIPY,-,920,-1,train,2008,0.6314877209938252,0.762
+AG,COSIPY,COSIPY,-,927,-1,train,2008,0.6598374601668445,0.762
+AG,COSIPY,COSIPY,-,16,-1,train,2009,0.05314303217871597,-0.367
+AG,COSIPY,COSIPY,-,81,-1,train,2009,0.44902025577332655,-0.367
+AG,COSIPY,COSIPY,-,113,-1,train,2009,0.17503763102917608,-0.367
+AG,COSIPY,COSIPY,-,135,-1,train,2009,0.2633860137883072,-0.367
+AG,COSIPY,COSIPY,-,141,-1,train,2009,0.2242015391712996,-0.367
+AG,COSIPY,COSIPY,-,159,-1,train,2009,0.37127569578720127,-0.367
+AG,COSIPY,COSIPY,-,202,-1,train,2009,0.559786690072055,-0.367
+AG,COSIPY,COSIPY,-,328,-1,train,2009,0.40666964918096127,-0.367
+AG,COSIPY,COSIPY,-,356,-1,train,2009,0.28491422934989113,-0.367
+AG,COSIPY,COSIPY,-,376,-1,train,2009,-0.10245050994091005,-0.367
+AG,COSIPY,COSIPY,-,436,-1,train,2009,0.2621955197749128,-0.367
+AG,COSIPY,COSIPY,-,448,-1,train,2009,0.41921119964343534,-0.367
+AG,COSIPY,COSIPY,-,563,-1,train,2009,0.02029139583864152,-0.367
+AG,COSIPY,COSIPY,-,623,-1,train,2009,0.4735836256915084,-0.367
+AG,COSIPY,COSIPY,-,791,-1,train,2009,0.07280958021475718,-0.367
+AG,COSIPY,COSIPY,-,898,-1,train,2009,0.32575747075742423,-0.367
+AG,COSIPY,COSIPY,-,920,-1,train,2009,0.4978533617907649,-0.367
+AG,COSIPY,COSIPY,-,927,-1,train,2009,0.5541102955357581,-0.367
+AG,COSIPY,COSIPY,-,16,-1,val,2010,-0.9169153254266967,-0.757
+AG,COSIPY,COSIPY,-,81,-1,val,2010,-0.8601199675247501,-0.757
+AG,COSIPY,COSIPY,-,113,-1,val,2010,-0.8459848591763007,-0.757
+AG,COSIPY,COSIPY,-,135,-1,val,2010,-0.9185710136339093,-0.757
+AG,COSIPY,COSIPY,-,141,-1,val,2010,-0.8481274243489534,-0.757
+AG,COSIPY,COSIPY,-,159,-1,val,2010,-0.41007158951626693,-0.757
+AG,COSIPY,COSIPY,-,202,-1,val,2010,-0.6238255623220921,-0.757
+AG,COSIPY,COSIPY,-,328,-1,val,2010,-0.690823023301213,-0.757
+AG,COSIPY,COSIPY,-,356,-1,val,2010,-0.6477004830453874,-0.757
+AG,COSIPY,COSIPY,-,376,-1,val,2010,-1.1598386589425735,-0.757
+AG,COSIPY,COSIPY,-,436,-1,val,2010,-0.5855249898685556,-0.757
+AG,COSIPY,COSIPY,-,448,-1,val,2010,-0.3847383386357379,-0.757
+AG,COSIPY,COSIPY,-,563,-1,val,2010,-0.879717389582048,-0.757
+AG,COSIPY,COSIPY,-,623,-1,val,2010,-0.5335184402444191,-0.757
+AG,COSIPY,COSIPY,-,791,-1,val,2010,-1.0081970327687262,-0.757
+AG,COSIPY,COSIPY,-,898,-1,val,2010,-0.8068300336118419,-0.757
+AG,COSIPY,COSIPY,-,920,-1,val,2010,-0.45057467380322197,-0.757
+AG,COSIPY,COSIPY,-,927,-1,val,2010,-0.5480762624201987,-0.757
+AG,COSIPY,COSIPY,-,16,-1,val,2011,-0.6723060611272288,-0.226
+AG,COSIPY,COSIPY,-,81,-1,val,2011,-0.7385162861031899,-0.226
+AG,COSIPY,COSIPY,-,113,-1,val,2011,-0.6498811843804727,-0.226
+AG,COSIPY,COSIPY,-,135,-1,val,2011,-1.0683121579085695,-0.226
+AG,COSIPY,COSIPY,-,141,-1,val,2011,-1.1190682702838997,-0.226
+AG,COSIPY,COSIPY,-,159,-1,val,2011,-0.2916309177009356,-0.226
+AG,COSIPY,COSIPY,-,202,-1,val,2011,-0.7608436606830201,-0.226
+AG,COSIPY,COSIPY,-,328,-1,val,2011,-0.9546277564171294,-0.226
+AG,COSIPY,COSIPY,-,356,-1,val,2011,-0.6549499964607105,-0.226
+AG,COSIPY,COSIPY,-,376,-1,val,2011,-1.2224403835229527,-0.226
+AG,COSIPY,COSIPY,-,436,-1,val,2011,-0.9668912236795796,-0.226
+AG,COSIPY,COSIPY,-,448,-1,val,2011,-0.3437725770704653,-0.226
+AG,COSIPY,COSIPY,-,563,-1,val,2011,-0.6521902324669238,-0.226
+AG,COSIPY,COSIPY,-,623,-1,val,2011,-0.705689149335408,-0.226
+AG,COSIPY,COSIPY,-,791,-1,val,2011,-0.8990762312375721,-0.226
+AG,COSIPY,COSIPY,-,898,-1,val,2011,-0.8075697399979326,-0.226
+AG,COSIPY,COSIPY,-,920,-1,val,2011,-0.40835483902856623,-0.226
+AG,COSIPY,COSIPY,-,927,-1,val,2011,-0.40294366397796155,-0.226
+AG,COSIPY,COSIPY,-,16,-1,test,2012,-1.049545155890497,-0.062
+AG,COSIPY,COSIPY,-,81,-1,test,2012,-1.2513077455954678,-0.062
+AG,COSIPY,COSIPY,-,113,-1,test,2012,-1.1053379338051965,-0.062
+AG,COSIPY,COSIPY,-,135,-1,test,2012,-1.2176327906294986,-0.062
+AG,COSIPY,COSIPY,-,141,-1,test,2012,-1.0865815830260257,-0.062
+AG,COSIPY,COSIPY,-,159,-1,test,2012,-0.5745714584668499,-0.062
+AG,COSIPY,COSIPY,-,202,-1,test,2012,-1.130051146646219,-0.062
+AG,COSIPY,COSIPY,-,328,-1,test,2012,-0.9576336381575656,-0.062
+AG,COSIPY,COSIPY,-,356,-1,test,2012,-0.8859952474706616,-0.062
+AG,COSIPY,COSIPY,-,376,-1,test,2012,-1.5682511352214794,-0.062
+AG,COSIPY,COSIPY,-,436,-1,test,2012,-1.0122221896935935,-0.062
+AG,COSIPY,COSIPY,-,448,-1,test,2012,-0.5694932338150156,-0.062
+AG,COSIPY,COSIPY,-,563,-1,test,2012,-1.0247182217793378,-0.062
+AG,COSIPY,COSIPY,-,623,-1,test,2012,-0.8903616104692689,-0.062
+AG,COSIPY,COSIPY,-,791,-1,test,2012,-1.200715740615908,-0.062
+AG,COSIPY,COSIPY,-,898,-1,test,2012,-1.024500317897263,-0.062
+AG,COSIPY,COSIPY,-,920,-1,test,2012,-0.7267186469054547,-0.062
+AG,COSIPY,COSIPY,-,927,-1,test,2012,-0.6934043208636949,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,train,2005,-1.8347985312886275,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,train,2005,-2.08622420422014,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,train,2005,-1.8347985312886275,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,train,2005,-1.8347985312886275,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,train,2005,-1.6441925538330404,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,train,2005,-1.6441925538330404,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,train,2005,-1.7476621406008228,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,train,2005,-1.4513161016482696,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,train,2005,-1.3192331238156756,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,train,2005,-2.0386393600893205,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,train,2005,-1.8347985312886275,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,train,2005,-1.006397242879679,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,train,2005,-2.08622420422014,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,train,2005,-1.50281816855355,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,train,2005,-1.5830009699675718,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,train,2005,-1.7739204791770826,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,train,2005,-1.6877373452514555,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,train,2005,-1.3437364312823399,-1.257
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,train,2006,-0.9878328775000388,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,train,2006,-1.1324673853527532,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,train,2006,-0.9878328775000388,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,train,2006,-0.9878328775000388,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,train,2006,-0.710972530824906,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,train,2006,-0.710972530824906,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,train,2006,-0.6867106872266739,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,train,2006,-0.5819641189460274,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,train,2006,-0.6510761912449485,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,train,2006,-1.3304094900677719,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,train,2006,-0.9878328775000388,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,train,2006,-0.8187202200621146,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,train,2006,-1.1324673853527532,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,train,2006,-0.589402656608567,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,train,2006,-0.8264340915139825,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,train,2006,-0.8032452112956769,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,train,2006,-0.6433000309916579,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,train,2006,-0.5046091842844104,-1.388
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,train,2007,-1.2105097174564103,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,train,2007,-1.3329372004650215,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,train,2007,-1.2105097174564103,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,train,2007,-1.2105097174564103,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,train,2007,-1.0137965785746366,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,train,2007,-1.0137965785746366,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,train,2007,-1.0385567721834925,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,train,2007,-0.8310736104686283,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,train,2007,-0.7619227543971235,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,train,2007,-1.2727789472639839,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,train,2007,-1.2105097174564103,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,train,2007,-0.7953841333726801,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,train,2007,-1.3329372004650215,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,train,2007,-0.8032036254996152,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,train,2007,-1.1803039202099461,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,train,2007,-1.0509248752384621,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,train,2007,-0.9429811604268036,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,train,2007,-0.7916628364170839,-1.231
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,train,2008,-0.2510960320420614,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,train,2008,-0.28260625350268825,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,train,2008,-0.2510960320420614,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,train,2008,-0.2510960320420614,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,train,2008,0.02022348785767336,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,train,2008,0.02022348785767336,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,train,2008,0.05462702414675715,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,train,2008,0.07957865061185176,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,train,2008,-0.0681945452504753,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,train,2008,-0.4824290395068085,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,train,2008,-0.2510960320420614,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,train,2008,0.15285614601785738,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,train,2008,-0.28260625350268825,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,train,2008,0.11684666074752319,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,train,2008,0.059838257877865036,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,train,2008,-0.06174278299588209,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,train,2008,0.06972731248054219,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,train,2008,0.08995318916192012,0.762
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,train,2009,0.2479573877307696,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,train,2009,0.2830995363593863,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,train,2009,0.2479573877307696,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,train,2009,0.2479573877307696,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,train,2009,0.2913913943103541,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,train,2009,0.2913913943103541,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,train,2009,0.500728458317494,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,train,2009,0.35693413775361593,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,train,2009,0.2092801126869705,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,train,2009,-0.22014136753991562,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,train,2009,0.2479573877307696,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,train,2009,0.14744836172832165,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,train,2009,0.2830995363593863,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,train,2009,0.696337491733726,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,train,2009,-0.051369818697562915,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,train,2009,0.2855409586568467,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,train,2009,0.45752596723595906,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,train,2009,0.5329775864090628,-0.367
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,val,2010,-1.3145188799200078,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,val,2010,-1.4521409349411343,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,val,2010,-1.3145188799200078,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,val,2010,-1.3145188799200078,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,val,2010,-1.4053264007095798,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,val,2010,-1.4053264007095798,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,val,2010,-1.42585301447375,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,val,2010,-1.1540357745042302,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,val,2010,-0.9440658477371586,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,val,2010,-1.54689568145575,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,val,2010,-1.3145188799200078,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,val,2010,-0.9451521923258906,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,val,2010,-1.4521409349411343,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,val,2010,-0.9245203545242648,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,val,2010,-1.704385650872211,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,val,2010,-1.4139923377241135,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,val,2010,-1.3104751090889615,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,val,2010,-1.0072609418171394,-0.757
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,val,2011,-1.3402388400427063,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,val,2011,-1.5648468137138152,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,val,2011,-1.3402388400427063,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,val,2011,-1.3402388400427063,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,val,2011,-1.0832670396219477,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,val,2011,-1.0832670396219477,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,val,2011,-1.1683150364189638,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,val,2011,-0.9077526117583987,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,val,2011,-0.8437564991543489,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,val,2011,-1.5327859071420842,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,val,2011,-1.3402388400427063,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,val,2011,-0.2235632312735344,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,val,2011,-1.5648468137138152,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,val,2011,-0.9412218521160999,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,val,2011,-0.856715965825391,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,val,2011,-1.1894685005549754,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,val,2011,-1.0529083027790322,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,val,2011,-0.8846894245163045,-0.226
+AG,structured student,Oerlemans annual (main),COSIPY,16,20261217,test,2012,-0.5459310463203718,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,81,20261215,test,2012,-0.6690573609923096,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,113,20261217,test,2012,-0.5459310463203718,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,135,20261217,test,2012,-0.5459310463203718,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,141,20261218,test,2012,-0.27224918266565257,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,159,20261218,test,2012,-0.27224918266565257,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,202,20261213,test,2012,-0.25213431149404036,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,328,20261210,test,2012,-0.1711380055158751,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,356,20261213,test,2012,-0.2819010651942397,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,376,20261212,test,2012,-0.9228482059927587,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,436,20261217,test,2012,-0.5459310463203718,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,448,20261214,test,2012,-0.3681131734584037,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,563,20261215,test,2012,-0.6690573609923096,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,623,20261212,test,2012,-0.11859770098141216,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,791,20261214,test,2012,-0.2703537958255839,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,898,20261214,test,2012,-0.3544713759444984,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,920,20261210,test,2012,-0.20899523321559216,-0.062
+AG,structured student,Oerlemans annual (main),COSIPY,927,20261211,test,2012,-0.13573160545655577,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,train,2005,-1.8622817076007074,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,train,2005,-2.246237132009695,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,train,2005,-1.8622817076007074,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,train,2005,-1.814295672329496,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,train,2005,-1.7034698161598527,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,train,2005,-1.7034698161598527,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,train,2005,-1.814295672329496,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,train,2005,-1.41211330230604,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,train,2005,-1.7034698161598527,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,train,2005,-2.235502884282063,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,train,2005,-2.0093111807055517,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,train,2005,-1.3329016792581514,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,train,2005,-2.246237132009695,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,train,2005,-1.444785939283417,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,train,2005,-1.6545661033280585,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,train,2005,-1.8622817076007074,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,train,2005,-1.8622817076007077,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,train,2005,-1.4730005971317872,-1.257
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,train,2006,-0.8512995056808602,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,train,2006,-1.3726717686246745,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,train,2006,-0.8512995056808602,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,train,2006,-0.8564385314342525,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,train,2006,-0.7309647561969571,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,train,2006,-0.7309647561969571,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,train,2006,-0.8564385314342525,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,train,2006,-0.709099866233729,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,train,2006,-0.7309647561969571,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,train,2006,-1.4228719333438435,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,train,2006,-1.20061072329062,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,train,2006,-0.6320292813397276,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,train,2006,-1.3726717686246745,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,train,2006,-0.5270035392088779,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,train,2006,-0.8924862470500635,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,train,2006,-0.8512995056808602,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,train,2006,-0.8512995056808599,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,train,2006,-0.4441595205269588,-1.388
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,train,2007,-1.2244105573331483,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,train,2007,-1.1823531636036866,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,train,2007,-0.8005078065536809,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,train,2007,-0.8005078065536809,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,train,2007,-1.1823531636036866,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,train,2007,-0.8225399255057346,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,train,2007,-0.8005078065536809,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,train,2007,-1.1635289397828836,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,train,2007,-1.470859146364543,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,train,2007,-1.0287772513257025,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,train,2007,-1.2244105573331483,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,train,2007,-0.8692114553762816,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,train,2007,-1.124681032085768,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,train,2007,-0.6716698074560761,-1.231
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,train,2008,-0.07567056274037688,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,train,2008,0.06105457904544512,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,train,2008,-0.07567056274037688,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,train,2008,0.05449278524722099,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,train,2008,-0.03128081396772459,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,train,2008,-0.03128081396772459,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,train,2008,0.05449278524722099,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,train,2008,-0.06509758185527806,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,train,2008,-0.03128081396772459,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,train,2008,-0.2992292586089974,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,train,2008,-0.2540795170909141,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,train,2008,0.43707319555935803,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,train,2008,0.06105457904544512,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,train,2008,0.18960189098568456,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,train,2008,-0.12667189477815205,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,train,2008,-0.07567056274037688,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,train,2008,-0.07567056274037691,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,train,2008,0.10105977262821254,0.762
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,train,2009,0.4519613760404795,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,train,2009,0.4150320461302563,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,train,2009,0.4519613760404795,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,train,2009,0.5671230354856246,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,train,2009,0.3942201444847357,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,train,2009,0.3942201444847357,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,train,2009,0.5671230354856246,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,train,2009,0.20767880765625524,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,train,2009,0.3942201444847357,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,train,2009,0.1108300523571942,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,train,2009,0.06442624635795835,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,train,2009,0.27164818542251384,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,train,2009,0.4150320461302563,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,train,2009,0.44700863883259523,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,train,2009,0.15844755802743488,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,train,2009,0.4519613760404795,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,train,2009,0.4519613760404794,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,train,2009,0.5685053305557894,-0.367
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,val,2010,-0.6536468954311634,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,val,2010,-1.2068014570914571,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,val,2010,-0.941539705591733,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,val,2010,-0.941539705591733,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,val,2010,-1.2068014570914571,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,val,2010,-1.0058962575093353,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,val,2010,-0.941539705591733,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,val,2010,-1.1052635278236658,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,val,2010,-1.6297817758236381,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,val,2010,-1.4236425629938987,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,val,2010,-0.6536468954311634,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,val,2010,-1.239568781545655,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,val,2010,-1.2825044811856345,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,val,2010,-0.836088339903368,-0.757
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,val,2011,-1.2943605129867592,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,val,2011,-1.07416797616332,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,val,2011,-0.9651239794394688,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,val,2011,-0.9651239794394688,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,val,2011,-1.07416797616332,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,val,2011,-0.9447675734469548,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,val,2011,-0.9651239794394688,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,val,2011,-1.2631226111206066,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,val,2011,-1.4838601955512354,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,val,2011,-0.5182504506132034,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,val,2011,-1.2943605129867592,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,val,2011,-0.8861744646847088,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,val,2011,-1.1338760073835668,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,val,2011,-0.8852071154017235,-0.226
+AG,structured student,Oerlemans annual albedo_free,COSIPY,16,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,81,20261215,test,2012,-0.6822794155393925,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,113,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,135,20261212,test,2012,-0.3423037292034445,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,141,20261217,test,2012,-0.30028856791263514,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,159,20261217,test,2012,-0.30028856791263514,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,202,20261212,test,2012,-0.3423037292034445,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,328,20261213,test,2012,-0.36582171827192883,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,356,20261217,test,2012,-0.30028856791263514,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,376,20261211,test,2012,-0.8072413322224717,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,436,20261215,test,2012,-0.7640820329676276,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,448,20261216,test,2012,-0.07083587852466584,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,563,20261215,test,2012,-0.6822794155393925,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,623,20261219,test,2012,-0.11686646876684183,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,791,20261216,test,2012,-0.4831532013073283,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,898,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,920,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,Oerlemans annual albedo_free,COSIPY,927,20261210,test,2012,-0.15721001199028378,-0.062
+AG,structured student,LUPI L1,COSIPY,16,20261219,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,81,20261217,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,113,20261217,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,135,20261217,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,141,20261213,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,159,20261211,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,202,20261217,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,328,20261213,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,356,20261210,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,376,20261213,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,436,20261210,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,448,20261214,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,563,20261210,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,623,20261216,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,791,20261219,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,898,20261214,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,920,20261211,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,927,20261211,train,2004,,-0.848
+AG,structured student,LUPI L1,COSIPY,16,20261219,train,2005,-1.4555511402717354,-1.257
+AG,structured student,LUPI L1,COSIPY,81,20261217,train,2005,-1.3236149000858835,-1.257
+AG,structured student,LUPI L1,COSIPY,113,20261217,train,2005,-1.4501458097187756,-1.257
+AG,structured student,LUPI L1,COSIPY,135,20261217,train,2005,-1.3236149000858835,-1.257
+AG,structured student,LUPI L1,COSIPY,141,20261213,train,2005,-1.2087185286155666,-1.257
+AG,structured student,LUPI L1,COSIPY,159,20261211,train,2005,-1.1104135279515142,-1.257
+AG,structured student,LUPI L1,COSIPY,202,20261217,train,2005,-1.3236149000858835,-1.257
+AG,structured student,LUPI L1,COSIPY,328,20261213,train,2005,-1.2087185286155666,-1.257
+AG,structured student,LUPI L1,COSIPY,356,20261210,train,2005,-1.1661259723201254,-1.257
+AG,structured student,LUPI L1,COSIPY,376,20261213,train,2005,-1.8456022351493593,-1.257
+AG,structured student,LUPI L1,COSIPY,436,20261210,train,2005,-1.6925922400503248,-1.257
+AG,structured student,LUPI L1,COSIPY,448,20261214,train,2005,-1.1242282624506803,-1.257
+AG,structured student,LUPI L1,COSIPY,563,20261210,train,2005,-1.5542382878143985,-1.257
+AG,structured student,LUPI L1,COSIPY,623,20261216,train,2005,-1.0200588648238487,-1.257
+AG,structured student,LUPI L1,COSIPY,791,20261219,train,2005,-1.560308135060026,-1.257
+AG,structured student,LUPI L1,COSIPY,898,20261214,train,2005,-1.1849051303188198,-1.257
+AG,structured student,LUPI L1,COSIPY,920,20261211,train,2005,-1.1001884535136104,-1.257
+AG,structured student,LUPI L1,COSIPY,927,20261211,train,2005,-1.07299410715996,-1.257
+AG,structured student,LUPI L1,COSIPY,16,20261219,train,2006,-0.9718616878004848,-1.388
+AG,structured student,LUPI L1,COSIPY,81,20261217,train,2006,-0.6534234750226466,-1.388
+AG,structured student,LUPI L1,COSIPY,113,20261217,train,2006,-0.9287355463260142,-1.388
+AG,structured student,LUPI L1,COSIPY,135,20261217,train,2006,-0.6534234750226466,-1.388
+AG,structured student,LUPI L1,COSIPY,141,20261213,train,2006,-0.6137379559609505,-1.388
+AG,structured student,LUPI L1,COSIPY,159,20261211,train,2006,-0.6995943823701883,-1.388
+AG,structured student,LUPI L1,COSIPY,202,20261217,train,2006,-0.6534234750226466,-1.388
+AG,structured student,LUPI L1,COSIPY,328,20261213,train,2006,-0.6137379559609505,-1.388
+AG,structured student,LUPI L1,COSIPY,356,20261210,train,2006,-0.5917408410898215,-1.388
+AG,structured student,LUPI L1,COSIPY,376,20261213,train,2006,-1.19781184641524,-1.388
+AG,structured student,LUPI L1,COSIPY,436,20261210,train,2006,-0.9745319932087392,-1.388
+AG,structured student,LUPI L1,COSIPY,448,20261214,train,2006,-0.6873828889864145,-1.388
+AG,structured student,LUPI L1,COSIPY,563,20261210,train,2006,-1.0296522488095856,-1.388
+AG,structured student,LUPI L1,COSIPY,623,20261216,train,2006,-0.43983122283874326,-1.388
+AG,structured student,LUPI L1,COSIPY,791,20261219,train,2006,-0.9652887365737752,-1.388
+AG,structured student,LUPI L1,COSIPY,898,20261214,train,2006,-0.6378532639561162,-1.388
+AG,structured student,LUPI L1,COSIPY,920,20261211,train,2006,-0.6987989896534197,-1.388
+AG,structured student,LUPI L1,COSIPY,927,20261211,train,2006,-0.5050484710387215,-1.388
+AG,structured student,LUPI L1,COSIPY,16,20261219,train,2007,-1.2324288643459829,-1.231
+AG,structured student,LUPI L1,COSIPY,81,20261217,train,2007,-0.8902585112011268,-1.231
+AG,structured student,LUPI L1,COSIPY,113,20261217,train,2007,-1.1883361383716924,-1.231
+AG,structured student,LUPI L1,COSIPY,135,20261217,train,2007,-0.8902585112011268,-1.231
+AG,structured student,LUPI L1,COSIPY,141,20261213,train,2007,-0.8340808338221262,-1.231
+AG,structured student,LUPI L1,COSIPY,159,20261211,train,2007,-0.886920578299875,-1.231
+AG,structured student,LUPI L1,COSIPY,202,20261217,train,2007,-0.8902585112011268,-1.231
+AG,structured student,LUPI L1,COSIPY,328,20261213,train,2007,-0.8340808338221262,-1.231
+AG,structured student,LUPI L1,COSIPY,356,20261210,train,2007,-0.9459022120296774,-1.231
+AG,structured student,LUPI L1,COSIPY,376,20261213,train,2007,-1.4606026018954372,-1.231
+AG,structured student,LUPI L1,COSIPY,436,20261210,train,2007,-1.108971469119182,-1.231
+AG,structured student,LUPI L1,COSIPY,448,20261214,train,2007,-0.9321619547567013,-1.231
+AG,structured student,LUPI L1,COSIPY,563,20261210,train,2007,-1.3195917238505595,-1.231
+AG,structured student,LUPI L1,COSIPY,623,20261216,train,2007,-0.7084237267095334,-1.231
+AG,structured student,LUPI L1,COSIPY,791,20261219,train,2007,-1.1845246375275789,-1.231
+AG,structured student,LUPI L1,COSIPY,898,20261214,train,2007,-0.9154077072370405,-1.231
+AG,structured student,LUPI L1,COSIPY,920,20261211,train,2007,-0.9066419064964995,-1.231
+AG,structured student,LUPI L1,COSIPY,927,20261211,train,2007,-0.7797666760211175,-1.231
+AG,structured student,LUPI L1,COSIPY,16,20261219,train,2008,-0.20171720122283732,0.762
+AG,structured student,LUPI L1,COSIPY,81,20261217,train,2008,0.10666791876423569,0.762
+AG,structured student,LUPI L1,COSIPY,113,20261217,train,2008,-0.14109397821642086,0.762
+AG,structured student,LUPI L1,COSIPY,135,20261217,train,2008,0.10666791876423569,0.762
+AG,structured student,LUPI L1,COSIPY,141,20261213,train,2008,0.05737635274219653,0.762
+AG,structured student,LUPI L1,COSIPY,159,20261211,train,2008,0.10678003996734979,0.762
+AG,structured student,LUPI L1,COSIPY,202,20261217,train,2008,0.10666791876423569,0.762
+AG,structured student,LUPI L1,COSIPY,328,20261213,train,2008,0.05737635274219653,0.762
+AG,structured student,LUPI L1,COSIPY,356,20261210,train,2008,0.1569352942324053,0.762
+AG,structured student,LUPI L1,COSIPY,376,20261213,train,2008,-0.4563550172621868,0.762
+AG,structured student,LUPI L1,COSIPY,436,20261210,train,2008,-0.18638669610137862,0.762
+AG,structured student,LUPI L1,COSIPY,448,20261214,train,2008,0.27937225861392956,0.762
+AG,structured student,LUPI L1,COSIPY,563,20261210,train,2008,-0.3212718104065392,0.762
+AG,structured student,LUPI L1,COSIPY,623,20261216,train,2008,0.3862997888871768,0.762
+AG,structured student,LUPI L1,COSIPY,791,20261219,train,2008,-0.044331229554640375,0.762
+AG,structured student,LUPI L1,COSIPY,898,20261214,train,2008,0.0860948649729263,0.762
+AG,structured student,LUPI L1,COSIPY,920,20261211,train,2008,0.2996005833624983,0.762
+AG,structured student,LUPI L1,COSIPY,927,20261211,train,2008,0.1937594529609607,0.762
+AG,structured student,LUPI L1,COSIPY,16,20261219,train,2009,-0.3848208183062382,-0.367
+AG,structured student,LUPI L1,COSIPY,81,20261217,train,2009,0.03762292680882545,-0.367
+AG,structured student,LUPI L1,COSIPY,113,20261217,train,2009,-0.3348353176319406,-0.367
+AG,structured student,LUPI L1,COSIPY,135,20261217,train,2009,0.03762292680882545,-0.367
+AG,structured student,LUPI L1,COSIPY,141,20261213,train,2009,-0.006559998533689604,-0.367
+AG,structured student,LUPI L1,COSIPY,159,20261211,train,2009,-0.09583723940803555,-0.367
+AG,structured student,LUPI L1,COSIPY,202,20261217,train,2009,0.03762292680882545,-0.367
+AG,structured student,LUPI L1,COSIPY,328,20261213,train,2009,-0.006559998533689604,-0.367
+AG,structured student,LUPI L1,COSIPY,356,20261210,train,2009,-0.08525988525404536,-0.367
+AG,structured student,LUPI L1,COSIPY,376,20261213,train,2009,-0.509196844424747,-0.367
+AG,structured student,LUPI L1,COSIPY,436,20261210,train,2009,0.20687801790657165,-0.367
+AG,structured student,LUPI L1,COSIPY,448,20261214,train,2009,-0.0854561878931354,-0.367
+AG,structured student,LUPI L1,COSIPY,563,20261210,train,2009,-0.46978671919933174,-0.367
+AG,structured student,LUPI L1,COSIPY,623,20261216,train,2009,0.24388532126985082,-0.367
+AG,structured student,LUPI L1,COSIPY,791,20261219,train,2009,-0.28784135367159447,-0.367
+AG,structured student,LUPI L1,COSIPY,898,20261214,train,2009,-0.057422641435593974,-0.367
+AG,structured student,LUPI L1,COSIPY,920,20261211,train,2009,-0.06370116841181146,-0.367
+AG,structured student,LUPI L1,COSIPY,927,20261211,train,2009,0.09744093387272382,-0.367
+AG,structured student,LUPI L1,COSIPY,16,20261219,val,2010,-1.5223637530690375,-0.757
+AG,structured student,LUPI L1,COSIPY,81,20261217,val,2010,-1.2086446516023763,-0.757
+AG,structured student,LUPI L1,COSIPY,113,20261217,val,2010,-1.4448428610098007,-0.757
+AG,structured student,LUPI L1,COSIPY,135,20261217,val,2010,-1.2086446516023763,-0.757
+AG,structured student,LUPI L1,COSIPY,141,20261213,val,2010,-1.1678755198363944,-0.757
+AG,structured student,LUPI L1,COSIPY,159,20261211,val,2010,-1.1281895367055232,-0.757
+AG,structured student,LUPI L1,COSIPY,202,20261217,val,2010,-1.2086446516023763,-0.757
+AG,structured student,LUPI L1,COSIPY,328,20261213,val,2010,-1.1678755198363944,-0.757
+AG,structured student,LUPI L1,COSIPY,356,20261210,val,2010,-1.2273888451806063,-0.757
+AG,structured student,LUPI L1,COSIPY,376,20261213,val,2010,-1.7642213483148852,-0.757
+AG,structured student,LUPI L1,COSIPY,436,20261210,val,2010,-1.2056136867095095,-0.757
+AG,structured student,LUPI L1,COSIPY,448,20261214,val,2010,-1.3416543152540386,-0.757
+AG,structured student,LUPI L1,COSIPY,563,20261210,val,2010,-1.6233807654586674,-0.757
+AG,structured student,LUPI L1,COSIPY,623,20261216,val,2010,-0.9884571300318806,-0.757
+AG,structured student,LUPI L1,COSIPY,791,20261219,val,2010,-1.7165396520099205,-0.757
+AG,structured student,LUPI L1,COSIPY,898,20261214,val,2010,-1.2781478621486102,-0.757
+AG,structured student,LUPI L1,COSIPY,920,20261211,val,2010,-1.20832837792164,-0.757
+AG,structured student,LUPI L1,COSIPY,927,20261211,val,2010,-1.1549558987897595,-0.757
+AG,structured student,LUPI L1,COSIPY,16,20261219,val,2011,-0.9334219868902286,-0.226
+AG,structured student,LUPI L1,COSIPY,81,20261217,val,2011,-0.7712098130599375,-0.226
+AG,structured student,LUPI L1,COSIPY,113,20261217,val,2011,-0.9277237389630414,-0.226
+AG,structured student,LUPI L1,COSIPY,135,20261217,val,2011,-0.7712098130599375,-0.226
+AG,structured student,LUPI L1,COSIPY,141,20261213,val,2011,-0.8012637476887957,-0.226
+AG,structured student,LUPI L1,COSIPY,159,20261211,val,2011,-0.5495492580102069,-0.226
+AG,structured student,LUPI L1,COSIPY,202,20261217,val,2011,-0.7712098130599375,-0.226
+AG,structured student,LUPI L1,COSIPY,328,20261213,val,2011,-0.8012637476887957,-0.226
+AG,structured student,LUPI L1,COSIPY,356,20261210,val,2011,-0.5929756429977825,-0.226
+AG,structured student,LUPI L1,COSIPY,376,20261213,val,2011,-1.2636639330015018,-0.226
+AG,structured student,LUPI L1,COSIPY,436,20261210,val,2011,-1.0215244674143222,-0.226
+AG,structured student,LUPI L1,COSIPY,448,20261214,val,2011,-0.5734084050013082,-0.226
+AG,structured student,LUPI L1,COSIPY,563,20261210,val,2011,-1.006752029748429,-0.226
+AG,structured student,LUPI L1,COSIPY,623,20261216,val,2011,-0.45818402767570704,-0.226
+AG,structured student,LUPI L1,COSIPY,791,20261219,val,2011,-0.9000228787500814,-0.226
+AG,structured student,LUPI L1,COSIPY,898,20261214,val,2011,-0.6625626033628794,-0.226
+AG,structured student,LUPI L1,COSIPY,920,20261211,val,2011,-0.44526200133321786,-0.226
+AG,structured student,LUPI L1,COSIPY,927,20261211,val,2011,-0.557261266455244,-0.226
+AG,structured student,LUPI L1,COSIPY,16,20261219,test,2012,-0.7237626090641193,-0.062
+AG,structured student,LUPI L1,COSIPY,81,20261217,test,2012,-0.36334172998181646,-0.062
+AG,structured student,LUPI L1,COSIPY,113,20261217,test,2012,-0.7076893606643457,-0.062
+AG,structured student,LUPI L1,COSIPY,135,20261217,test,2012,-0.36334172998181646,-0.062
+AG,structured student,LUPI L1,COSIPY,141,20261213,test,2012,-0.33154177262908896,-0.062
+AG,structured student,LUPI L1,COSIPY,159,20261211,test,2012,-0.4761765083839357,-0.062
+AG,structured student,LUPI L1,COSIPY,202,20261217,test,2012,-0.36334172998181646,-0.062
+AG,structured student,LUPI L1,COSIPY,328,20261213,test,2012,-0.33154177262908896,-0.062
+AG,structured student,LUPI L1,COSIPY,356,20261210,test,2012,-0.2854810904675273,-0.062
+AG,structured student,LUPI L1,COSIPY,376,20261213,test,2012,-0.86308358649407,-0.062
+AG,structured student,LUPI L1,COSIPY,436,20261210,test,2012,-0.6322994019934737,-0.062
+AG,structured student,LUPI L1,COSIPY,448,20261214,test,2012,-0.42376727396236785,-0.062
+AG,structured student,LUPI L1,COSIPY,563,20261210,test,2012,-0.6479988746930887,-0.062
+AG,structured student,LUPI L1,COSIPY,623,20261216,test,2012,-0.1022400593669628,-0.062
+AG,structured student,LUPI L1,COSIPY,791,20261219,test,2012,-0.5127556324226682,-0.062
+AG,structured student,LUPI L1,COSIPY,898,20261214,test,2012,-0.2518986615284209,-0.062
+AG,structured student,LUPI L1,COSIPY,920,20261211,test,2012,-0.4681190899398749,-0.062
+AG,structured student,LUPI L1,COSIPY,927,20261211,test,2012,-0.1322260174270768,-0.062
+AG,structured student,LUPI L2,COSIPY,16,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,81,20261217,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,113,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,135,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,141,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,159,20261214,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,202,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,328,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,356,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,376,20261218,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,436,20261214,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,448,20261217,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,563,20261212,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,623,20261214,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,791,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,898,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,920,20261214,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,927,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2,COSIPY,16,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,81,20261217,train,2005,-1.3765405413422218,-1.257
+AG,structured student,LUPI L2,COSIPY,113,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,135,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,141,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,159,20261214,train,2005,-1.4696147630300556,-1.257
+AG,structured student,LUPI L2,COSIPY,202,20261216,train,2005,-0.9384751269330421,-1.257
+AG,structured student,LUPI L2,COSIPY,328,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,356,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,376,20261218,train,2005,-1.7935612531379463,-1.257
+AG,structured student,LUPI L2,COSIPY,436,20261214,train,2005,-1.4696147630300556,-1.257
+AG,structured student,LUPI L2,COSIPY,448,20261217,train,2005,-1.4127600802487699,-1.257
+AG,structured student,LUPI L2,COSIPY,563,20261212,train,2005,-1.5198425235876805,-1.257
+AG,structured student,LUPI L2,COSIPY,623,20261214,train,2005,-0.988001955389187,-1.257
+AG,structured student,LUPI L2,COSIPY,791,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,898,20261216,train,2005,-1.3590157778707794,-1.257
+AG,structured student,LUPI L2,COSIPY,920,20261214,train,2005,-1.4696147630300551,-1.257
+AG,structured student,LUPI L2,COSIPY,927,20261216,train,2005,-0.9384751269330421,-1.257
+AG,structured student,LUPI L2,COSIPY,16,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,81,20261217,train,2006,-0.6979302458286668,-1.388
+AG,structured student,LUPI L2,COSIPY,113,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,135,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,141,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,159,20261214,train,2006,-1.1956718125654129,-1.388
+AG,structured student,LUPI L2,COSIPY,202,20261216,train,2006,-0.37228708022928575,-1.388
+AG,structured student,LUPI L2,COSIPY,328,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,356,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,376,20261218,train,2006,-1.1936303761335687,-1.388
+AG,structured student,LUPI L2,COSIPY,436,20261214,train,2006,-1.1956718125654129,-1.388
+AG,structured student,LUPI L2,COSIPY,448,20261217,train,2006,-1.0794484871926922,-1.388
+AG,structured student,LUPI L2,COSIPY,563,20261212,train,2006,-1.120157852489664,-1.388
+AG,structured student,LUPI L2,COSIPY,623,20261214,train,2006,-0.4702478842145067,-1.388
+AG,structured student,LUPI L2,COSIPY,791,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,898,20261216,train,2006,-0.8523098709546055,-1.388
+AG,structured student,LUPI L2,COSIPY,920,20261214,train,2006,-1.1956718125654133,-1.388
+AG,structured student,LUPI L2,COSIPY,927,20261216,train,2006,-0.3722870802292855,-1.388
+AG,structured student,LUPI L2,COSIPY,16,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,81,20261217,train,2007,-1.0106947786588505,-1.231
+AG,structured student,LUPI L2,COSIPY,113,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,135,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,141,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,159,20261214,train,2007,-1.2545852905151527,-1.231
+AG,structured student,LUPI L2,COSIPY,202,20261216,train,2007,-0.6371414098636231,-1.231
+AG,structured student,LUPI L2,COSIPY,328,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,356,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,376,20261218,train,2007,-1.5323336918784036,-1.231
+AG,structured student,LUPI L2,COSIPY,436,20261214,train,2007,-1.2545852905151527,-1.231
+AG,structured student,LUPI L2,COSIPY,448,20261217,train,2007,-1.151165404381547,-1.231
+AG,structured student,LUPI L2,COSIPY,563,20261212,train,2007,-1.244923980236598,-1.231
+AG,structured student,LUPI L2,COSIPY,623,20261214,train,2007,-0.5206336008983037,-1.231
+AG,structured student,LUPI L2,COSIPY,791,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,898,20261216,train,2007,-1.1651522007452804,-1.231
+AG,structured student,LUPI L2,COSIPY,920,20261214,train,2007,-1.2545852905151529,-1.231
+AG,structured student,LUPI L2,COSIPY,927,20261216,train,2007,-0.6371414098636229,-1.231
+AG,structured student,LUPI L2,COSIPY,16,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,81,20261217,train,2008,0.25330869344806173,0.762
+AG,structured student,LUPI L2,COSIPY,113,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,135,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,141,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,159,20261214,train,2008,0.12743345770847878,0.762
+AG,structured student,LUPI L2,COSIPY,202,20261216,train,2008,0.44895770016213576,0.762
+AG,structured student,LUPI L2,COSIPY,328,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,356,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,376,20261218,train,2008,-0.4411598644935891,0.762
+AG,structured student,LUPI L2,COSIPY,436,20261214,train,2008,0.12743345770847878,0.762
+AG,structured student,LUPI L2,COSIPY,448,20261217,train,2008,0.07200655504174176,0.762
+AG,structured student,LUPI L2,COSIPY,563,20261212,train,2008,-0.2778123948319009,0.762
+AG,structured student,LUPI L2,COSIPY,623,20261214,train,2008,0.1902295499049661,0.762
+AG,structured student,LUPI L2,COSIPY,791,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,898,20261216,train,2008,-0.05499456869644294,0.762
+AG,structured student,LUPI L2,COSIPY,920,20261214,train,2008,0.1274334577084787,0.762
+AG,structured student,LUPI L2,COSIPY,927,20261216,train,2008,0.44895770016213593,0.762
+AG,structured student,LUPI L2,COSIPY,16,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,81,20261217,train,2009,0.19729556441519608,-0.367
+AG,structured student,LUPI L2,COSIPY,113,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,135,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,141,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,159,20261214,train,2009,-0.2311661558902096,-0.367
+AG,structured student,LUPI L2,COSIPY,202,20261216,train,2009,0.5473812440157828,-0.367
+AG,structured student,LUPI L2,COSIPY,328,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,356,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,376,20261218,train,2009,-0.5364627228552267,-0.367
+AG,structured student,LUPI L2,COSIPY,436,20261214,train,2009,-0.2311661558902096,-0.367
+AG,structured student,LUPI L2,COSIPY,448,20261217,train,2009,-0.09281161513022905,-0.367
+AG,structured student,LUPI L2,COSIPY,563,20261212,train,2009,-0.5509206373207131,-0.367
+AG,structured student,LUPI L2,COSIPY,623,20261214,train,2009,0.8330036291256574,-0.367
+AG,structured student,LUPI L2,COSIPY,791,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,898,20261216,train,2009,-0.23470237158557222,-0.367
+AG,structured student,LUPI L2,COSIPY,920,20261214,train,2009,-0.2311661558902095,-0.367
+AG,structured student,LUPI L2,COSIPY,927,20261216,train,2009,0.5473812440157828,-0.367
+AG,structured student,LUPI L2,COSIPY,16,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,81,20261217,val,2010,-1.2881498843522572,-0.757
+AG,structured student,LUPI L2,COSIPY,113,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,135,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,141,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,159,20261214,val,2010,-1.7241757339140338,-0.757
+AG,structured student,LUPI L2,COSIPY,202,20261216,val,2010,-0.7322675179805535,-0.757
+AG,structured student,LUPI L2,COSIPY,328,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,356,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,376,20261218,val,2010,-1.8576147642841836,-0.757
+AG,structured student,LUPI L2,COSIPY,436,20261214,val,2010,-1.7241757339140338,-0.757
+AG,structured student,LUPI L2,COSIPY,448,20261217,val,2010,-1.6265913397745766,-0.757
+AG,structured student,LUPI L2,COSIPY,563,20261212,val,2010,-1.9236708176029704,-0.757
+AG,structured student,LUPI L2,COSIPY,623,20261214,val,2010,-0.3394132149952721,-0.757
+AG,structured student,LUPI L2,COSIPY,791,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,898,20261216,val,2010,-1.487328870551567,-0.757
+AG,structured student,LUPI L2,COSIPY,920,20261214,val,2010,-1.724175733914034,-0.757
+AG,structured student,LUPI L2,COSIPY,927,20261216,val,2010,-0.7322675179805532,-0.757
+AG,structured student,LUPI L2,COSIPY,16,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,81,20261217,val,2011,-0.7721727464725998,-0.226
+AG,structured student,LUPI L2,COSIPY,113,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,135,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,141,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,159,20261214,val,2011,-0.8000565714819239,-0.226
+AG,structured student,LUPI L2,COSIPY,202,20261216,val,2011,-0.4088991708494398,-0.226
+AG,structured student,LUPI L2,COSIPY,328,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,356,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,376,20261218,val,2011,-1.200842867593529,-0.226
+AG,structured student,LUPI L2,COSIPY,436,20261214,val,2011,-0.8000565714819239,-0.226
+AG,structured student,LUPI L2,COSIPY,448,20261217,val,2011,-0.7146083759533806,-0.226
+AG,structured student,LUPI L2,COSIPY,563,20261212,val,2011,-0.8830093756241775,-0.226
+AG,structured student,LUPI L2,COSIPY,623,20261214,val,2011,-0.6926268624800512,-0.226
+AG,structured student,LUPI L2,COSIPY,791,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,898,20261216,val,2011,-0.7984599801356763,-0.226
+AG,structured student,LUPI L2,COSIPY,920,20261214,val,2011,-0.8000565714819239,-0.226
+AG,structured student,LUPI L2,COSIPY,927,20261216,val,2011,-0.4088991708494398,-0.226
+AG,structured student,LUPI L2,COSIPY,16,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,81,20261217,test,2012,-0.23882551949866107,-0.062
+AG,structured student,LUPI L2,COSIPY,113,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,135,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,141,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,159,20261214,test,2012,-0.6771607807548617,-0.062
+AG,structured student,LUPI L2,COSIPY,202,20261216,test,2012,-0.0558312453394884,-0.062
+AG,structured student,LUPI L2,COSIPY,328,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,356,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,376,20261218,test,2012,-0.8086956591520318,-0.062
+AG,structured student,LUPI L2,COSIPY,436,20261214,test,2012,-0.6771607807548617,-0.062
+AG,structured student,LUPI L2,COSIPY,448,20261217,test,2012,-0.4553784974968115,-0.062
+AG,structured student,LUPI L2,COSIPY,563,20261212,test,2012,-0.6236538042596402,-0.062
+AG,structured student,LUPI L2,COSIPY,623,20261214,test,2012,-0.2431494974257776,-0.062
+AG,structured student,LUPI L2,COSIPY,791,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,898,20261216,test,2012,-0.4279856455565726,-0.062
+AG,structured student,LUPI L2,COSIPY,920,20261214,test,2012,-0.6771607807548617,-0.062
+AG,structured student,LUPI L2,COSIPY,927,20261216,test,2012,-0.05583124533948842,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,train,2004,,-0.848
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,train,2005,-1.8622817076007074,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,train,2005,-2.246237132009695,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,train,2005,-1.8622817076007074,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,train,2005,-1.814295672329496,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,train,2005,-1.7034698161598527,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,train,2005,-1.7034698161598527,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,train,2005,-1.814295672329496,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,train,2005,-1.41211330230604,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,train,2005,-1.7034698161598527,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,train,2005,-2.235502884282063,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,train,2005,-2.0093111807055517,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,train,2005,-1.3329016792581514,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,train,2005,-2.246237132009695,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,train,2005,-1.444785939283417,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,train,2005,-1.6545661033280585,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,train,2005,-1.8622817076007074,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,train,2005,-1.8622817076007077,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,train,2005,-1.4730005971317872,-1.257
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,train,2006,-0.8512995056808602,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,train,2006,-1.3726717686246745,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,train,2006,-0.8512995056808602,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,train,2006,-0.8564385314342525,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,train,2006,-0.7309647561969571,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,train,2006,-0.7309647561969571,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,train,2006,-0.8564385314342525,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,train,2006,-0.709099866233729,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,train,2006,-0.7309647561969571,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,train,2006,-1.4228719333438435,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,train,2006,-1.20061072329062,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,train,2006,-0.6320292813397276,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,train,2006,-1.3726717686246745,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,train,2006,-0.5270035392088779,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,train,2006,-0.8924862470500635,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,train,2006,-0.8512995056808602,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,train,2006,-0.8512995056808599,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,train,2006,-0.4441595205269588,-1.388
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,train,2007,-1.2244105573331483,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,train,2007,-1.1823531636036866,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,train,2007,-0.8005078065536809,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,train,2007,-0.8005078065536809,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,train,2007,-1.1823531636036866,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,train,2007,-0.8225399255057346,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,train,2007,-0.8005078065536809,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,train,2007,-1.1635289397828836,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,train,2007,-1.470859146364543,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,train,2007,-1.0287772513257025,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,train,2007,-1.2244105573331483,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,train,2007,-0.8692114553762816,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,train,2007,-1.124681032085768,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,train,2007,-0.8394989100160016,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,train,2007,-0.6716698074560761,-1.231
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,train,2008,-0.07567056274037688,0.762
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,train,2008,0.06105457904544512,0.762
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,train,2008,-0.07567056274037688,0.762
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,train,2008,0.05449278524722099,0.762
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,train,2008,-0.03128081396772459,0.762
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,train,2008,-0.03128081396772459,0.762
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,train,2008,0.05449278524722099,0.762
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,train,2008,-0.06509758185527806,0.762
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,train,2008,-0.03128081396772459,0.762
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,train,2008,-0.2992292586089974,0.762
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,train,2008,-0.2540795170909141,0.762
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,train,2008,0.43707319555935803,0.762
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,train,2008,0.06105457904544512,0.762
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,train,2008,0.18960189098568456,0.762
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,train,2008,-0.12667189477815205,0.762
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,train,2008,-0.07567056274037688,0.762
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,train,2008,-0.07567056274037691,0.762
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,train,2008,0.10105977262821254,0.762
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,train,2009,0.4519613760404795,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,train,2009,0.4150320461302563,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,train,2009,0.4519613760404795,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,train,2009,0.5671230354856246,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,train,2009,0.3942201444847357,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,train,2009,0.3942201444847357,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,train,2009,0.5671230354856246,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,train,2009,0.20767880765625524,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,train,2009,0.3942201444847357,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,train,2009,0.1108300523571942,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,train,2009,0.06442624635795835,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,train,2009,0.27164818542251384,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,train,2009,0.4150320461302563,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,train,2009,0.44700863883259523,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,train,2009,0.15844755802743488,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,train,2009,0.4519613760404795,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,train,2009,0.4519613760404794,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,train,2009,0.5685053305557894,-0.367
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,val,2010,-0.6536468954311634,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,val,2010,-1.2068014570914571,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,val,2010,-0.941539705591733,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,val,2010,-0.941539705591733,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,val,2010,-1.2068014570914571,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,val,2010,-1.0058962575093353,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,val,2010,-0.941539705591733,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,val,2010,-1.1052635278236658,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,val,2010,-1.6297817758236381,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,val,2010,-1.4236425629938987,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,val,2010,-0.6536468954311634,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,val,2010,-1.239568781545655,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,val,2010,-1.2825044811856345,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,val,2010,-0.8152907431431295,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,val,2010,-0.836088339903368,-0.757
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,val,2011,-1.2943605129867592,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,val,2011,-1.07416797616332,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,val,2011,-0.9651239794394688,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,val,2011,-0.9651239794394688,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,val,2011,-1.07416797616332,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,val,2011,-0.9447675734469548,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,val,2011,-0.9651239794394688,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,val,2011,-1.2631226111206066,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,val,2011,-1.4838601955512354,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,val,2011,-0.5182504506132034,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,val,2011,-1.2943605129867592,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,val,2011,-0.8861744646847088,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,val,2011,-1.1338760073835668,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,val,2011,-1.0084420313866371,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,val,2011,-0.8852071154017235,-0.226
+AG,structured student,LUPI L2_annual,COSIPY,16,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,81,20261215,test,2012,-0.6822794155393925,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,113,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,135,20261212,test,2012,-0.3423037292034445,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,141,20261217,test,2012,-0.30028856791263514,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,159,20261217,test,2012,-0.30028856791263514,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,202,20261212,test,2012,-0.3423037292034445,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,328,20261213,test,2012,-0.36582171827192883,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,356,20261217,test,2012,-0.30028856791263514,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,376,20261211,test,2012,-0.8072413322224717,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,436,20261215,test,2012,-0.7640820329676276,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,448,20261216,test,2012,-0.07083587852466584,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,563,20261215,test,2012,-0.6822794155393925,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,623,20261219,test,2012,-0.11686646876684183,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,791,20261216,test,2012,-0.4831532013073283,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,898,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,920,20261210,test,2012,-0.435342910975658,-0.062
+AG,structured student,LUPI L2_annual,COSIPY,927,20261210,test,2012,-0.15721001199028378,-0.062
+AG,structured student,L2_phaseT,COSIPY,16,20261215,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,81,20261217,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,113,20261218,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,135,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,141,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,159,20261213,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,202,20261217,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,328,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,356,20261218,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,376,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,436,20261219,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,448,20261211,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,563,20261215,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,623,20261217,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,791,20261218,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,898,20261210,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,920,20261215,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,927,20261215,train,2004,,-0.848
+AG,structured student,L2_phaseT,COSIPY,16,20261215,train,2005,-1.266484520470138,-1.257
+AG,structured student,L2_phaseT,COSIPY,81,20261217,train,2005,-1.4784141354231435,-1.257
+AG,structured student,L2_phaseT,COSIPY,113,20261218,train,2005,-1.135876102764148,-1.257
+AG,structured student,L2_phaseT,COSIPY,135,20261216,train,2005,-1.200765977308815,-1.257
+AG,structured student,L2_phaseT,COSIPY,141,20261216,train,2005,-1.3844122442718902,-1.257
+AG,structured student,L2_phaseT,COSIPY,159,20261213,train,2005,-1.1866227035910248,-1.257
+AG,structured student,L2_phaseT,COSIPY,202,20261217,train,2005,-1.463817258654372,-1.257
+AG,structured student,L2_phaseT,COSIPY,328,20261216,train,2005,-1.2466608810663904,-1.257
+AG,structured student,L2_phaseT,COSIPY,356,20261218,train,2005,-1.3081387560689195,-1.257
+AG,structured student,L2_phaseT,COSIPY,376,20261216,train,2005,-1.9528494892687172,-1.257
+AG,structured student,L2_phaseT,COSIPY,436,20261219,train,2005,-1.350668180493227,-1.257
+AG,structured student,L2_phaseT,COSIPY,448,20261211,train,2005,-1.0944406582832762,-1.257
+AG,structured student,L2_phaseT,COSIPY,563,20261215,train,2005,-1.3245222482129004,-1.257
+AG,structured student,L2_phaseT,COSIPY,623,20261217,train,2005,-1.4423586041779204,-1.257
+AG,structured student,L2_phaseT,COSIPY,791,20261218,train,2005,-1.2823224653917857,-1.257
+AG,structured student,L2_phaseT,COSIPY,898,20261210,train,2005,-1.7401417120640554,-1.257
+AG,structured student,L2_phaseT,COSIPY,920,20261215,train,2005,-1.1999771017543672,-1.257
+AG,structured student,L2_phaseT,COSIPY,927,20261215,train,2005,-1.1346206803275598,-1.257
+AG,structured student,L2_phaseT,COSIPY,16,20261215,train,2006,-0.8353926742047407,-1.388
+AG,structured student,L2_phaseT,COSIPY,81,20261217,train,2006,-0.8476911840700273,-1.388
+AG,structured student,L2_phaseT,COSIPY,113,20261218,train,2006,-0.711979277517575,-1.388
+AG,structured student,L2_phaseT,COSIPY,135,20261216,train,2006,-0.6284252113735743,-1.388
+AG,structured student,L2_phaseT,COSIPY,141,20261216,train,2006,-0.8860776144112101,-1.388
+AG,structured student,L2_phaseT,COSIPY,159,20261213,train,2006,-0.8493975849624776,-1.388
+AG,structured student,L2_phaseT,COSIPY,202,20261217,train,2006,-0.9025927264110869,-1.388
+AG,structured student,L2_phaseT,COSIPY,328,20261216,train,2006,-0.6734948196465997,-1.388
+AG,structured student,L2_phaseT,COSIPY,356,20261218,train,2006,-0.9352002927698997,-1.388
+AG,structured student,L2_phaseT,COSIPY,376,20261216,train,2006,-1.5117930293458397,-1.388
+AG,structured student,L2_phaseT,COSIPY,436,20261219,train,2006,-1.1633432747641284,-1.388
+AG,structured student,L2_phaseT,COSIPY,448,20261211,train,2006,-0.8302475070406269,-1.388
+AG,structured student,L2_phaseT,COSIPY,563,20261215,train,2006,-0.9231476861973216,-1.388
+AG,structured student,L2_phaseT,COSIPY,623,20261217,train,2006,-0.8504346716092522,-1.388
+AG,structured student,L2_phaseT,COSIPY,791,20261218,train,2006,-0.8186138152931253,-1.388
+AG,structured student,L2_phaseT,COSIPY,898,20261210,train,2006,-1.1684878444930427,-1.388
+AG,structured student,L2_phaseT,COSIPY,920,20261215,train,2006,-0.9380422326828698,-1.388
+AG,structured student,L2_phaseT,COSIPY,927,20261215,train,2006,-0.6990548201173165,-1.388
+AG,structured student,L2_phaseT,COSIPY,16,20261215,train,2007,-0.944775233175031,-1.231
+AG,structured student,L2_phaseT,COSIPY,81,20261217,train,2007,-1.144411967868267,-1.231
+AG,structured student,L2_phaseT,COSIPY,113,20261218,train,2007,-0.8233748747346438,-1.231
+AG,structured student,L2_phaseT,COSIPY,135,20261216,train,2007,-0.9068231528574454,-1.231
+AG,structured student,L2_phaseT,COSIPY,141,20261216,train,2007,-1.1867331466715454,-1.231
+AG,structured student,L2_phaseT,COSIPY,159,20261213,train,2007,-0.9826061573211903,-1.231
+AG,structured student,L2_phaseT,COSIPY,202,20261217,train,2007,-1.112460875048717,-1.231
+AG,structured student,L2_phaseT,COSIPY,328,20261216,train,2007,-0.9508101858333402,-1.231
+AG,structured student,L2_phaseT,COSIPY,356,20261218,train,2007,-1.0758111472727494,-1.231
+AG,structured student,L2_phaseT,COSIPY,376,20261216,train,2007,-1.689079817216096,-1.231
+AG,structured student,L2_phaseT,COSIPY,436,20261219,train,2007,-1.2033389530346892,-1.231
+AG,structured student,L2_phaseT,COSIPY,448,20261211,train,2007,-0.9176830716437514,-1.231
+AG,structured student,L2_phaseT,COSIPY,563,20261215,train,2007,-1.0406496567188783,-1.231
+AG,structured student,L2_phaseT,COSIPY,623,20261217,train,2007,-1.091634496855878,-1.231
+AG,structured student,L2_phaseT,COSIPY,791,20261218,train,2007,-1.048491218369901,-1.231
+AG,structured student,L2_phaseT,COSIPY,898,20261210,train,2007,-1.4546756901951758,-1.231
+AG,structured student,L2_phaseT,COSIPY,920,20261215,train,2007,-0.9925110471010016,-1.231
+AG,structured student,L2_phaseT,COSIPY,927,20261215,train,2007,-0.8590393874946228,-1.231
+AG,structured student,L2_phaseT,COSIPY,16,20261215,train,2008,-0.11010365447843315,0.762
+AG,structured student,L2_phaseT,COSIPY,81,20261217,train,2008,0.2362469300403186,0.762
+AG,structured student,L2_phaseT,COSIPY,113,20261218,train,2008,0.45300028270543846,0.762
+AG,structured student,L2_phaseT,COSIPY,135,20261216,train,2008,0.11367644530467479,0.762
+AG,structured student,L2_phaseT,COSIPY,141,20261216,train,2008,-0.0272750001496411,0.762
+AG,structured student,L2_phaseT,COSIPY,159,20261213,train,2008,0.2666047353300828,0.762
+AG,structured student,L2_phaseT,COSIPY,202,20261217,train,2008,0.0388542838412274,0.762
+AG,structured student,L2_phaseT,COSIPY,328,20261216,train,2008,0.08061802076868649,0.762
+AG,structured student,L2_phaseT,COSIPY,356,20261218,train,2008,0.06384059116208478,0.762
+AG,structured student,L2_phaseT,COSIPY,376,20261216,train,2008,-0.38425489662457085,0.762
+AG,structured student,L2_phaseT,COSIPY,436,20261219,train,2008,-0.42222319825722937,0.762
+AG,structured student,L2_phaseT,COSIPY,448,20261211,train,2008,0.48719525564905974,0.762
+AG,structured student,L2_phaseT,COSIPY,563,20261215,train,2008,-0.14971018424483723,0.762
+AG,structured student,L2_phaseT,COSIPY,623,20261217,train,2008,0.136622461037453,0.762
+AG,structured student,L2_phaseT,COSIPY,791,20261218,train,2008,0.3452365312690905,0.762
+AG,structured student,L2_phaseT,COSIPY,898,20261210,train,2008,-0.28211064987488277,0.762
+AG,structured student,L2_phaseT,COSIPY,920,20261215,train,2008,0.06189604806839414,0.762
+AG,structured student,L2_phaseT,COSIPY,927,20261215,train,2008,0.22940862463408837,0.762
+AG,structured student,L2_phaseT,COSIPY,16,20261215,train,2009,-0.07393144298544849,-0.367
+AG,structured student,L2_phaseT,COSIPY,81,20261217,train,2009,0.019436459529982304,-0.367
+AG,structured student,L2_phaseT,COSIPY,113,20261218,train,2009,0.08652361774724605,-0.367
+AG,structured student,L2_phaseT,COSIPY,135,20261216,train,2009,-0.08443523831692576,-0.367
+AG,structured student,L2_phaseT,COSIPY,141,20261216,train,2009,-0.280813012747147,-0.367
+AG,structured student,L2_phaseT,COSIPY,159,20261213,train,2009,-0.03304902872137353,-0.367
+AG,structured student,L2_phaseT,COSIPY,202,20261217,train,2009,0.21728412475769618,-0.367
+AG,structured student,L2_phaseT,COSIPY,328,20261216,train,2009,-0.13803759677842425,-0.367
+AG,structured student,L2_phaseT,COSIPY,356,20261218,train,2009,-0.18976802960484299,-0.367
+AG,structured student,L2_phaseT,COSIPY,376,20261216,train,2009,-0.8222040850587647,-0.367
+AG,structured student,L2_phaseT,COSIPY,436,20261219,train,2009,-0.4033279928677123,-0.367
+AG,structured student,L2_phaseT,COSIPY,448,20261211,train,2009,0.06980468344492355,-0.367
+AG,structured student,L2_phaseT,COSIPY,563,20261215,train,2009,-0.13021883743239682,-0.367
+AG,structured student,L2_phaseT,COSIPY,623,20261217,train,2009,0.25198325661749144,-0.367
+AG,structured student,L2_phaseT,COSIPY,791,20261218,train,2009,-0.0860085449800978,-0.367
+AG,structured student,L2_phaseT,COSIPY,898,20261210,train,2009,-0.30526053787398394,-0.367
+AG,structured student,L2_phaseT,COSIPY,920,20261215,train,2009,0.02920534810007948,-0.367
+AG,structured student,L2_phaseT,COSIPY,927,20261215,train,2009,0.16556081192479066,-0.367
+AG,structured student,L2_phaseT,COSIPY,16,20261215,val,2010,-0.8369189882194394,-0.757
+AG,structured student,L2_phaseT,COSIPY,81,20261217,val,2010,-1.500547955881265,-0.757
+AG,structured student,L2_phaseT,COSIPY,113,20261218,val,2010,-1.331401740535962,-0.757
+AG,structured student,L2_phaseT,COSIPY,135,20261216,val,2010,-1.368178248617971,-0.757
+AG,structured student,L2_phaseT,COSIPY,141,20261216,val,2010,-1.5782879834092085,-0.757
+AG,structured student,L2_phaseT,COSIPY,159,20261213,val,2010,-1.3950111410835666,-0.757
+AG,structured student,L2_phaseT,COSIPY,202,20261217,val,2010,-1.2016669893787246,-0.757
+AG,structured student,L2_phaseT,COSIPY,328,20261216,val,2010,-1.4283099511547963,-0.757
+AG,structured student,L2_phaseT,COSIPY,356,20261218,val,2010,-1.5483620990496028,-0.757
+AG,structured student,L2_phaseT,COSIPY,376,20261216,val,2010,-2.1671439976804248,-0.757
+AG,structured student,L2_phaseT,COSIPY,436,20261219,val,2010,-1.5045460514437299,-0.757
+AG,structured student,L2_phaseT,COSIPY,448,20261211,val,2010,-1.0099251942571283,-0.757
+AG,structured student,L2_phaseT,COSIPY,563,20261215,val,2010,-0.9146792903482517,-0.757
+AG,structured student,L2_phaseT,COSIPY,623,20261217,val,2010,-1.1787362328802427,-0.757
+AG,structured student,L2_phaseT,COSIPY,791,20261218,val,2010,-1.451943651098766,-0.757
+AG,structured student,L2_phaseT,COSIPY,898,20261210,val,2010,-1.4013347059570505,-0.757
+AG,structured student,L2_phaseT,COSIPY,920,20261215,val,2010,-1.146129700773722,-0.757
+AG,structured student,L2_phaseT,COSIPY,927,20261215,val,2010,-0.8146709860391235,-0.757
+AG,structured student,L2_phaseT,COSIPY,16,20261215,val,2011,-0.7310418970238656,-0.226
+AG,structured student,L2_phaseT,COSIPY,81,20261217,val,2011,-0.7808504727021525,-0.226
+AG,structured student,L2_phaseT,COSIPY,113,20261218,val,2011,-0.3399758737912476,-0.226
+AG,structured student,L2_phaseT,COSIPY,135,20261216,val,2011,-0.6472149347578814,-0.226
+AG,structured student,L2_phaseT,COSIPY,141,20261216,val,2011,-0.7643427811727552,-0.226
+AG,structured student,L2_phaseT,COSIPY,159,20261213,val,2011,-0.44678979888812487,-0.226
+AG,structured student,L2_phaseT,COSIPY,202,20261217,val,2011,-0.9473148543790259,-0.226
+AG,structured student,L2_phaseT,COSIPY,328,20261216,val,2011,-0.6754724796905357,-0.226
+AG,structured student,L2_phaseT,COSIPY,356,20261218,val,2011,-0.6466845166483751,-0.226
+AG,structured student,L2_phaseT,COSIPY,376,20261216,val,2011,-1.1711671765921843,-0.226
+AG,structured student,L2_phaseT,COSIPY,436,20261219,val,2011,-1.257963128963674,-0.226
+AG,structured student,L2_phaseT,COSIPY,448,20261211,val,2011,-0.303780501888162,-0.226
+AG,structured student,L2_phaseT,COSIPY,563,20261215,val,2011,-0.8417162348481663,-0.226
+AG,structured student,L2_phaseT,COSIPY,623,20261217,val,2011,-0.9341930450404892,-0.226
+AG,structured student,L2_phaseT,COSIPY,791,20261218,val,2011,-0.46587931157930573,-0.226
+AG,structured student,L2_phaseT,COSIPY,898,20261210,val,2011,-1.1296745774892563,-0.226
+AG,structured student,L2_phaseT,COSIPY,920,20261215,val,2011,-0.2907031210956388,-0.226
+AG,structured student,L2_phaseT,COSIPY,927,20261215,val,2011,-0.5328746392522087,-0.226
+AG,structured student,L2_phaseT,COSIPY,16,20261215,test,2012,-0.4677167245872719,-0.062
+AG,structured student,L2_phaseT,COSIPY,81,20261217,test,2012,-0.32921704288070214,-0.062
+AG,structured student,L2_phaseT,COSIPY,113,20261218,test,2012,-0.0656425828616057,-0.062
+AG,structured student,L2_phaseT,COSIPY,135,20261216,test,2012,-0.30428389951025375,-0.062
+AG,structured student,L2_phaseT,COSIPY,141,20261216,test,2012,-0.43446946551987564,-0.062
+AG,structured student,L2_phaseT,COSIPY,159,20261213,test,2012,-0.270716632012686,-0.062
+AG,structured student,L2_phaseT,COSIPY,202,20261217,test,2012,-0.362859262351365,-0.062
+AG,structured student,L2_phaseT,COSIPY,328,20261216,test,2012,-0.3391074296613295,-0.062
+AG,structured student,L2_phaseT,COSIPY,356,20261218,test,2012,-0.3720157240921847,-0.062
+AG,structured student,L2_phaseT,COSIPY,376,20261216,test,2012,-0.9402023940011536,-0.062
+AG,structured student,L2_phaseT,COSIPY,436,20261219,test,2012,-0.9915691775631824,-0.062
+AG,structured student,L2_phaseT,COSIPY,448,20261211,test,2012,-0.037119674713793835,-0.062
+AG,structured student,L2_phaseT,COSIPY,563,20261215,test,2012,-0.5505699232296272,-0.062
+AG,structured student,L2_phaseT,COSIPY,623,20261217,test,2012,-0.3386867198177437,-0.062
+AG,structured student,L2_phaseT,COSIPY,791,20261218,test,2012,-0.14863969658992982,-0.062
+AG,structured student,L2_phaseT,COSIPY,898,20261210,test,2012,-0.7853344338361115,-0.062
+AG,structured student,L2_phaseT,COSIPY,920,20261215,test,2012,-0.050774399067660035,-0.062
+AG,structured student,L2_phaseT,COSIPY,927,20261215,test,2012,-0.26066912650665086,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,train,2004,,-0.848
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,train,2005,-1.6908479940074665,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,train,2005,-2.0244308787266907,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,train,2005,-1.6437806044700463,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,train,2005,-1.688082220055708,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,train,2005,-1.3623900324461666,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,train,2005,-1.428056365958467,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,train,2005,-1.7072196631754122,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,train,2005,-1.3378488774431518,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,train,2005,-1.510139318093872,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,train,2005,-2.0374047870453134,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,train,2005,-1.9042624709034144,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,train,2005,-1.2106373823824794,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,train,2005,-1.792114143647407,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,train,2005,-1.2159249527138531,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,train,2005,-1.3444760064638035,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,train,2005,-1.4415677434852672,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,train,2005,-1.4231295691898527,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,train,2005,-1.4397033275699451,-1.257
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,train,2006,-1.0141656963924097,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,train,2006,-0.9368112165308731,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,train,2006,-0.9270346566592187,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,train,2006,-0.8197696512151273,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,train,2006,-0.7471249355061589,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,train,2006,-0.7512180735292783,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,train,2006,-0.5873809184424098,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,train,2006,-0.7372851961229491,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,train,2006,-0.7065182648854285,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,train,2006,-1.2732011785410038,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,train,2006,-1.1003137636501346,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,train,2006,-0.7045781318238366,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,train,2006,-1.1192615920035398,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,train,2006,-0.5717268198320122,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,train,2006,-0.7247975532101856,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,train,2006,-0.6936871442630002,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,train,2006,-0.6716690409136614,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,train,2006,-0.7238232410753936,-1.388
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,train,2007,-1.3760719517092568,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,train,2007,-1.3158786602664503,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,train,2007,-1.21885420509615,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,train,2007,-0.982524481897455,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,train,2007,-0.8806514569962601,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,train,2007,-1.1241545268765905,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,train,2007,-0.9760551884589266,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,train,2007,-0.8777680269741509,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,train,2007,-1.0376047234938062,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,train,2007,-1.547978213533001,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,train,2007,-1.121438174773557,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,train,2007,-0.9198390782524931,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,train,2007,-1.4891119742182248,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,train,2007,-0.7570609767271284,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,train,2007,-1.047325952473983,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,train,2007,-1.0030048916544652,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,train,2007,-0.9820132233614599,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,train,2007,-1.0663334005317109,-1.231
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,train,2008,0.027321860820491792,0.762
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,train,2008,-0.0003191955602530779,0.762
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,train,2008,0.048236396040473965,0.762
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,train,2008,-0.03436954518606193,0.762
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,train,2008,0.030876042071825528,0.762
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,train,2008,0.19624604337466636,0.762
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,train,2008,0.18348304485503072,0.762
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,train,2008,0.03507090935140445,0.762
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,train,2008,0.16254561194870623,0.762
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,train,2008,-0.270668984216389,0.762
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,train,2008,-0.30474311362388834,0.762
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,train,2008,0.5786250416748546,0.762
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,train,2008,-0.040964842873349505,0.762
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,train,2008,0.1546277937383312,0.762
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,train,2008,0.10024275062087981,0.762
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,train,2008,0.18758756148358077,0.762
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,train,2008,0.20785716461246628,0.762
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,train,2008,0.4965170990487612,0.762
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,train,2009,-0.05523786500707996,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,train,2009,0.3577986724703452,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,train,2009,0.01430078647365808,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,train,2009,0.5325120120843218,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,train,2009,0.03748649141731437,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,train,2009,0.16475313643432316,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,train,2009,0.6726084683150452,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,train,2009,0.28795991895286704,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,train,2009,0.20942681276105493,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,train,2009,-0.26836152396302143,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,train,2009,0.15456695308427607,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,train,2009,0.08239110782517199,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,train,2009,-0.15884707056328265,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,train,2009,0.3005743481086495,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,train,2009,0.20343318270909,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,train,2009,0.21770991399299094,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,train,2009,0.2431414353860768,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,train,2009,0.2879753948220583,-0.367
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,val,2010,-1.589002697332481,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,val,2010,-1.723061738820264,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,val,2010,-1.3898615902466622,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,val,2010,-1.0537191820054848,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,val,2010,-1.0747098697644137,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,val,2010,-1.3227749545130465,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,val,2010,-1.3223025834801319,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,val,2010,-0.9934128783471107,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,val,2010,-1.3001994078749555,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,val,2010,-1.8512419106688303,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,val,2010,-1.4878736547312434,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,val,2010,-1.0232743886042996,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,val,2010,-1.70117140783555,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,val,2010,-0.9589050569500013,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,val,2010,-1.2074421608282497,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,val,2010,-1.1915046582487496,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,val,2010,-1.1715039632286248,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,val,2010,-1.1702355815331489,-0.757
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,val,2011,-1.0196068192581975,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,val,2011,-1.2984710280342373,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,val,2011,-0.9711192216904763,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,val,2011,-1.2222184751190666,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,val,2011,-0.8003785150285431,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,val,2011,-0.8226755187019407,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,val,2011,-1.0324817013555292,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,val,2011,-0.728504902272753,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,val,2011,-0.8573339144823683,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,val,2011,-1.3550584106326247,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,val,2011,-1.4685891260543946,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,val,2011,-0.4432456969569256,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,val,2011,-1.1037020782794107,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,val,2011,-0.6141295441559322,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,val,2011,-0.8437771204053961,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,val,2011,-0.8078743566818923,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,val,2011,-0.7910408385136336,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,val,2011,-0.7844972732454126,-0.226
+AG,structured student,annual_main_phaseT,COSIPY,16,20261211,test,2012,-0.43848210364914864,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,81,20261215,test,2012,-0.37068326839119403,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,113,20261210,test,2012,-0.40002306632371804,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,135,20261215,test,2012,-0.3674750263566502,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,141,20261219,test,2012,-0.4769250928234862,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,159,20261211,test,2012,-0.21910346429529892,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,202,20261215,test,2012,-0.08587613244575464,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,328,20261210,test,2012,-0.4916687808008385,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,356,20261218,test,2012,-0.2154240839354222,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,376,20261216,test,2012,-0.7231466975088704,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,436,20261218,test,2012,-0.7099129920237515,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,448,20261211,test,2012,-0.11567179528483686,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,563,20261211,test,2012,-0.5258767510290908,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,623,20261219,test,2012,-0.24333061371999526,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,791,20261216,test,2012,-0.2561349581356734,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,898,20261210,test,2012,-0.20672771966217704,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,920,20261210,test,2012,-0.18550334880095434,-0.062
+AG,structured student,annual_main_phaseT,COSIPY,927,20261213,test,2012,-0.14188515137970073,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,train,2004,,-0.848
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,train,2005,-1.08835150967097,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,train,2005,-1.143548111011229,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,train,2005,-1.2183444655707902,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,train,2005,-1.8100702117460663,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,train,2005,-1.174177510186222,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,train,2005,-0.7663229167886452,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,train,2005,-1.019496436921243,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,train,2005,-0.9424701062569455,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,train,2005,-1.0783935440569505,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,train,2005,-1.2146186730352009,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,train,2005,-1.200764147744154,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,train,2005,-1.1224776059318893,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,train,2005,-1.20654132776619,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,train,2005,-1.0008843757433938,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,train,2005,-1.5702337259352166,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,train,2005,-1.1420059344709732,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,train,2005,-1.0687055646027,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,train,2005,-0.9483102071918531,-1.257
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,train,2006,-0.7609875767057221,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,train,2006,-0.6813684278879918,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,train,2006,-0.8528673908241042,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,train,2006,-1.0215590360515097,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,train,2006,-0.8765388228202118,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,train,2006,-0.5363715779792352,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,train,2006,-0.5086340001571786,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,train,2006,-0.4055702778949308,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,train,2006,-0.6338149014131148,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,train,2006,-0.8461693336686518,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,train,2006,-0.7359667150051982,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,train,2006,-0.9680540677082325,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,train,2006,-0.8096924088453779,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,train,2006,-0.48572293900628405,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,train,2006,-1.0774477752637663,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,train,2006,-0.689863293830558,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,train,2006,-0.8804826081818419,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,train,2006,-0.42742988503562757,-1.388
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,train,2007,-0.894321384025572,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,train,2007,-0.8967183533491135,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,train,2007,-1.0653329778845837,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,train,2007,-1.3138879210298233,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,train,2007,-0.936161352489771,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,train,2007,-0.5828976299584525,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,train,2007,-0.7842169977469227,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,train,2007,-0.6914112620545205,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,train,2007,-0.8977111629627009,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,train,2007,-1.0608672978523912,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,train,2007,-0.9277948907730276,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,train,2007,-0.9746569041673798,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,train,2007,-0.9388511168591286,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,train,2007,-0.764321522916671,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,train,2007,-1.0916183287144439,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,train,2007,-0.9768620653194154,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,train,2007,-0.8413736225049248,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,train,2007,-0.7350695126590199,-1.231
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,train,2008,0.24966936188813335,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,train,2008,0.48553082156186655,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,train,2008,0.01583080866293722,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,train,2008,-0.08118921489055457,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,train,2008,-0.0698819287991093,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,train,2008,0.4230753290279733,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,train,2008,0.37256647746370175,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,train,2008,0.47180280882586006,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,train,2008,0.12390227138175733,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,train,2008,0.018689394571108728,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,train,2008,-0.057651027384288005,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,train,2008,0.04174417099760772,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,train,2008,0.20982260430994587,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,train,2008,0.409086986953757,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,train,2008,0.1836072721035085,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,train,2008,0.07950773631771146,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,train,2008,0.4893452869518903,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,train,2008,0.704054049113364,0.762
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,train,2009,-0.11437099962005949,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,train,2009,-0.01706328215600202,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,train,2009,-0.28457000487272655,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,train,2009,-0.21302046095909377,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,train,2009,-0.049207486354049486,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,train,2009,0.3233101962545545,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,train,2009,0.2425451999281114,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,train,2009,0.3629499897289618,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,train,2009,-0.1453396518841041,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,train,2009,-0.2805913353535604,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,train,2009,-0.04896943507975631,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,train,2009,-0.01717066655546173,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,train,2009,-0.16368343525459075,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,train,2009,0.27214057268673264,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,train,2009,0.02247258203693386,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,train,2009,-0.20906983910323138,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,train,2009,0.540907828126381,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,train,2009,0.3311520037456859,-0.367
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,val,2010,-1.2245573112551247,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,val,2010,-1.2330666774153631,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,val,2010,-1.4318369311434949,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,val,2010,-1.7071376845436288,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,val,2010,-1.1440072420097842,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,val,2010,-0.8085314028143678,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,val,2010,-1.1494182321117146,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,val,2010,-1.0576862128292268,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,val,2010,-1.2392755549113257,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,val,2010,-1.427677309859895,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,val,2010,-1.1985098054543701,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,val,2010,-0.9756363706872614,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,val,2010,-1.273687359879925,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,val,2010,-1.1265773076738947,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,val,2010,-1.351212683052907,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,val,2010,-1.3189117947200528,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,val,2010,-0.7010360942821071,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,val,2010,-1.0263891555526794,-0.757
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,val,2011,-0.4706833970644738,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,val,2011,-0.553293107914813,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,val,2011,-0.6014916807080712,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,val,2011,-1.1425605167432318,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,val,2011,-0.6675159786835082,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,val,2011,-0.2669121578594502,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,val,2011,-0.48195755662610695,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,val,2011,-0.4088285182550194,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,val,2011,-0.4821474329050589,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,val,2011,-0.5987552379062452,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,val,2011,-0.757845816846692,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,val,2011,-0.40932857243947496,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,val,2011,-0.5089563289522585,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,val,2011,-0.4624143041969594,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,val,2011,-0.7129397456056393,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,val,2011,-0.5344686113649785,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,val,2011,-0.16125607744426634,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,val,2011,-0.21050768914250642,-0.226
+AG,structured student,L2_phaseT_c1phys,COSIPY,16,20261214,test,2012,-0.24758138978599353,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,81,20261210,test,2012,-0.16900502897438144,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,113,20261219,test,2012,-0.31610209853518845,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,135,20261214,test,2012,-0.635079237280169,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,141,20261213,test,2012,-0.5086783827217812,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,159,20261212,test,2012,-0.0190774797236629,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,202,20261216,test,2012,-0.03574932485629423,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,328,20261216,test,2012,0.05814716142935891,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,356,20261219,test,2012,-0.19190896545447264,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,376,20261219,test,2012,-0.3127948221780522,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,436,20261218,test,2012,-0.36981727594463865,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,448,20261212,test,2012,-0.16351752744284492,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,563,20261214,test,2012,-0.28690477007345905,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,623,20261216,test,2012,-0.01790316969023701,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,791,20261219,test,2012,-0.3205603878728582,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,898,20261219,test,2012,-0.24104968342742736,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,920,20261212,test,2012,-0.1879671412746048,-0.062
+AG,structured student,L2_phaseT_c1phys,COSIPY,927,20261214,test,2012,0.1601824942347963,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,train,2004,,-0.848
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,train,2005,-1.3726922108492219,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,train,2005,-2.042951553740803,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,train,2005,-1.3724693981917213,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,train,2005,-1.6506539855065436,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,train,2005,-1.260037410159446,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,train,2005,-1.231895680551761,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,train,2005,-1.6684767787931651,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,train,2005,-1.3363250658189036,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,train,2005,-1.25902771225439,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,train,2005,-1.7854178499572964,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,train,2005,-1.7183597335143725,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,train,2005,-1.1835124239373265,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,train,2005,-1.540012923309883,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,train,2005,-1.2184103652075253,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,train,2005,-1.3791690141009434,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,train,2005,-1.3898029817496758,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,train,2005,-1.6347462323870587,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,train,2005,-0.9020071452292425,-1.257
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,train,2006,-1.0961072765527409,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,train,2006,-0.8872488793340365,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,train,2006,-0.9539829420833984,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,train,2006,-0.8609903429699005,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,train,2006,-0.7778524459448902,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,train,2006,-0.9434088301270155,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,train,2006,-0.6466808515497348,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,train,2006,-0.6328660800165015,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,train,2006,-0.7728840317849698,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,train,2006,-1.1888371363712396,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,train,2006,-0.9115236697344524,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,train,2006,-0.8131801638237905,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,train,2006,-1.3232356221691526,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,train,2006,-0.6362826455899937,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,train,2006,-1.0754312635500638,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,train,2006,-0.8162414718836415,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,train,2006,-0.7837213048947307,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,train,2006,-0.7200851596247927,-1.388
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,train,2007,-1.1698925672540947,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,train,2007,-1.4192487641872606,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,train,2007,-1.1685528681937918,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,train,2007,-1.205431502973929,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,train,2007,-0.970386126214485,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,train,2007,-1.003958135855844,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,train,2007,-1.080526846667857,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,train,2007,-0.8996306858349611,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,train,2007,-0.9749200010547528,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,train,2007,-1.4832644490035602,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,train,2007,-1.2619218926214488,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,train,2007,-0.9015251713170235,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,train,2007,-1.3586889066743328,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,train,2007,-0.9068177393782062,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,train,2007,-1.154637062291052,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,train,2007,-1.1220629085122173,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,train,2007,-1.2248653899307214,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,train,2007,-0.7254727332998059,-1.231
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,train,2008,0.17539001365872153,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,train,2008,0.2152374143968481,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,train,2008,0.19386346494909357,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,train,2008,-0.03901189784867575,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,train,2008,0.18590355691632374,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,train,2008,0.3582293768840023,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,train,2008,0.28086875623190155,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,train,2008,0.15301497176446768,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,train,2008,0.2542942477331017,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,train,2008,-0.02163250029330978,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,train,2008,-0.051162601926538494,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,train,2008,0.5398477533322874,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,train,2008,-0.10389938106141984,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,train,2008,0.27174584132365937,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,train,2008,0.12245808041956666,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,train,2008,0.26274774181547483,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,train,2008,0.4390097337817187,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,train,2008,0.5680125780429308,0.762
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,train,2009,-0.36709456608006674,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,train,2009,0.17399193187340561,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,train,2009,-0.2850223816172581,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,train,2009,-0.10173692941922202,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,train,2009,-0.04906484001803049,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,train,2009,-0.057769603050725,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,train,2009,0.26915335259021705,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,train,2009,-0.009981472295392582,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,train,2009,-0.05467634362265974,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,train,2009,-0.46770863219139563,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,train,2009,-0.08702994272234692,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,train,2009,-0.04365688478130841,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,train,2009,-0.4902247388422533,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,train,2009,0.042221583855817445,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,train,2009,-0.23228130900643554,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,train,2009,-0.13369588188481865,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,train,2009,0.0878515248127299,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,train,2009,0.23565709693531384,-0.367
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,val,2010,-1.3674583886017688,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,val,2010,-2.2399526708241506,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,val,2010,-1.3427379284327339,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,val,2010,-1.7591892993396308,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,val,2010,-1.1399749290180357,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,val,2010,-1.2189551808239527,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,val,2010,-1.8008284288373089,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,val,2010,-1.3201770709095306,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,val,2010,-1.2061665928588865,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,val,2010,-1.8858347125972006,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,val,2010,-1.8396247453800525,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,val,2010,-1.1624187964245702,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,val,2010,-1.4818752991322612,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,val,2010,-1.2340303122251444,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,val,2010,-1.363005811227766,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,val,2010,-1.446077512745557,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,val,2010,-1.6962017663624256,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,val,2010,-0.8264631399698492,-0.757
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,val,2011,-0.7226569293003838,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,val,2011,-1.162348692053184,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,val,2011,-0.646971014182896,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,val,2011,-0.9791799274104527,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,val,2011,-0.5932191600894663,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,val,2011,-0.5399507499755625,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,val,2011,-0.8763898977855225,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,val,2011,-0.7217756325092982,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,val,2011,-0.5591598800839772,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,val,2011,-0.997803853357102,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,val,2011,-1.0723680258965809,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,val,2011,-0.44607952587138594,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,val,2011,-0.9101911349917073,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,val,2011,-0.6284050879853413,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,val,2011,-0.6809120449696713,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,val,2011,-0.6638587963758932,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,val,2011,-0.7485394777986047,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,val,2011,-0.2706158613911956,-0.226
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,16,20261212,test,2012,-0.5124583419078232,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,81,20261210,test,2012,-0.2122636951417064,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,113,20261213,test,2012,-0.41965442585897667,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,135,20261218,test,2012,-0.3468664042237689,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,141,20261216,test,2012,-0.5079895595275454,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,159,20261212,test,2012,-0.38995091349500466,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,202,20261217,test,2012,-0.055683357044906664,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,328,20261213,test,2012,-0.29456549524361375,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,356,20261210,test,2012,-0.43704142811951185,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,376,20261213,test,2012,-0.5579497188729801,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,436,20261213,test,2012,-0.37296895145120823,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,448,20261211,test,2012,-0.19582999714680732,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,563,20261215,test,2012,-0.7170254269110445,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,623,20261219,test,2012,-0.2923254818175486,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,791,20261216,test,2012,-0.5314764177946047,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,898,20261218,test,2012,-0.2657315413110367,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,920,20261217,test,2012,-0.0987070945032666,-0.062
+AG,structured student,annual_main_phaseT_c1phys,COSIPY,927,20261216,test,2012,-0.17201649092504587,-0.062
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,train,2004,,-0.848
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,train,2005,-1.560308135060026,-1.257
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,train,2006,-0.9652887365737753,-1.388
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,train,2007,-1.1845246375275789,-1.231
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,train,2008,-0.044331229554640444,0.762
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,train,2009,-0.28784135367159397,-0.367
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,val,2010,-1.7165396520099199,-0.757
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,val,2011,-0.9000228787500814,-0.226
+AG,structured student,Oerlemans annual (main),TropSEB,495,20261219,test,2012,-0.5127556324226686,-0.062
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,train,2004,,-0.848
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,train,2005,-1.4696147630300556,-1.257
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,train,2006,-1.1956718125654133,-1.388
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,train,2007,-1.2545852905151529,-1.231
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,train,2008,0.12743345770847897,0.762
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,train,2009,-0.23116615589020945,-0.367
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,val,2010,-1.724175733914034,-0.757
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,val,2011,-0.8000565714819234,-0.226
+AG,structured student,Oerlemans annual albedo_free,TropSEB,495,20261214,test,2012,-0.6771607807548615,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,train,2005,-1.1040661600112511,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,train,2005,-1.0754259484360535,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,train,2005,-1.0706525798401876,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,train,2005,-1.051559105456721,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,train,2005,-0.9895053137104595,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,train,2005,-0.9274515219641978,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,train,2005,-0.9131314161765985,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,train,2005,-0.8844912046014011,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,train,2005,-0.9322248905600644,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,train,2005,-1.280680798058302,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,train,2005,-1.1708933203533791,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,train,2005,-0.8367575186427368,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,train,2005,-1.213853637716175,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,train,2005,-0.8558509930262033,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,train,2005,-1.0420123682649878,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,train,2005,-0.9895053137104595,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,train,2005,-0.9083580475807318,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,train,2005,-0.7556102525130114,-1.257
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,train,2006,-0.8284493929642164,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,train,2006,-0.7955287791749697,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,train,2006,-0.7900420102100949,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,train,2006,-0.7680949343505967,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,train,2006,-0.6967669378072283,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,train,2006,-0.6254389412638613,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,train,2006,-0.6089786343692376,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,train,2006,-0.5760580205799912,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,train,2006,-0.6309257102287352,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,train,2006,-1.0314598446645713,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,train,2006,-0.9052641584724592,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,train,2006,-0.521190330931246,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,train,2006,-0.9546450791563288,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,train,2006,-0.543137406790744,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,train,2006,-0.7571213964208482,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,train,2006,-0.6967669378072283,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,train,2006,-0.6034918654043632,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,train,2006,-0.42791525852838025,-1.388
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,train,2007,-0.9966551888196413,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,train,2007,-0.9662211748240314,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,train,2007,-0.9611488391580971,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,train,2007,-0.9408594964943585,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,train,2007,-0.8749191328372038,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,train,2007,-0.8089787691800505,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,train,2007,-0.7937617621822459,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,train,2007,-0.7633277481866364,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,train,2007,-0.8140511048459851,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,train,2007,-1.184331608459233,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,train,2007,-1.0676678881427313,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,train,2007,-0.7126043915272876,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,train,2007,-1.113318909136145,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,train,2007,-0.7328937341910273,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,train,2007,-0.9307148251624883,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,train,2007,-0.8749191328372038,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,train,2007,-0.7886894265163108,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,train,2007,-0.6263746852063942,-1.231
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,train,2008,-0.15292353836641104,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,train,2008,-0.11605120758672645,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,train,2008,-0.1099058191234457,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,train,2008,-0.08532426527032262,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,train,2008,-0.005434215247672385,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,train,2008,0.07445583477497755,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,train,2008,0.09289200016482013,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,train,2008,0.12976433094450496,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,train,2008,0.0683104463116968,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,train,2008,-0.38030291150779977,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,train,2008,-0.23895897685234208,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,train,2008,0.19121821557731258,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,train,2008,-0.29426747302186934,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,train,2008,0.16663666172418928,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,train,2008,-0.07303348834376097,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,train,2008,-0.005434215247672385,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,train,2008,0.09903738862810083,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,train,2008,0.2956898194530855,0.762
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,train,2009,-0.7653953343350904,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,train,2009,-0.7250347052226398,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,train,2009,-0.7183079337038979,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,train,2009,-0.6914008476289308,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,train,2009,-0.6039528178852882,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,train,2009,-0.5165047881416451,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,train,2009,-0.4963244735854199,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,train,2009,-0.45596384447296945,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,train,2009,-0.523231559660387,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,train,2009,-1.0142858805285357,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,train,2009,-0.8595701355974753,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,train,2009,-0.3886961292855521,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,train,2009,-0.9201110792661508,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,train,2009,-0.4156032153605191,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,train,2009,-0.6779473045914474,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,train,2009,-0.6039528178852882,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,train,2009,-0.4895977020666782,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,train,2009,-0.27434101346694206,-0.367
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,val,2010,-2.288151390218241,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,val,2010,-2.2587011883046726,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,val,2010,-2.2537928213190814,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,val,2010,-2.2341593533767066,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,val,2010,-2.1703505825639793,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,val,2010,-2.1065418117512515,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,val,2010,-2.0918167107944696,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,val,2010,-2.0623665088809036,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,val,2010,-2.111450178736847,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,val,2010,-2.4697609686852298,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,val,2010,-2.3568685280165593,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,val,2010,-2.013282839024963,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,val,2010,-2.4010438308869086,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,val,2010,-2.0329163069673393,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,val,2010,-2.2243426194055163,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,val,2010,-2.1703505825639793,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,val,2010,-2.086908343808873,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,val,2010,-1.9298406002698625,-0.757
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,val,2011,-0.5652706298831078,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,val,2011,-0.5353170126767167,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,val,2011,-0.5303247431423177,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,val,2011,-0.5103556650047238,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,val,2011,-0.44545616105754376,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,val,2011,-0.3805566571103634,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,val,2011,-0.36557984850716824,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,val,2011,-0.3356262313007772,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,val,2011,-0.3855489266447619,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,val,2011,-0.749984602655851,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,val,2011,-0.6351624033646861,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,val,2011,-0.28570353595679254,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,val,2011,-0.6800928291742724,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,val,2011,-0.30567261409438645,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,val,2011,-0.500371125935927,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,val,2011,-0.44545616105754376,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,val,2011,-0.3605875789727698,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,val,2011,-0.20083495387201858,-0.226
+AG,TI (teacher-calibrated),DD,COSIPY,16,-1,test,2012,-0.3586246233753481,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,81,-1,test,2012,-0.3233653318826823,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,113,-1,test,2012,-0.31748878330057134,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,135,-1,test,2012,-0.2939825889721271,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,141,-1,test,2012,-0.21758745740468427,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,159,-1,test,2012,-0.14119232583724128,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,202,-1,test,2012,-0.12356268009090826,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,328,-1,test,2012,-0.0883033885982423,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,356,-1,test,2012,-0.1470688744193523,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,376,-1,test,2012,-0.5760569209134551,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,436,-1,test,2012,-0.4408963035249019,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,448,-1,test,2012,-0.02953790277713246,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,563,-1,test,2012,-0.49378524076390107,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,623,-1,test,2012,-0.05304409710557646,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,791,-1,test,2012,-0.28222949180790513,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,898,-1,test,2012,-0.21758745740468427,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,920,-1,test,2012,-0.11768613150879724,-0.062
+AG,TI (teacher-calibrated),DD,COSIPY,927,-1,test,2012,0.07036342311875471,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,train,2005,-1.0758792653202718,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,train,2005,-1.050598817256262,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,train,2005,-1.050598817256262,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,train,2005,-1.050598817256262,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,train,2005,-0.9891796456195487,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,train,2005,-0.9025394322910866,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,train,2005,-0.9025394322910866,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,train,2005,-0.9025394322910866,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,train,2005,-0.9025394322910866,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,train,2005,-1.249797131191528,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,train,2005,-1.173437107651913,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,train,2005,-0.8147270579655619,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,train,2005,-1.173437107651913,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,train,2005,-0.8147270579655619,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,train,2005,-1.050598817256262,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,train,2005,-0.9891796456195487,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,train,2005,-0.9025394322910866,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,train,2005,-0.7265316965772686,-1.257
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,train,2006,-0.8168188996450454,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,train,2006,-0.7910959630927101,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,train,2006,-0.7910959630927101,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,train,2006,-0.7910959630927101,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,train,2006,-0.7196199860905966,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,train,2006,-0.6253779180472279,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,train,2006,-0.6253779180472279,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,train,2006,-0.6253779180472279,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,train,2006,-0.6253779180472279,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,train,2006,-1.018434797419467,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,train,2006,-0.9340478572957305,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,train,2006,-0.5309045085249848,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,train,2006,-0.9340478572957305,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,train,2006,-0.5309045085249848,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,train,2006,-0.7910959630927101,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,train,2006,-0.7196199860905966,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,train,2006,-0.6253779180472279,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,train,2006,-0.43639388963635045,-1.388
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,train,2007,-0.9833377344386024,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,train,2007,-0.9552706655026756,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,train,2007,-0.9552706655026756,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,train,2007,-0.9552706655026756,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,train,2007,-0.8892747131329596,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,train,2007,-0.7933367867442024,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,train,2007,-0.7933367867442024,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,train,2007,-0.7933367867442024,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,train,2007,-0.7933367867442024,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,train,2007,-1.163686160726394,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,train,2007,-1.0872625143122678,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,train,2007,-0.6981245060841715,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,train,2007,-1.0872625143122678,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,train,2007,-0.6981245060841715,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,train,2007,-0.9552706655026756,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,train,2007,-0.8892747131329596,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,train,2007,-0.7933367867442024,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,train,2007,-0.6029710913458913,-1.231
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,train,2008,-0.1350032056421942,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,train,2008,-0.11704211500915485,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,train,2008,-0.11704211500915485,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,train,2008,-0.11704211500915485,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,train,2008,-0.020636974993181855,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,train,2008,0.09231636826382941,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,train,2008,0.09231636826382941,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,train,2008,0.09231636826382941,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,train,2008,0.09231636826382941,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,train,2008,-0.36394773317690854,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,train,2008,-0.3098523233906525,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,train,2008,0.20514801320276682,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,train,2008,-0.3098523233906525,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,train,2008,0.20514801320276682,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,train,2008,-0.11704211500915485,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,train,2008,-0.020636974993181855,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,train,2008,0.09231636826382941,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,train,2008,0.3179796459896948,0.762
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,train,2009,-0.7306247415370564,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,train,2009,-0.6940541175046887,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,train,2009,-0.6940541175046887,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,train,2009,-0.6940541175046887,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,train,2009,-0.6065408929364172,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,train,2009,-0.49260518306000395,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,train,2009,-0.49260518306000395,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,train,2009,-0.49260518306000395,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,train,2009,-0.49260518306000395,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,train,2009,-0.9787610449225282,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,train,2009,-0.8690804934505245,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,train,2009,-0.37924327380353146,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,train,2009,-0.8690804934505245,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,train,2009,-0.37924327380353146,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,train,2009,-0.6940541175046887,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,train,2009,-0.6065408929364172,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,train,2009,-0.49260518306000395,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,train,2009,-0.2658813611583027,-0.367
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,val,2010,-1.9426797442712358,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,val,2010,-1.8619200583374254,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,val,2010,-1.8619200583374254,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,val,2010,-1.8619200583374254,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,val,2010,-1.8329232253134486,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,val,2010,-1.7253082016927392,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,val,2010,-1.7253082016927392,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,val,2010,-1.7253082016927392,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,val,2010,-1.7253082016927392,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,val,2010,-2.163790132782368,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,val,2010,-1.919913671516591,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,val,2010,-1.6327517938693017,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,val,2010,-1.919913671516591,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,val,2010,-1.6327517938693017,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,val,2010,-1.8619200583374254,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,val,2010,-1.8329232253134486,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,val,2010,-1.7253082016927392,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,val,2010,-1.5403451402797539,-0.757
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,val,2011,-0.531919035730844,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,val,2011,-0.516385240346414,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,val,2011,-0.516385240346414,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,val,2011,-0.516385240346414,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,val,2011,-0.44369995613692575,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,val,2011,-0.35582082011733746,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,val,2011,-0.35582082011733746,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,val,2011,-0.35582082011733746,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,val,2011,-0.35582082011733746,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,val,2011,-0.7202509190474778,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,val,2011,-0.6617557580789482,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,val,2011,-0.2679660960661321,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,val,2011,-0.6617557580789482,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,val,2011,-0.2679660960661321,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,val,2011,-0.516385240346414,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,val,2011,-0.44369995613692575,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,val,2011,-0.35582082011733746,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,val,2011,-0.17996160514619092,-0.226
+AG,TI (teacher-calibrated),PDD,COSIPY,16,-1,test,2012,-0.36650302736447216,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,81,-1,test,2012,-0.3522873226716005,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,113,-1,test,2012,-0.3522873226716005,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,135,-1,test,2012,-0.3522873226716005,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,141,-1,test,2012,-0.2653732108278011,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,159,-1,test,2012,-0.1640804624451269,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,202,-1,test,2012,-0.1640804624451269,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,328,-1,test,2012,-0.1640804624451269,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,356,-1,test,2012,-0.1640804624451269,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,376,-1,test,2012,-0.5778477353795936,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,436,-1,test,2012,-0.5261154841782302,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,448,-1,test,2012,-0.06276325151498562,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,563,-1,test,2012,-0.5261154841782302,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,623,-1,test,2012,-0.06276325151498562,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,791,-1,test,2012,-0.3522873226716005,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,898,-1,test,2012,-0.2653732108278011,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,920,-1,test,2012,-0.1640804624451269,-0.062
+AG,TI (teacher-calibrated),PDD,COSIPY,927,-1,test,2012,0.03855395872920282,-0.062
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,train,2005,-1.1231596343947159,-1.257
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,train,2006,-0.8503964688237139,-1.388
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,train,2007,-1.0169445314833807,-1.231
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,train,2008,-0.17750509221953414,0.762
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,train,2009,-0.7923024204100574,-0.367
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,val,2010,-2.307784858160616,-0.757
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,val,2011,-0.5852397080207011,-0.226
+AG,TI (teacher-calibrated),DD,TropSEB,495,-1,test,2012,-0.3821308177037921,-0.062
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,train,2004,,-0.848
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,train,2005,-1.0758792653202722,-1.257
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,train,2006,-0.8168188996450452,-1.388
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,train,2007,-0.9833377344386025,-1.231
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,train,2008,-0.13500320564219423,0.762
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,train,2009,-0.7306247415370561,-0.367
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,val,2010,-1.942679744271236,-0.757
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,val,2011,-0.531919035730844,-0.226
+AG,TI (teacher-calibrated),PDD,TropSEB,495,-1,test,2012,-0.36650302736447204,-0.062
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2004,,-0.848
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2005,-1.0038254194980583,-1.257
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2006,-0.7132272447018524,-1.388
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2007,-0.8901361398350084,-1.231
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2008,-0.023870380637514753,0.762
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2009,-0.6241331324415135,-0.367
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,val,2010,-2.185075683520761,-0.757
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,val,2011,-0.46043296966073927,-0.226
+AG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,test,2012,-0.2352171031510172,-0.062
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2004,,-0.848
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2005,-0.9891796456195493,-1.257
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2006,-0.7196199860905963,-1.388
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2007,-0.8892747131329589,-1.231
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2008,-0.02063697499318189,0.762
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2009,-0.6065408929364178,-0.367
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,val,2010,-1.83292322531345,-0.757
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,val,2011,-0.44369995613692575,-0.226
+AG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,test,2012,-0.265373210827801,-0.062
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,train,2004,,-0.848
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,train,2005,-1.211141972136817,-1.257
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,train,2006,-1.0149493545976298,-1.388
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,train,2007,-1.0463728861000559,-1.231
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,train,2008,0.024330536914608878,0.762
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,train,2009,-0.35279157458009697,-0.367
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,val,2010,-1.1754026324244642,-0.757
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,val,2011,-0.5417569519151885,-0.226
+AG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261216,test,2012,-0.40482371573467435,-0.062

@@ -1,0 +1,302 @@
+family,code,metric,old_84,new_95,diff,n_old,n_new_with_value,n_new_NA_no_students,check_old_vs_window_audit,note,changed
+COSIPY teacher dSMB(+2 K) harmonized,ZON,median,-2.4329893887861638,-2.4329893887861638,0.0,7,7,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,ZON,p10,-2.8077276293600812,-2.8077276293600812,0.0,7,7,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,ZON,p90,-2.139140790297744,-2.139140790297744,0.0,7,7,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,AG,median,-5.278398914418309,-5.196220530277517,0.08217838414079193,18,12,1,,,True
+COSIPY teacher dSMB(+2 K) harmonized,AG,p10,-6.190623910907631,-5.907585591588359,0.2830383193192718,18,12,1,,,True
+COSIPY teacher dSMB(+2 K) harmonized,AG,p90,-4.224602152616085,-4.213436082640726,0.011166069975359072,18,12,1,,,True
+COSIPY teacher dSMB(+2 K) harmonized,SG,median,-5.234328794752919,-5.234328794752919,0.0,28,28,9,,,False
+COSIPY teacher dSMB(+2 K) harmonized,SG,p10,-6.583352853063337,-6.583352853063337,0.0,28,28,9,,,False
+COSIPY teacher dSMB(+2 K) harmonized,SG,p90,-4.4062740710927715,-4.4062740710927715,0.0,28,28,9,,,False
+COSIPY teacher dSMB(+2 K) harmonized,YAN,median,-7.132373645983229,-7.132373645983229,0.0,7,7,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,YAN,p10,-7.55798558674486,-7.55798558674486,0.0,7,7,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,YAN,p90,-5.765552603816161,-5.765552603816161,0.0,7,7,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,QQG,median,-4.596368197435177,-4.596368197435177,0.0,1,1,1,,,False
+COSIPY teacher dSMB(+2 K) harmonized,QQG,p10,-4.596368197435177,-4.596368197435177,0.0,1,1,1,,,False
+COSIPY teacher dSMB(+2 K) harmonized,QQG,p90,-4.596368197435177,-4.596368197435177,0.0,1,1,1,,,False
+COSIPY teacher dSMB(+2 K) harmonized,QIC,median,-6.211780856457608,-6.211780856457608,0.0,11,11,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,QIC,p10,-7.9778562399313175,-7.9778562399313175,0.0,11,11,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,QIC,p90,-4.725081942446627,-4.725081942446627,0.0,11,11,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,ANT,median,-4.69400526755822,-4.69400526755822,0.0,12,12,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,ANT,p10,-5.747563188485353,-5.747563188485353,0.0,12,12,0,,,False
+COSIPY teacher dSMB(+2 K) harmonized,ANT,p90,-3.8375140841947957,-3.8375140841947957,0.0,12,12,0,,,False
+L2_phaseT,ALL (old scorecard: members pooled),ratio,1.0240983199232851,0.961289043426324,-0.06280927649696111,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT,ALL (old scorecard: members pooled),relerr,0.3376794483640415,0.3376794483640415,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT,ALL (old scorecard: members pooled),spearman,0.19405594405594406,0.19405594405594406,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT,ALL_glacier_equal,ratio,1.1935313463184225,1.1935313463184225,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT,ALL_glacier_equal,relerr,0.309168212013872,0.309168212013872,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT,ALL_glacier_equal,spearman,0.19405594405594406,0.19405594405594406,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT,ALL_glacier_equal,sd_ratio,2.224218063888759,2.3127602095953925,0.08854214570663332,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT,ALL_glacier_equal_mean,ratio,1.2686272839639678,1.2912165443732548,0.022589260409286993,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT,ALL_glacier_equal_mean,relerr,0.440673814318048,0.4632630747273348,0.022589260409286827,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.19405594405594406,0.19405594405594406,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",1.0,1.0,0.0,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT_c1phys,ALL (old scorecard: members pooled),ratio,1.035071840437467,0.9711466100080857,-0.06392523042938136,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL (old scorecard: members pooled),relerr,0.2856051047627084,0.29413554147243853,0.008530436709730138,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL (old scorecard: members pooled),spearman,0.3403522328471619,0.15407772304324027,-0.1862745098039216,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL_glacier_equal,ratio,1.1866908448349691,1.1866908448349691,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT_c1phys,ALL_glacier_equal,relerr,0.26645598457078945,0.25219566173704655,-0.0142603228337429,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL_glacier_equal,spearman,0.3403522328471619,0.15407772304324027,-0.1862745098039216,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL_glacier_equal,sd_ratio,1.4217699538242932,1.4217699538242932,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+L2_phaseT_c1phys,ALL_glacier_equal_mean,ratio,1.2278991137472972,1.2258619247710485,-0.002037188976248716,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL_glacier_equal_mean,relerr,0.36426761424828635,0.36223042527203736,-0.0020371889762489936,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.3403522328471619,0.15407772304324027,-0.1862745098039216,84,78,11,0.0,multistart_members_best best of 10,True
+L2_phaseT_c1phys,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",2.0,2.0,0.0,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT_c1phys,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT_c1phys,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),1.0,1.0,0.0,84,78,11,,multistart_members_best best of 10,False
+L2_phaseT_c1phys,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+LUPI L1,ALL (old scorecard: members pooled),ratio,0.8953163343858299,0.8762147012032713,-0.01910163318255864,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L1,ALL (old scorecard: members pooled),relerr,0.21680398735515585,0.21884375886447158,0.0020397715093157243,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L1,ALL (old scorecard: members pooled),spearman,0.40666754332355554,0.40666754332355554,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L1,ALL_glacier_equal,ratio,0.9575696737869922,0.9575696737869922,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L1,ALL_glacier_equal,relerr,0.21397259360892756,0.2361397642099231,0.022167170600995545,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L1,ALL_glacier_equal,spearman,0.40666754332355554,0.40666754332355554,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L1,ALL_glacier_equal,sd_ratio,1.2149116847887185,1.293095856029867,0.07818417124114863,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L1,ALL_glacier_equal_mean,ratio,0.9267652708115194,0.9277584615905433,0.0009931907790239336,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L1,ALL_glacier_equal_mean,relerr,0.21578681148712353,0.2189535501444086,0.003166738657285062,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L1,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.40666754332355554,0.40666754332355554,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L1,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",2.0,2.0,0.0,84,78,11,,multistart_members_best best of 10,False
+LUPI L1,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+LUPI L1,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),1.0,1.0,0.0,84,78,11,,multistart_members_best best of 10,False
+LUPI L1,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+LUPI L2,ALL (old scorecard: members pooled),ratio,1.097505744522765,1.0398889562933706,-0.05761678822939431,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2,ALL (old scorecard: members pooled),relerr,0.28971624773451177,0.2752222658654012,-0.01449398186911055,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2,ALL (old scorecard: members pooled),spearman,0.23350492570185233,0.23350492570185233,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2,ALL_glacier_equal,ratio,1.267237799449534,1.267237799449534,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2,ALL_glacier_equal,relerr,0.2751915890163419,0.2751915890163419,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2,ALL_glacier_equal,spearman,0.23350492570185233,0.23350492570185233,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2,ALL_glacier_equal,sd_ratio,2.0569682985440076,1.8281513802895568,-0.22881691825445083,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2,ALL_glacier_equal_mean,ratio,1.372035110068882,1.372035110068882,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2,ALL_glacier_equal_mean,relerr,0.4660964125245828,0.4613487955338894,-0.004747616990693371,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.23350492570185233,0.23350492570185233,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",2.0,2.0,0.0,84,78,11,,multistart_members_best best of 10,False
+LUPI L2,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+LUPI L2,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,1.0,1.0,84,78,11,,multistart_members_best best of 10,True
+LUPI L2,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+LUPI L2_annual,ALL (old scorecard: members pooled),ratio,0.7278661589999051,0.7278661589999051,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2_annual,ALL (old scorecard: members pooled),relerr,0.4208855883505389,0.4208855883505389,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2_annual,ALL (old scorecard: members pooled),spearman,0.2388245447809868,0.22135081021078518,-0.017473734570201627,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2_annual,ALL_glacier_equal,ratio,0.825575263557779,0.825575263557779,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2_annual,ALL_glacier_equal,relerr,0.25152227890743944,0.25152227890743944,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2_annual,ALL_glacier_equal,spearman,0.2388245447809868,0.22135081021078518,-0.017473734570201627,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2_annual,ALL_glacier_equal,sd_ratio,2.039959588858264,1.9691418639625278,-0.07081772489573623,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2_annual,ALL_glacier_equal_mean,ratio,0.8573330018919697,0.8573330018919697,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+LUPI L2_annual,ALL_glacier_equal_mean,relerr,0.29454586389905785,0.28674031009036594,-0.007805553808691912,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2_annual,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.2388245447809868,0.22135081021078518,-0.017473734570201627,84,78,11,0.0,multistart_members_best best of 10,True
+LUPI L2_annual,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",2.0,2.0,0.0,84,78,11,,multistart_members_best best of 10,False
+LUPI L2_annual,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+LUPI L2_annual,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,multistart_members_best best of 10,False
+LUPI L2_annual,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual (main),ALL (old scorecard: members pooled),ratio,0.7280979642614374,0.7460105011448286,0.017912536883391228,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual (main),ALL (old scorecard: members pooled),relerr,0.3064640914104347,0.2960915065713229,-0.010372584839111798,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual (main),ALL (old scorecard: members pooled),spearman,0.45017991523029127,0.45017991523029127,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual (main),ALL_glacier_equal,ratio,0.9010736112430917,0.9010736112430917,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual (main),ALL_glacier_equal,relerr,0.19484207141966034,0.19484207141966034,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual (main),ALL_glacier_equal,spearman,0.45017991523029127,0.45017991523029127,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual (main),ALL_glacier_equal,sd_ratio,1.71878971054549,1.7675346647359098,0.04874495419041991,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual (main),ALL_glacier_equal_mean,ratio,0.8670013098694559,0.860853147493223,-0.006148162376232946,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual (main),ALL_glacier_equal_mean,relerr,0.2644203793419388,0.2705685417181718,0.006148162376233002,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual (main),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.45017991523029127,0.45017991523029127,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual (main),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",4.0,4.0,0.0,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual (main),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual (main),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),2.0,2.0,0.0,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual (main),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,ALL (old scorecard: members pooled),ratio,0.7278661589999051,0.7278661589999051,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,ALL (old scorecard: members pooled),relerr,0.4208855883505389,0.4208855883505389,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,ALL (old scorecard: members pooled),spearman,0.2388245447809868,0.22135081021078518,-0.017473734570201627,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual albedo_free,ALL_glacier_equal,ratio,0.825575263557779,0.825575263557779,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,ALL_glacier_equal,relerr,0.25152227890743944,0.25152227890743944,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,ALL_glacier_equal,spearman,0.2388245447809868,0.22135081021078518,-0.017473734570201627,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual albedo_free,ALL_glacier_equal,sd_ratio,2.039959588858264,1.9691418639625278,-0.07081772489573623,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual albedo_free,ALL_glacier_equal_mean,ratio,0.8573330018919697,0.8573330018919697,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,ALL_glacier_equal_mean,relerr,0.29454586389905785,0.28674031009036594,-0.007805553808691912,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual albedo_free,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.2388245447809868,0.22135081021078518,-0.017473734570201627,84,78,11,0.0,multistart_members_best best of 10,True
+Oerlemans annual albedo_free,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",2.0,2.0,0.0,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,multistart_members_best best of 10,False
+Oerlemans annual albedo_free,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT,ALL (old scorecard: members pooled),ratio,0.8593921860530152,0.8593921860530152,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,ALL (old scorecard: members pooled),relerr,0.30163405773708196,0.321933396316317,0.02029933857923505,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT,ALL (old scorecard: members pooled),spearman,0.21054041743696916,0.21054041743696916,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,ALL_glacier_equal,ratio,0.9680049219068545,0.9680049219068545,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,ALL_glacier_equal,relerr,0.22743820745746338,0.22743820745746338,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,ALL_glacier_equal,spearman,0.21054041743696916,0.21054041743696916,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,ALL_glacier_equal,sd_ratio,1.9826032880363562,1.9421673597559626,-0.04043592828039366,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT,ALL_glacier_equal_mean,ratio,0.9345925795132816,0.9345925795132816,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,ALL_glacier_equal_mean,relerr,0.2522524143657768,0.2464156779996745,-0.005836736366102269,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.21054041743696916,0.21054041743696916,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",3.0,3.0,0.0,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,ALL (old scorecard: members pooled),ratio,0.8775809408257715,0.8384609454897443,-0.03911999533602728,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,ALL (old scorecard: members pooled),relerr,0.37091508556371533,0.37091508556371533,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,ALL (old scorecard: members pooled),spearman,0.33163379448209174,0.31118881118881125,-0.020444983293280483,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,ALL_glacier_equal,ratio,0.9492699879903844,0.9492699879903844,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,ALL_glacier_equal,relerr,0.21534728301479006,0.21534728301479006,0.0,84,78,11,0.0,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,ALL_glacier_equal,spearman,0.33163379448209174,0.31118881118881125,-0.020444983293280483,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,ALL_glacier_equal,sd_ratio,1.0568567505265531,1.0346124715939686,-0.022244278932584516,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,ALL_glacier_equal_mean,ratio,1.0416683359120842,1.0556337265366955,0.013965390624611329,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,ALL_glacier_equal_mean,relerr,0.30129175016640397,0.3152571407910151,0.013965390624611107,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.33163379448209174,0.31118881118881125,-0.020444983293280483,84,78,11,0.0,multistart_members_best best of 10,True
+annual_main_phaseT_c1phys,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",3.0,3.0,0.0,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,multistart_members_best best of 10,False
+annual_main_phaseT_c1phys,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,multistart_members_best best of 10,False
+DD,ALL (old scorecard: members pooled),ratio,0.6971991071393524,0.6120981720714487,-0.08510093506790373,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL (old scorecard: members pooled),relerr,0.49488233144172833,0.4987049396094808,0.0038226081677524837,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL (old scorecard: members pooled),spearman,0.2261229005520722,-0.04195804195804196,-0.26808094251011416,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL_glacier_equal,ratio,0.8413920704307947,0.8413920704307947,0.0,84,78,11,0.0,p0/ti_teacher_dSMB.csv,False
+DD,ALL_glacier_equal,relerr,0.45552497139106396,0.4795053133326741,0.02398034194161014,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL_glacier_equal,spearman,0.2261229005520722,-0.04195804195804196,-0.26808094251011416,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL_glacier_equal,sd_ratio,1.179560316313835,1.179560316313835,0.0,84,78,11,0.0,p0/ti_teacher_dSMB.csv,False
+DD,ALL_glacier_equal_mean,ratio,0.9003620143765241,0.9045295695437662,0.0041675551672420985,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL_glacier_equal_mean,relerr,0.4205640501618039,0.42473160532904625,0.0041675551672423206,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.2261229005520722,-0.04195804195804196,-0.26808094251011416,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+DD,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,p0/ti_teacher_dSMB.csv,False
+DD,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,p0/ti_teacher_dSMB.csv,False
+DD,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,p0/ti_teacher_dSMB.csv,False
+DD,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,p0/ti_teacher_dSMB.csv,False
+PDD,ALL (old scorecard: members pooled),ratio,0.7690699397346632,0.6684802684738276,-0.10058967126083562,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,ALL (old scorecard: members pooled),relerr,0.46498290499707634,0.474308975762204,0.009326070765127648,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,ALL (old scorecard: members pooled),spearman,0.18082202638969,-0.14315141698438016,-0.3239734433740702,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,ALL_glacier_equal,ratio,0.8407706107863302,0.8407706107863302,0.0,84,78,11,0.0,p0/ti_teacher_dSMB.csv,False
+PDD,ALL_glacier_equal,relerr,0.4528833448434052,0.4528833448434052,0.0,84,78,11,0.0,p0/ti_teacher_dSMB.csv,False
+PDD,ALL_glacier_equal,spearman,0.18082202638969,-0.14315141698438016,-0.3239734433740702,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,ALL_glacier_equal,sd_ratio,0.8493509600040033,0.8493509600040033,0.0,84,78,11,0.0,p0/ti_teacher_dSMB.csv,False
+PDD,ALL_glacier_equal_mean,ratio,0.9732936315106492,0.9783561012452686,0.005062469734619435,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,ALL_glacier_equal_mean,relerr,0.4473412313639359,0.45240370109855527,0.005062469734619379,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.18082202638969,-0.14315141698438016,-0.3239734433740702,84,78,11,0.0,p0/ti_teacher_dSMB.csv,True
+PDD,criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,p0/ti_teacher_dSMB.csv,False
+PDD,criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,p0/ti_teacher_dSMB.csv,False
+PDD,criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,p0/ti_teacher_dSMB.csv,False
+PDD,criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,p0/ti_teacher_dSMB.csv,False
+ML1 doy (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),ratio,0.1832781860806077,0.13119658217399627,-0.05208160390661143,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),relerr,0.8167218139193924,0.8688034178260038,0.05208160390661143,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),spearman,0.4532256943914892,0.4461821703201013,-0.007043524071387863,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),ALL_glacier_equal,ratio,0.2129978868478016,0.2129978868478016,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 doy (stop on val: leaks into val metrics),ALL_glacier_equal,relerr,0.7870021131521985,0.7870021131521985,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 doy (stop on val: leaks into val metrics),ALL_glacier_equal,spearman,0.4532256943914892,0.4461821703201013,-0.007043524071387863,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),ALL_glacier_equal,sd_ratio,0.32485265240128525,0.32485265240128525,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 doy (stop on val: leaks into val metrics),ALL_glacier_equal_mean,ratio,0.15672194577359785,0.15798947452284126,0.0012675287492434073,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),ALL_glacier_equal_mean,relerr,0.843278054226402,0.8420105254771587,-0.0012675287492432963,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.4532256943914892,0.4461821703201013,-0.007043524071387863,84,78,11,0.0,ml_student/rows,True
+ML1 doy (stop on val: leaks into val metrics),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML1 doy (stop on val: leaks into val metrics),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML1 doy (stop on val: leaks into val metrics),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML1 doy (stop on val: leaks into val metrics),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),ratio,0.2505622362322286,0.22738616663788733,-0.023176069594341292,84,78,11,0.0,ml_student/rows,True
+ML1 (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),relerr,0.7494377637677714,0.7726138333621126,0.023176069594341264,84,78,11,0.0,ml_student/rows,True
+ML1 (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),spearman,0.29790267204060306,0.29790267204060306,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),ALL_glacier_equal,ratio,0.29974686522009214,0.29974686522009214,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),ALL_glacier_equal,relerr,0.7002531347799078,0.7002531347799078,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),ALL_glacier_equal,spearman,0.29790267204060306,0.29790267204060306,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),ALL_glacier_equal,sd_ratio,0.35531375162961304,0.35531375162961304,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),ALL_glacier_equal_mean,ratio,0.27654598157317734,0.2809260283676735,0.004380046794496162,84,78,11,0.0,ml_student/rows,True
+ML1 (stop on val: leaks into val metrics),ALL_glacier_equal_mean,relerr,0.7234540184268228,0.7190739716323264,-0.004380046794496328,84,78,11,0.0,ml_student/rows,True
+ML1 (stop on val: leaks into val metrics),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.29790267204060306,0.29790267204060306,0.0,84,78,11,0.0,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML1 (stop on val: leaks into val metrics),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),ratio,0.08187113501451507,0.05380033819641239,-0.028070796818102678,84,78,11,0.0,ml_student/rows,True
+ML2 doy (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),relerr,0.9181288649854848,0.9461996618035875,0.02807079681810265,84,78,11,0.0,ml_student/rows,True
+ML2 doy (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),spearman,0.3105320891698601,0.2692307692307693,-0.04130131993909081,84,78,11,0.0,ml_student/rows,True
+ML2 doy (stop on val: leaks into val metrics),ALL_glacier_equal,ratio,0.11809390435444668,0.11809390435444668,0.0,84,78,11,0.0,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),ALL_glacier_equal,relerr,0.8819060956455533,0.8819060956455533,0.0,84,78,11,0.0,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),ALL_glacier_equal,spearman,0.3105320891698601,0.2692307692307693,-0.04130131993909081,84,78,11,0.0,ml_student/rows,True
+ML2 doy (stop on val: leaks into val metrics),ALL_glacier_equal,sd_ratio,0.6133728361486475,0.6330194278542779,0.019646591705630434,84,78,11,0.0,ml_student/rows,True
+ML2 doy (stop on val: leaks into val metrics),ALL_glacier_equal_mean,ratio,0.1397777153571615,0.1397777153571615,0.0,84,78,11,0.0,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),ALL_glacier_equal_mean,relerr,0.8602222846428385,0.8602222846428385,0.0,84,78,11,0.0,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.3105320891698601,0.2692307692307693,-0.04130131993909081,84,78,11,0.0,ml_student/rows,True
+ML2 doy (stop on val: leaks into val metrics),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML2 doy (stop on val: leaks into val metrics),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML2 (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),ratio,0.25766005232112643,0.23379583731627207,-0.02386421500485436,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),relerr,0.7423399476788736,0.7662041626837279,0.02386421500485436,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL (old scorecard: members pooled),spearman,0.23079088094567973,0.25524475524475526,0.02445387429907553,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL_glacier_equal,ratio,0.3479532687179785,0.3479532687179785,0.0,84,78,11,0.0,ml_student/rows,False
+ML2 (stop on val: leaks into val metrics),ALL_glacier_equal,relerr,0.6520467312820215,0.6520467312820215,0.0,84,78,11,0.0,ml_student/rows,False
+ML2 (stop on val: leaks into val metrics),ALL_glacier_equal,spearman,0.23079088094567973,0.25524475524475526,0.02445387429907553,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL_glacier_equal,sd_ratio,0.5840718753890067,0.6353814263847171,0.05130955099571033,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL_glacier_equal_mean,ratio,0.3119798132964929,0.31311520863572456,0.0011353953392316818,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL_glacier_equal_mean,relerr,0.6880201867035071,0.6868847913642754,-0.0011353953392316818,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.23079088094567973,0.25524475524475526,0.02445387429907553,84,78,11,0.0,ml_student/rows,True
+ML2 (stop on val: leaks into val metrics),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML2 (stop on val: leaks into val metrics),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML2 (stop on val: leaks into val metrics),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_student/rows,False
+ML2 (stop on val: leaks into val metrics),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_student/rows,False
+ML1 (stop on last 15 % of train),ALL (old scorecard: members pooled),ratio,0.2568851126474124,0.23021688077512717,-0.026668231872285203,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),ALL (old scorecard: members pooled),relerr,0.7431148873525876,0.7697831192248729,0.026668231872285286,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),ALL (old scorecard: members pooled),spearman,0.18693184210425595,0.2447552447552448,0.05782340265098884,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),ALL_glacier_equal,ratio,0.3115038525147933,0.3115038525147933,0.0,84,78,11,0.0,ml_student_stop15/rows,False
+ML1 (stop on last 15 % of train),ALL_glacier_equal,relerr,0.6884961474852067,0.6884961474852067,0.0,84,78,11,0.0,ml_student_stop15/rows,False
+ML1 (stop on last 15 % of train),ALL_glacier_equal,spearman,0.18693184210425595,0.2447552447552448,0.05782340265098884,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),ALL_glacier_equal,sd_ratio,0.37619224345040625,0.37619224345040625,0.0,84,78,11,0.0,ml_student_stop15/rows,False
+ML1 (stop on last 15 % of train),ALL_glacier_equal_mean,ratio,0.3128315400588791,0.31579355793396513,0.0029620178750860426,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),ALL_glacier_equal_mean,relerr,0.6871684599411209,0.6842064420660349,-0.002962017875085987,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.18693184210425595,0.2447552447552448,0.05782340265098884,84,78,11,0.0,ml_student_stop15/rows,True
+ML1 (stop on last 15 % of train),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_student_stop15/rows,False
+ML1 (stop on last 15 % of train),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_student_stop15/rows,False
+ML1 (stop on last 15 % of train),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_student_stop15/rows,False
+ML1 (stop on last 15 % of train),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_student_stop15/rows,False
+ML2 (stop on last 15 % of train),ALL (old scorecard: members pooled),ratio,0.4511766187960316,0.42936785621267587,-0.021808762583355734,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL (old scorecard: members pooled),relerr,0.5488233812039685,0.5706321437873241,0.021808762583355623,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL (old scorecard: members pooled),spearman,0.355944055944056,0.3251748251748252,-0.03076923076923077,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL_glacier_equal,ratio,0.3578512058402097,0.3578512058402097,0.0,84,78,11,0.0,ml_student_stop15/rows,False
+ML2 (stop on last 15 % of train),ALL_glacier_equal,relerr,0.6421487941597903,0.6421487941597903,0.0,84,78,11,0.0,ml_student_stop15/rows,False
+ML2 (stop on last 15 % of train),ALL_glacier_equal,spearman,0.355944055944056,0.3251748251748252,-0.03076923076923077,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL_glacier_equal,sd_ratio,0.6683148537115946,0.7006287839881487,0.03231393027655405,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL_glacier_equal_mean,ratio,0.4067927594524476,0.4102228560483051,0.0034300965958575236,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL_glacier_equal_mean,relerr,0.5932072405475525,0.589777143951695,-0.003430096595857468,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.355944055944056,0.3251748251748252,-0.03076923076923077,84,78,11,0.0,ml_student_stop15/rows,True
+ML2 (stop on last 15 % of train),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_student_stop15/rows,False
+ML2 (stop on last 15 % of train),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_student_stop15/rows,False
+ML2 (stop on last 15 % of train),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_student_stop15/rows,False
+ML2 (stop on last 15 % of train),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_student_stop15/rows,False
+ML1 P0b (scorecard / fig_h aggregation),ALL (old scorecard: members pooled),ratio,0.2582787068877507,0.23776123140075534,-0.02051747548699534,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML1 P0b (scorecard / fig_h aggregation),ALL (old scorecard: members pooled),relerr,0.7417212931122492,0.7622387685992447,0.02051747548699545,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML1 P0b (scorecard / fig_h aggregation),ALL (old scorecard: members pooled),spearman,0.3031202513961134,0.3031202513961134,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,ratio,0.29949305987768005,0.29949305987768005,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,relerr,0.7005069401223201,0.7005069401223201,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,spearman,0.3031202513961134,0.3031202513961134,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,sd_ratio,0.33519836695707167,0.33519836695707167,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),ALL_glacier_equal_mean,ratio,0.29824938191277556,0.30124137847068194,0.0029919965579063845,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML1 P0b (scorecard / fig_h aggregation),ALL_glacier_equal_mean,relerr,0.7017506180872244,0.6987586215293181,-0.0029919965579062735,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML1 P0b (scorecard / fig_h aggregation),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.3031202513961134,0.3031202513961134,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML1 P0b (scorecard / fig_h aggregation),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),ALL (old scorecard: members pooled),ratio,0.32509843604350364,0.30107960792976785,-0.02401882811373579,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML2 P0b (scorecard / fig_h aggregation),ALL (old scorecard: members pooled),relerr,0.6749015639564964,0.6989203920702322,0.02401882811373579,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML2 P0b (scorecard / fig_h aggregation),ALL (old scorecard: members pooled),spearman,0.3898601398601399,0.3898601398601399,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,ratio,0.329110516573762,0.329110516573762,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,relerr,0.670889483426238,0.670889483426238,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,spearman,0.3898601398601399,0.3898601398601399,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),ALL_glacier_equal,sd_ratio,0.5974777565516982,0.6522251627017293,0.05474740615003104,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML2 P0b (scorecard / fig_h aggregation),ALL_glacier_equal_mean,ratio,0.34015696778452265,0.3441698176171128,0.0040128498325901485,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML2 P0b (scorecard / fig_h aggregation),ALL_glacier_equal_mean,relerr,0.6598430322154772,0.6558301823828872,-0.004012849832590093,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",True
+ML2 P0b (scorecard / fig_h aggregation),ALL_spearman_median_4 (SG AG ANT QIC),spearman,0.3898601398601399,0.3898601398601399,0.0,84,78,11,0.0,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+ML2 P0b (scorecard / fig_h aggregation),criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,"ml_student_stop15n/rows (Spearman only if n >= 11, fig_h)",False
+"ML1 multi-glacier, ml_multi_e200",ALL (old scorecard: members pooled),ratio,0.14490030568955384,0.18727026255058082,0.042369956861026986,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",ALL (old scorecard: members pooled),relerr,0.8550996943104462,0.8127297374494191,-0.04236995686102707,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",ALL (old scorecard: members pooled),spearman,-0.006538353287579292,-0.1083916083916084,-0.10185325510402911,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",ALL_glacier_equal,ratio,0.1318819516287873,0.1318819516287873,0.0,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,False
+"ML1 multi-glacier, ml_multi_e200",ALL_glacier_equal,relerr,0.8681180483712126,0.8681180483712126,0.0,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,False
+"ML1 multi-glacier, ml_multi_e200",ALL_glacier_equal,spearman,-0.006538353287579292,-0.1083916083916084,-0.10185325510402911,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",ALL_glacier_equal,sd_ratio,0.16653503124443125,0.16653503124443125,0.0,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,False
+"ML1 multi-glacier, ml_multi_e200",ALL_glacier_equal_mean,ratio,0.2793671242985375,0.2795940580273254,0.00022693372878790363,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",ALL_glacier_equal_mean,relerr,0.7206328757014624,0.7204059419726745,-0.00022693372878790363,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",ALL_spearman_median_4 (SG AG ANT QIC),spearman,-0.006538353287579292,-0.1083916083916084,-0.10185325510402911,84,78,11,0.0,ml_multi_e200/ml_multi_members.csv,True
+"ML1 multi-glacier, ml_multi_e200",criteria,"a_n_glaciers (relerr < 0.2, in-bounds members)",0.0,0.0,0.0,84,78,11,,ml_multi_e200/ml_multi_members.csv,False
+"ML1 multi-glacier, ml_multi_e200",criteria,a_verdict (>= 5 of 7),FAIL,FAIL,,84,78,11,,ml_multi_e200/ml_multi_members.csv,False
+"ML1 multi-glacier, ml_multi_e200",criteria,b_n_glaciers (Spearman >= 0.6 of SG AG ANT QIC),0.0,0.0,0.0,84,78,11,,ml_multi_e200/ml_multi_members.csv,False
+"ML1 multi-glacier, ml_multi_e200",criteria,b_verdict (>= 3 of 4),FAIL,FAIL,,84,78,11,,ml_multi_e200/ml_multi_members.csv,False

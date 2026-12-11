@@ -1,0 +1,141 @@
+code,model,family,teacher,member,seed,split,year,rate,obs
+QQG,COSIPY,COSIPY,-,123,-1,train,2011,,-0.032
+QQG,COSIPY,COSIPY,-,123,-1,train,2012,-1.3341216419703321,0.029
+QQG,COSIPY,COSIPY,-,123,-1,train,2013,-0.3057122773941932,0.004
+QQG,COSIPY,COSIPY,-,123,-1,train,2014,0.522656806782641,-0.022
+QQG,structured student,Oerlemans annual (main),COSIPY,123,20261211,train,2011,,-0.032
+QQG,structured student,Oerlemans annual (main),COSIPY,123,20261211,train,2012,-1.22065995462737,0.029
+QQG,structured student,Oerlemans annual (main),COSIPY,123,20261211,train,2013,-0.6433846215665391,0.004
+QQG,structured student,Oerlemans annual (main),COSIPY,123,20261211,train,2014,0.09416374556370764,-0.022
+QQG,structured student,Oerlemans annual albedo_free,COSIPY,123,20261211,train,2011,,-0.032
+QQG,structured student,Oerlemans annual albedo_free,COSIPY,123,20261211,train,2012,-1.2729853528598714,0.029
+QQG,structured student,Oerlemans annual albedo_free,COSIPY,123,20261211,train,2013,-0.29979257436223083,0.004
+QQG,structured student,Oerlemans annual albedo_free,COSIPY,123,20261211,train,2014,0.2850166677741112,-0.022
+QQG,structured student,LUPI L1,COSIPY,123,20261210,train,2011,,-0.032
+QQG,structured student,LUPI L1,COSIPY,123,20261210,train,2012,-1.2794895922808105,0.029
+QQG,structured student,LUPI L1,COSIPY,123,20261210,train,2013,-0.7215482181524498,0.004
+QQG,structured student,LUPI L1,COSIPY,123,20261210,train,2014,0.27692055910422253,-0.022
+QQG,structured student,LUPI L2,COSIPY,123,20261214,train,2011,,-0.032
+QQG,structured student,LUPI L2,COSIPY,123,20261214,train,2012,-1.0504909835487932,0.029
+QQG,structured student,LUPI L2,COSIPY,123,20261214,train,2013,-0.23707568514019273,0.004
+QQG,structured student,LUPI L2,COSIPY,123,20261214,train,2014,0.7751419632437593,-0.022
+QQG,structured student,LUPI L2_annual,COSIPY,123,20261211,train,2011,,-0.032
+QQG,structured student,LUPI L2_annual,COSIPY,123,20261211,train,2012,-1.2729853528598714,0.029
+QQG,structured student,LUPI L2_annual,COSIPY,123,20261211,train,2013,-0.29979257436223083,0.004
+QQG,structured student,LUPI L2_annual,COSIPY,123,20261211,train,2014,0.2850166677741112,-0.022
+QQG,structured student,L2_phaseT,COSIPY,123,20261219,train,2011,,-0.032
+QQG,structured student,L2_phaseT,COSIPY,123,20261219,train,2012,-1.2923662470110926,0.029
+QQG,structured student,L2_phaseT,COSIPY,123,20261219,train,2013,-0.5644450929581879,0.004
+QQG,structured student,L2_phaseT,COSIPY,123,20261219,train,2014,0.2027324438804617,-0.022
+QQG,structured student,annual_main_phaseT,COSIPY,123,20261211,train,2011,,-0.032
+QQG,structured student,annual_main_phaseT,COSIPY,123,20261211,train,2012,-0.9446157909942114,0.029
+QQG,structured student,annual_main_phaseT,COSIPY,123,20261211,train,2013,-0.3388876201025206,0.004
+QQG,structured student,annual_main_phaseT,COSIPY,123,20261211,train,2014,0.2664482480851562,-0.022
+QQG,structured student,L2_phaseT_c1phys,COSIPY,123,20261217,train,2011,,-0.032
+QQG,structured student,L2_phaseT_c1phys,COSIPY,123,20261217,train,2012,-1.1073387129788734,0.029
+QQG,structured student,L2_phaseT_c1phys,COSIPY,123,20261217,train,2013,-0.48140231801341715,0.004
+QQG,structured student,L2_phaseT_c1phys,COSIPY,123,20261217,train,2014,0.5885519251733691,-0.022
+QQG,structured student,annual_main_phaseT_c1phys,COSIPY,123,20261215,train,2011,,-0.032
+QQG,structured student,annual_main_phaseT_c1phys,COSIPY,123,20261215,train,2012,-0.714961317072997,0.029
+QQG,structured student,annual_main_phaseT_c1phys,COSIPY,123,20261215,train,2013,-0.733965799855278,0.004
+QQG,structured student,annual_main_phaseT_c1phys,COSIPY,123,20261215,train,2014,0.11353709310014355,-0.022
+QQG,structured student,Oerlemans annual (main),TropSEB,432,20261217,train,2011,,-0.032
+QQG,structured student,Oerlemans annual (main),TropSEB,445,20261210,train,2011,,-0.032
+QQG,structured student,Oerlemans annual (main),TropSEB,483,20261217,train,2011,,-0.032
+QQG,structured student,Oerlemans annual (main),TropSEB,502,20261210,train,2011,,-0.032
+QQG,structured student,Oerlemans annual (main),TropSEB,574,20261218,train,2011,,-0.032
+QQG,structured student,Oerlemans annual (main),TropSEB,432,20261217,train,2012,0.14454459785595894,0.029
+QQG,structured student,Oerlemans annual (main),TropSEB,445,20261210,train,2012,1.1383625248378906,0.029
+QQG,structured student,Oerlemans annual (main),TropSEB,483,20261217,train,2012,0.6592728445229159,0.029
+QQG,structured student,Oerlemans annual (main),TropSEB,502,20261210,train,2012,0.6768002236925578,0.029
+QQG,structured student,Oerlemans annual (main),TropSEB,574,20261218,train,2012,1.2185628161065207,0.029
+QQG,structured student,Oerlemans annual (main),TropSEB,432,20261217,train,2013,0.25381293257733856,0.004
+QQG,structured student,Oerlemans annual (main),TropSEB,445,20261210,train,2013,0.9078462974568133,0.004
+QQG,structured student,Oerlemans annual (main),TropSEB,483,20261217,train,2013,0.37640091102906026,0.004
+QQG,structured student,Oerlemans annual (main),TropSEB,502,20261210,train,2013,0.46815884868884566,0.004
+QQG,structured student,Oerlemans annual (main),TropSEB,574,20261218,train,2013,0.9955526481296404,0.004
+QQG,structured student,Oerlemans annual (main),TropSEB,432,20261217,train,2014,0.6387560805503435,-0.022
+QQG,structured student,Oerlemans annual (main),TropSEB,445,20261210,train,2014,1.4306300211419352,-0.022
+QQG,structured student,Oerlemans annual (main),TropSEB,483,20261217,train,2014,0.9372564961596752,-0.022
+QQG,structured student,Oerlemans annual (main),TropSEB,502,20261210,train,2014,1.0147289379645006,-0.022
+QQG,structured student,Oerlemans annual (main),TropSEB,574,20261218,train,2014,1.4772954854171243,-0.022
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,432,20261211,train,2011,,-0.032
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,445,20261211,train,2011,,-0.032
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,483,20261211,train,2011,,-0.032
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,502,20261211,train,2011,,-0.032
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,574,20261210,train,2011,,-0.032
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,432,20261211,train,2012,0.13799580052326194,0.029
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,445,20261211,train,2012,0.6786539184169915,0.029
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,483,20261211,train,2012,0.13799580052326194,0.029
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,502,20261211,train,2012,0.13799580052326194,0.029
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,574,20261210,train,2012,1.2597772214484309,0.029
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,432,20261211,train,2013,0.647698052879028,0.004
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,445,20261211,train,2013,0.9860403363545462,0.004
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,483,20261211,train,2013,0.647698052879028,0.004
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,502,20261211,train,2013,0.647698052879028,0.004
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,574,20261210,train,2013,1.1753562417308923,0.004
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,432,20261211,train,2014,1.193546663913276,-0.022
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,445,20261211,train,2014,2.126707114370559,-0.022
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,483,20261211,train,2014,1.193546663913276,-0.022
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,502,20261211,train,2014,1.193546663913276,-0.022
+QQG,structured student,Oerlemans annual albedo_free,TropSEB,574,20261210,train,2014,1.7985644310812399,-0.022
+QQG,TI (teacher-calibrated),DD,COSIPY,123,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),DD,COSIPY,123,-1,train,2012,0.27586872828498926,0.029
+QQG,TI (teacher-calibrated),DD,COSIPY,123,-1,train,2013,0.16728666989370877,0.004
+QQG,TI (teacher-calibrated),DD,COSIPY,123,-1,train,2014,0.29221735532916415,-0.022
+QQG,TI (teacher-calibrated),PDD,COSIPY,123,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),PDD,COSIPY,123,-1,train,2012,0.3980363957702231,0.029
+QQG,TI (teacher-calibrated),PDD,COSIPY,123,-1,train,2013,0.2989680738993322,0.004
+QQG,TI (teacher-calibrated),PDD,COSIPY,123,-1,train,2014,0.40743140368775843,-0.022
+QQG,TI (teacher-calibrated),DD,TropSEB,432,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),DD,TropSEB,445,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),DD,TropSEB,483,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),DD,TropSEB,502,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),DD,TropSEB,574,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),DD,TropSEB,432,-1,train,2012,0.27586872828498915,0.029
+QQG,TI (teacher-calibrated),DD,TropSEB,445,-1,train,2012,0.856062957463329,0.029
+QQG,TI (teacher-calibrated),DD,TropSEB,483,-1,train,2012,0.27586872828498915,0.029
+QQG,TI (teacher-calibrated),DD,TropSEB,502,-1,train,2012,0.31382536010039475,0.029
+QQG,TI (teacher-calibrated),DD,TropSEB,574,-1,train,2012,0.9373985970677695,0.029
+QQG,TI (teacher-calibrated),DD,TropSEB,432,-1,train,2013,0.16728666989370883,0.004
+QQG,TI (teacher-calibrated),DD,TropSEB,445,-1,train,2013,0.7568010358453572,0.004
+QQG,TI (teacher-calibrated),DD,TropSEB,483,-1,train,2013,0.16728666989370883,0.004
+QQG,TI (teacher-calibrated),DD,TropSEB,502,-1,train,2013,0.2058530302830689,0.004
+QQG,TI (teacher-calibrated),DD,TropSEB,574,-1,train,2013,0.8394432366797011,0.004
+QQG,TI (teacher-calibrated),DD,TropSEB,432,-1,train,2014,0.29221735532916426,-0.022
+QQG,TI (teacher-calibrated),DD,TropSEB,445,-1,train,2014,0.9494908812294472,-0.022
+QQG,TI (teacher-calibrated),DD,TropSEB,483,-1,train,2014,0.29221735532916426,-0.022
+QQG,TI (teacher-calibrated),DD,TropSEB,502,-1,train,2014,0.3352165579581549,-0.022
+QQG,TI (teacher-calibrated),DD,TropSEB,574,-1,train,2014,1.0416320297201405,-0.022
+QQG,TI (teacher-calibrated),PDD,TropSEB,432,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),PDD,TropSEB,445,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),PDD,TropSEB,483,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),PDD,TropSEB,502,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),PDD,TropSEB,574,-1,train,2011,,-0.032
+QQG,TI (teacher-calibrated),PDD,TropSEB,432,-1,train,2012,0.3991487910231782,0.029
+QQG,TI (teacher-calibrated),PDD,TropSEB,445,-1,train,2012,0.8257312612913331,0.029
+QQG,TI (teacher-calibrated),PDD,TropSEB,483,-1,train,2012,0.4147223245645483,0.029
+QQG,TI (teacher-calibrated),PDD,TropSEB,502,-1,train,2012,0.4147223245645483,0.029
+QQG,TI (teacher-calibrated),PDD,TropSEB,574,-1,train,2012,0.9293178252425444,0.029
+QQG,TI (teacher-calibrated),PDD,TropSEB,432,-1,train,2013,0.30273287001744015,0.004
+QQG,TI (teacher-calibrated),PDD,TropSEB,445,-1,train,2013,0.7464844224311843,0.004
+QQG,TI (teacher-calibrated),PDD,TropSEB,483,-1,train,2013,0.3554400156709517,0.004
+QQG,TI (teacher-calibrated),PDD,TropSEB,502,-1,train,2013,0.3554400156709517,0.004
+QQG,TI (teacher-calibrated),PDD,TropSEB,574,-1,train,2013,0.8446756267964624,0.004
+QQG,TI (teacher-calibrated),PDD,TropSEB,432,-1,train,2014,0.4103802719448251,-0.022
+QQG,TI (teacher-calibrated),PDD,TropSEB,445,-1,train,2014,0.9035122133801973,-0.022
+QQG,TI (teacher-calibrated),PDD,TropSEB,483,-1,train,2014,0.4516644275437559,-0.022
+QQG,TI (teacher-calibrated),PDD,TropSEB,502,-1,train,2014,0.4516644275437559,-0.022
+QQG,TI (teacher-calibrated),PDD,TropSEB,574,-1,train,2014,1.0174727453106087,-0.022
+QQG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2011,,-0.032
+QQG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2012,0.27586872828498926,0.029
+QQG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2013,0.16728666989370877,0.004
+QQG,obs-calibrated (no teacher),DD (obs-calibrated),obs,-1,-1,train,2014,0.29221735532916415,-0.022
+QQG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2011,,-0.032
+QQG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2012,0.3980363957702231,0.029
+QQG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2013,0.2989680738993322,0.004
+QQG,obs-calibrated (no teacher),PDD (obs-calibrated),obs,-1,-1,train,2014,0.40743140368775843,-0.022
+QQG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261218,train,2011,,-0.032
+QQG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261218,train,2012,0.010470616963469822,0.029
+QQG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261218,train,2013,0.0009493276079355423,0.004
+QQG,obs-calibrated (no teacher),Oerlemans main (obs-calibrated),obs,-1,20261218,train,2014,0.07236764651956701,-0.022

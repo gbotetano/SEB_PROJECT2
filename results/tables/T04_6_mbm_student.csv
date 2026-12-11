@@ -1,0 +1,17 @@
+teacher,code,n_members,RMSE_val_daily_median,RMSE_test_daily_median,ratio_median,relerr_median
+cosipy,AG,18,0.003,0.004,0.316,0.684
+cosipy,ANT,12,0.003,0.003,0.212,0.788
+cosipy,QIC,11,0.004,0.002,0.286,0.714
+cosipy,QQG,1,0.005,0.005,0.082,0.918
+cosipy,SG,28,0.006,0.004,-0.007,1.007
+cosipy,YAN,7,0.004,0.005,0.281,0.719
+cosipy,ZON,7,0.002,0.002,0.381,0.619
+cosipy,ALL,84,0.004,0.004,0.224,0.776
+tropseb,AG,1,0.002,0.003,0.143,0.857
+tropseb,ANT,2,0.004,0.004,0.05,0.95
+tropseb,QIC,2,0.002,0.001,0.036,0.964
+tropseb,QQG,5,0.003,0.003,-0.01,1.01
+tropseb,SG,7,0.005,0.004,0.002,0.998
+tropseb,YAN,1,0.002,0.003,0.121,0.879
+tropseb,ZON,4,0.003,0.004,0.135,0.865
+tropseb,ALL,22,0.003,0.003,0.012,0.988

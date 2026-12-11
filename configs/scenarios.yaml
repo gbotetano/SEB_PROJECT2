@@ -1,0 +1,5 @@
+# Experiment: warming and precipitation scenarios for every student: T+2, T+3, T+4 K and T+2 K with P -20 % / +20 %.
+cases: {"T+2": {dT: 2, fP: 1.0}, "T+3": {dT: 3, fP: 1.0}, "T+4": {dT: 4, fP: 1.0}, "T+2_P-20": {dT: 2, fP: 0.8}, "T+2_P+20": {dT: 2, fP: 1.2}}
+results: "results/robustness_scen/ (struct/, ml/, mlmulti/, verify/ = T+2 recomputed vs the delivered dSMB)"
+climate_student: results/hourly_climate_student/ (summary_scen)
+notebook: notebooks/06_scenarios.ipynb

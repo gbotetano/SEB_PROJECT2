@@ -1,0 +1,293 @@
+artefact,file,code,quantity,r3_member,r3_value,newbest_member,newbest_value,diff
+"selected member: teacher dSMB(+2 K), harmonized window",harmonized/teacher_dSMB_harmonized.csv,ZON,dSMB_T2 (m w.e. a-1),793,-2.414519873648232,915,-2.6850719837296464,-0.27055211008141455
+"selected member: teacher dSMB(+2 K), harmonized window",harmonized/teacher_dSMB_harmonized.csv,SG,dSMB_T2 (m w.e. a-1),129,-4.992296789262051,172,-5.340776226046504,-0.34847943678445326
+"selected member: teacher dSMB(+2 K), harmonized window",harmonized/teacher_dSMB_harmonized.csv,YAN,dSMB_T2 (m w.e. a-1),35,-5.64589918749265,163,-7.374191248432842,-1.7282920609401922
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,ZON,RMSE_obs_mean,793,0.367859305620559,915,0.4118207186250874,0.04396141300452838
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,ZON,RMSE_obs_sd,793,0.03581172091984686,915,0.03702971962611898,0.001217998706272122
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,ZON,bias_obs_mean,793,0.24881839386005242,915,0.3226761182927205,0.07385772443266811
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,YAN,RMSE_obs_mean,35,0.32739231353543635,163,0.2866334237921557,-0.04075888974328068
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,YAN,RMSE_obs_sd,35,0.05092023313629113,163,0.03694685353965641,-0.013973379596634722
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,YAN,bias_obs_mean,35,-0.19620534119249133,163,-0.1886430428705294,0.007562298321961924
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,ZON,RMSE_obs_mean,793,0.3140085430445979,915,0.36124815559189327,0.04723961254729536
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,ZON,RMSE_obs_sd,793,0.025483188426871736,915,0.030402239496331737,0.004919051069460001
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,ZON,bias_obs_mean,793,0.2209100800228833,915,0.29498162964912805,0.07407154962624476
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,YAN,RMSE_obs_mean,35,0.2270510665092007,163,0.18035441501038135,-0.04669665149881935
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,YAN,RMSE_obs_sd,35,0.021833923553369636,163,0.02566870315900728,0.003834779605637644
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,YAN,bias_obs_mean,35,-0.15355076166426251,163,-0.12170906691003498,0.03184169475422753
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,mean of glaciers with obs,RMSE_obs_mean,r3,0.4805473400062348,newbest,0.4813479708215468,0.000800630815312009
+"DASC P3 test vs observed, ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,mean of glaciers with obs,bias_obs_mean,r3,-0.29358117205034573,newbest,-0.27322616636168817,0.020355005688657557
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,mean of glaciers with obs,RMSE_obs_mean,r3,0.4257969831359799,newbest,0.42593272339809896,0.000135740262119044
+"DASC P3 test vs observed, ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,mean of glaciers with obs,bias_obs_mean,r3,-0.27369225115787504,newbest,-0.247213940062757,0.026478311095118057
+DASC M1 maps: COSIPY teacher,dasc/M1_check_ZON.csv,ZON,glacierwide_control,793,-0.4985692002117524,915,-0.4309957581237772,0.06757344208797517
+DASC M1 maps: COSIPY teacher,dasc/M1_check_ZON.csv,ZON,dSMB_T2_from_hru,793,-2.414519873648238,915,-2.685071983729653,-0.270552110081415
+DASC M1 maps: DD,dasc/M1_check_ZON.csv,ZON,glacierwide_control,793,-0.5268210646219251,915,-0.4662104534823532,0.060610611139571946
+DASC M1 maps: DD,dasc/M1_check_ZON.csv,ZON,dSMB_T2_from_hru,793,-4.068586784661182,915,-3.8022896483392765,0.26629713632190555
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_ZON.csv,ZON,glacierwide_control,793,-0.48309135226855293,915,-0.48309135226855293,0.0
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_ZON.csv,ZON,dSMB_T2_from_hru,793,-2.565596227329311,915,-2.565596227329311,0.0
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_ZON.csv,ZON,glacierwide_control,793,-0.4056056097348503,915,-0.4056056097348503,0.0
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_ZON.csv,ZON,dSMB_T2_from_hru,793,-2.3357242733681436,915,-2.3357242733681436,0.0
+DASC M1 maps: COSIPY teacher,dasc/M1_check_SG.csv,SG,glacierwide_control,129,0.021888369748862678,172,-0.42483131621561143,-0.4467196859644741
+DASC M1 maps: COSIPY teacher,dasc/M1_check_SG.csv,SG,dSMB_T2_from_hru,129,-4.992296789262052,172,-5.340776226046505,-0.34847943678445326
+DASC M1 maps: DD,dasc/M1_check_SG.csv,SG,glacierwide_control,129,0.0033416146293045613,172,-0.6850485215558668,-0.6883901361851714
+DASC M1 maps: DD,dasc/M1_check_SG.csv,SG,dSMB_T2_from_hru,129,-3.725793926018517,172,-6.666363910850778,-2.9405699848322615
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_SG.csv,SG,glacierwide_control,129,0.05332267951199525,172,-0.569782101121906,-0.6231047806339012
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_SG.csv,SG,dSMB_T2_from_hru,129,-5.26482464972279,172,-5.000199548239835,0.26462510148295504
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_SG.csv,SG,glacierwide_control,129,0.04071589111333958,172,-0.5318682571158206,-0.5725841482291603
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_SG.csv,SG,dSMB_T2_from_hru,129,-2.4195099022115416,172,-4.997809859538473,-2.578299957326931
+DASC M1 maps: COSIPY teacher,dasc/M1_check_YAN.csv,YAN,glacierwide_control,35,-0.09561649608743777,163,0.012271685026150113,0.10788818111358789
+DASC M1 maps: COSIPY teacher,dasc/M1_check_YAN.csv,YAN,dSMB_T2_from_hru,35,-5.645899187492657,163,-7.374191248432841,-1.7282920609401842
+DASC M1 maps: DD,dasc/M1_check_YAN.csv,YAN,glacierwide_control,35,-0.09674869340650577,163,-0.035233326131746075,0.061515367274759696
+DASC M1 maps: DD,dasc/M1_check_YAN.csv,YAN,dSMB_T2_from_hru,35,-2.9101235513906825,163,-4.015061903832599,-1.1049383524419167
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_YAN.csv,YAN,glacierwide_control,35,-0.11232164638283602,163,-0.0868191538231998,0.025502492559636228
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_YAN.csv,YAN,dSMB_T2_from_hru,35,-5.711688245024562,163,-10.621398503031811,-4.909710258007249
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_YAN.csv,YAN,glacierwide_control,35,0.03066455253783093,163,-0.03760867463140374,-0.06827322716923467
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_YAN.csv,YAN,dSMB_T2_from_hru,35,-6.539235215534128,163,-8.150007147079293,-1.6107719315451652
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,train mean (m w.e. d-1),793,-0.00141144324361585,915,-0.001222905081559618,0.00018853816205623196
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,train sd (m w.e. d-1),793,0.004412872859772379,915,0.003807411041014152,-0.0006054618187582273
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,train p50 (m w.e. d-1),793,-0.0019339892541121613,915,-0.0014543102354831819,0.00047967901862897943
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,val mean (m w.e. d-1),793,-0.0011313579848177084,915,-0.0009628626442255225,0.00016849534059218592
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,val sd (m w.e. d-1),793,0.004050711436169743,915,0.0032933806183045814,-0.0007573308178651615
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,val p50 (m w.e. d-1),793,-0.002031930532281543,915,-0.0015506116359909623,0.0004813188962905807
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,test mean (m w.e. d-1),793,-0.0024858878909032713,915,-0.0021820989335029238,0.0003037889574003475
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,test sd (m w.e. d-1),793,0.0034657469694346125,915,0.0027119884462415422,-0.0007537585231930702
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,ZON,test p50 (m w.e. d-1),793,-0.002686032852319189,915,-0.0022785448146034645,0.00040748803771572433
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,train mean (m w.e. d-1),129,-0.0006438551916506312,172,-0.0029122646211126066,-0.0022684094294619754
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,train sd (m w.e. d-1),129,0.004302448010838662,172,0.006667697334258855,0.0023652493234201932
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,train p50 (m w.e. d-1),129,-0.0010798089723388677,172,-0.003719322771859819,-0.002639513799520951
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,val mean (m w.e. d-1),129,0.0015791554819136082,172,0.0026843588290930546,0.0011052033471794463
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,val sd (m w.e. d-1),129,0.00697912891671784,172,0.010930970421256176,0.003951841504538336
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,val p50 (m w.e. d-1),129,0.0004251550689202604,172,0.00043308495104944637,7.929882129185939e-06
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,test mean (m w.e. d-1),129,0.0026470870854440674,172,0.0025461100933704584,-0.00010097699207360904
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,test sd (m w.e. d-1),129,0.0033367251110192338,172,0.005720421816774242,0.002383696705755008
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,SG,test p50 (m w.e. d-1),129,0.001437099905609386,172,0.0008125399435893622,-0.0006245599620200238
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,train mean (m w.e. d-1),35,-0.00013905943785848392,163,6.265085666587103e-05,0.00020171029452435496
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,train sd (m w.e. d-1),35,0.006225412740441216,163,0.00641375555362461,0.00018834281318339408
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,train p50 (m w.e. d-1),35,-0.0011710569569476931,163,-0.0007094083099005583,0.0004616486470471349
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,val mean (m w.e. d-1),35,-0.0008555816813624088,163,-0.0001093464548411999,0.0007462352265212088
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,val sd (m w.e. d-1),35,0.0070261330648319804,163,0.007231524144707326,0.00020539107987534513
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,val p50 (m w.e. d-1),35,-0.0020995492322001806,163,-0.001635309329094589,0.0004642399031055916
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,test mean (m w.e. d-1),35,-0.0012484690287846974,163,-0.0016416282380395252,-0.0003931592092548278
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,test sd (m w.e. d-1),35,0.00718997298081252,163,0.007723051038269361,0.0005330780574568407
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,YAN,test p50 (m w.e. d-1),35,-0.002014619922031685,163,-0.0019297281051849709,8.48918168467141e-05
+course a6: example window ZON,course_req/a/a6_example_window_ZON.csv,ZON,window,793,2017-12-20..2018-02-17,915,2012-02-13..2012-04-12,
+course a6: example window ZON,course_req/a/a6_example_window_ZON.csv,ZON,days with teacher SMB > 0 (of 60),793,41.0,915,40.0,-1.0
+ML convergence curve ML1,ml_student/ml_convergence.csv,ZON,ratio_median N=5,793,0.20320479405232228,915,0.17821610346529093,-0.024988690587031348
+ML convergence curve ML1,ml_student/ml_convergence.csv,ZON,ratio_median N=10,793,0.2154261249662355,915,0.17899851405122746,-0.03642761091500804
+ML convergence curve ML1,ml_student/ml_convergence.csv,ZON,ratio_median N=100,793,0.2320747631350597,915,not available (needs training),
+ML convergence curve ML1,ml_student/ml_convergence.csv,SG,ratio_median N=5,129,-0.06584081941233447,172,0.07383813235374567,0.13967895176608014
+ML convergence curve ML1,ml_student/ml_convergence.csv,SG,ratio_median N=10,129,-0.06053759257809471,172,0.04980007632452124,0.11033766890261595
+ML convergence curve ML1,ml_student/ml_convergence.csv,SG,ratio_median N=100,129,-0.0648588167233985,172,not available (needs training),
+ML convergence curve ML1,ml_student/ml_convergence.csv,YAN,ratio_median N=5,35,0.4358036849417678,163,0.3444768760563886,-0.0913268088853792
+ML convergence curve ML1,ml_student/ml_convergence.csv,YAN,ratio_median N=10,35,0.39778856089788406,163,0.32841584780721317,-0.06937271309067089
+ML convergence curve ML1,ml_student/ml_convergence.csv,YAN,ratio_median N=100,35,0.39485109534576013,163,not available (needs training),
+ML convergence curve ML2,ml_student/ml_convergence.csv,ZON,ratio_median N=5,793,0.1619814987580785,915,0.23632943320692892,0.07434793444885043
+ML convergence curve ML2,ml_student/ml_convergence.csv,ZON,ratio_median N=10,793,0.1784623268427854,915,0.22946979435800746,0.05100746751522206
+ML convergence curve ML2,ml_student/ml_convergence.csv,ZON,ratio_median N=100,793,0.20059901271746539,915,not available (needs training),
+ML convergence curve ML2,ml_student/ml_convergence.csv,SG,ratio_median N=5,129,0.17008449430630115,172,0.2740827099212573,0.10399821561495612
+ML convergence curve ML2,ml_student/ml_convergence.csv,SG,ratio_median N=10,129,0.15490615294118892,172,0.21984511868928888,0.06493896574809996
+ML convergence curve ML2,ml_student/ml_convergence.csv,SG,ratio_median N=100,129,0.09956323210010085,172,not available (needs training),
+ML convergence curve ML2,ml_student/ml_convergence.csv,YAN,ratio_median N=5,35,0.4914879338581648,163,0.4435088289658838,-0.04797910489228102
+ML convergence curve ML2,ml_student/ml_convergence.csv,YAN,ratio_median N=10,35,0.4830235172202023,163,0.44018156415463766,-0.04284195306556465
+ML convergence curve ML2,ml_student/ml_convergence.csv,YAN,ratio_median N=100,35,0.49486858367164693,163,not available (needs training),
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-4.545702487237926,915,-4.545702487237926,0.0
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,1.8826527529755106,915,1.6929536767665376,-0.18969907620897297
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.7723345444842763,915,0.7723345444842763,0.0
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-0.9346147623266057,915,-1.0338538681751892,-0.09923910584858353
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,0.38708099797681284,915,0.3850376728966256,-0.0020433250801872305
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.7586569379968024,915,0.7745300052781819,0.015873067281379494
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-0.5689416299229033,915,-0.6082175475395653,-0.03927591761666194
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,0.23563344254576704,915,0.2265181534145437,-0.009115289131223336
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.6775799667742697,915,0.616803846166061,-0.060776120608208695
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-0.5767223955623265,915,-0.6145772234134737,-0.03785482785114713
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,0.23885593233528649,915,0.22888668428166578,-0.009969248053620705
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.8188243918526663,915,0.841109143581263,0.022284751728596675
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-4.553026722356222,915,-4.553026722356222,0.0
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,1.8856861656213257,915,1.6956814379448888,-0.19000472767643695
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.7740715523298428,915,0.7740715523298428,0.0
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-2.335724269697638,915,-2.335724269697638,0.0
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,0.9673659327427538,915,0.8698926076660508,-0.09747332507670303
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.8148925200958249,915,0.8141441632504958,-0.0007483568453291456
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,ZON,dSMB_T2_annual,793,-2.414519873648232,915,-2.6850719837296464,-0.27055211008141455
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,ZON,ratio_vs_teacher_annual,793,1.0,915,1.0,0.0
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,ZON,wet_share_of_dSMB,793,0.7698340547904745,915,0.7663397288675383,-0.0034943259229361923
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,-5.802466185490959,172,-5.802466185490959,0.0
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,1.162283900663018,172,1.0864462280207197,-0.07583767264229824
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.6752545804361006,172,0.6752545804361006,0.0
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,-0.1080630260714938,172,-0.19261960853818316,-0.08455658246668936
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,0.02164595388317596,172,0.03606584518534852,0.014419891302172562
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.4893113776296936,172,0.7696928076159886,0.28038142998629495
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,0.16416851136555766,172,-0.6148691483421195,-0.7790376597076771
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,-0.0328843653123084,172,0.11512730028707359,0.148011665599382
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.33172637830806717,172,0.7071246618136349,0.3753982835055677
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,-0.4048146590976132,172,-1.0380445038408546,-0.6332298447432414
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,0.08108785919305327,172,0.19436210391635605,0.11327424472330279
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.6139472328669177,172,0.8498292508326287,0.23588201796571107
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,-6.442141329618073,172,-6.442141329618073,0.0
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,1.2904163357183602,172,1.2062181707221333,-0.0841981649962269
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.677612617029861,172,0.677612617029861,0.0
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,-2.8611978874409143,172,-4.498276954543596,-1.6370790671026816
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,0.5731225542509961,172,0.842251531267288,0.2691289770162919
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.6956373181630123,172,0.7277781737623094,0.032140855599297025
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,SG,dSMB_T2_annual,129,-4.992296789262053,172,-5.340776226046504,-0.3484794367844515
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,SG,ratio_vs_teacher_annual,129,1.0,172,1.0,0.0
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,SG,wet_share_of_dSMB,129,0.6137472758848561,172,0.6668106474757813,0.053063371590925223
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-2.192041890356416,163,-2.192041890356416,0.0
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,0.38825381353114524,163,0.2972586167767574,-0.09099519675438783
+black box 10a season: DD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.7000694660758442,163,0.7000694660758442,0.0
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-1.7465340329026882,163,-2.096885200542961,-0.35035116764027263
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,0.3093455931292188,163,0.28435459969777566,-0.02499099343144312
+black box 10a season: MBM,blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.6610444221848433,163,0.616344900921299,-0.04469952126354426
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-2.262819095772253,163,-2.547418924353893,-0.2845998285816398
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,0.4007898512933196,163,0.3454506180451001,-0.055339233248219544
+black box 10a season: ML1,blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.636970067260489,163,0.6075522030027628,-0.02941786425772619
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-2.79665943850459,163,-3.2872201704235247,-0.4905607319189347
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,0.4953434954524205,163,0.4457736529578241,-0.049569842494596394
+black box 10a season: ML2,blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.7124958520462649,163,0.6554913188522676,-0.05700453319399723
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-4.561676512767192,163,-4.561676512767192,0.0
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,0.807962799419562,163,0.6186002449742047,-0.1893625544453572
+black box 10a season: PDD (obs-calibrated),blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.6815947099990524,163,0.6815947099990524,0.0
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-5.3953060159602995,163,-7.459905154207682,-2.0645991382473827
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,0.9556150113187482,163,1.0116234991590511,0.05600848784030299
+black box 10a season: structured (median 9 families),blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.7817514513538688,163,0.7337000398302291,-0.048051411523639675
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,YAN,dSMB_T2_annual,35,-5.64589918749265,163,-7.37419124843284,-1.7282920609401904
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,YAN,ratio_vs_teacher_annual,35,1.0,163,1.0,0.0
+black box 10a season: teacher COSIPY,blackbox_models/summary_a_season_dSMBdT.csv,YAN,wet_share_of_dSMB,35,0.6818374636281284,163,0.634988766006522,-0.04684869762160637
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,ZON,T0,793,-2.65,915,-2.8,-0.1499999999999999
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,ZON,R2_val,793,0.7363730261626934,915,0.7116252761421986,-0.024747750020494785
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,ZON,dSMB_model,793,-0.9346147623266057,915,-1.0338538681751892,-0.09923910584858353
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,ZON,DDfit_over_model_dSMB,793,1.6644248198501157,915,1.2496183448018574,-0.4148064750482583
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,ZON,T0,793,-2.425,915,-2.45,-0.025000000000000355
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,ZON,R2_val,793,0.7446943620717179,915,0.7493512624492245,0.004656900377506545
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,ZON,dSMB_model,793,-0.5689416299229033,915,-0.6082175475395653,-0.03927591761666194
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,ZON,DDfit_over_model_dSMB,793,2.700402932557044,915,2.0708490687007535,-0.6295538638562905
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,ZON,T0,793,-2.5,915,-2.55,-0.04999999999999982
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,ZON,R2_val,793,0.7458555899526473,915,0.7275989018877211,-0.018256688064926196
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,ZON,dSMB_model,793,-0.5767223955623265,915,-0.6145772234134737,-0.03785482785114713
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,ZON,DDfit_over_model_dSMB,793,2.765531190893283,915,2.156819201354327,-0.6087119895389561
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,ZON,T0,793,-2.65,915,-2.75,-0.10000000000000009
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,ZON,R2_val,793,0.7391572832119438,915,0.6981578485878834,-0.040999434624060416
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,ZON,dSMB_model,793,-2.335724269697638,915,-2.335724269697638,0.0
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,ZON,DDfit_over_model_dSMB,793,0.5248798125397406,915,0.47157462916151427,-0.05330518337822632
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,ZON,T0,793,-2.65,915,-2.8,-0.1499999999999999
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,ZON,R2_val,793,0.6236526725360088,915,0.5739087385624801,-0.04974393397352861
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,ZON,dSMB_model,793,-2.414519873648232,915,-2.6850719837296464,-0.27055211008141455
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,ZON,DDfit_over_model_dSMB,793,0.6440831276330503,915,0.4729859413162707,-0.17109718631677961
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,SG,T0,129,-1.2,172,-2.0,-0.8
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,SG,R2_val,129,0.7780337500273732,172,0.6985505979132267,-0.07948315211414647
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,SG,dSMB_model,129,-0.1080630260714938,172,-0.19261960853818316,-0.08455658246668936
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,SG,DDfit_over_model_dSMB,129,18.15496542973958,172,17.326348258504744,-0.8286171712348356
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,SG,T0,129,-1.1749999999999998,172,-1.8,-0.6250000000000002
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,SG,R2_val,129,0.8325674896528263,172,0.7745570062908715,-0.0580104833619548
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,SG,dSMB_model,129,0.16416851136555766,172,-0.6148691483421195,-0.7790376597076771
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,SG,DDfit_over_model_dSMB,129,-11.784538195120973,172,5.979743048184063,17.764281243305035
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,SG,T0,129,-1.15,172,-1.95,-0.8
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,SG,R2_val,129,0.8669397676304625,172,0.8493949356089077,-0.01754483202155488
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,SG,dSMB_model,129,-0.4048146590976132,172,-1.0380445038408546,-0.6332298447432414
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,SG,DDfit_over_model_dSMB,129,4.783225895487208,172,3.547879100304682,-1.2353467951825259
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,SG,T0,129,-1.4,172,-2.55,-1.15
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,SG,R2_val,129,0.7397709354744617,172,0.5408079717210034,-0.19896296375345834
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,SG,dSMB_model,129,-2.8611978874409143,172,-4.498276954543596,-1.6370790671026816
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,SG,DDfit_over_model_dSMB,129,0.40841460130437157,172,0.38280046784706706,-0.02561413345730451
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,SG,T0,129,-1.5,172,-2.25,-0.75
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,SG,R2_val,129,0.6966736596363989,172,0.676687063433535,-0.019986596202863915
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,SG,dSMB_model,129,-4.992296789262053,172,-5.340776226046504,-0.3484794367844515
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,SG,DDfit_over_model_dSMB,129,0.44672219413198266,172,0.7243299179371406,0.27760772380515797
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,YAN,T0,35,-0.3,163,0.1,0.4
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,YAN,R2_val,35,0.8299496804719435,163,0.8277062701641711,-0.00224341030777242
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,YAN,dSMB_model,35,-1.7465340329026882,163,-2.096885200542961,-0.35035116764027263
+black box 10b DD3 fit: MBM,blackbox_models/summary_b_ddfit.csv,YAN,DDfit_over_model_dSMB,35,1.100252010316057,163,1.0104085404453327,-0.08984346987072422
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,YAN,T0,35,0.25,163,0.475,0.22499999999999998
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,YAN,R2_val,35,0.8532554631849272,163,0.8672922672964742,0.014036804111547063
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,YAN,dSMB_model,35,-2.262819095772253,163,-2.547418924353893,-0.2845998285816398
+black box 10b DD3 fit: ML1,blackbox_models/summary_b_ddfit.csv,YAN,DDfit_over_model_dSMB,35,1.0246099787218441,163,0.9941133681709803,-0.030496610550863834
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,YAN,T0,35,-0.225,163,0.225,0.45
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,YAN,R2_val,35,0.8518543893035206,163,0.8744588443353624,0.02260445503184172
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,YAN,dSMB_model,35,-2.79665943850459,163,-3.2872201704235247,-0.4905607319189347
+black box 10b DD3 fit: ML2,blackbox_models/summary_b_ddfit.csv,YAN,DDfit_over_model_dSMB,35,0.7441091337295196,163,0.708178909265108,-0.03593022446441163
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,YAN,T0,35,1.15,163,0.85,-0.29999999999999993
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,YAN,R2_val,35,0.8889947285605629,163,0.8118496999625275,-0.0771450285980354
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,YAN,dSMB_model,35,-5.3953060159602995,163,-7.459905154207682,-2.0645991382473827
+black box 10b DD3 fit: structured (median 9 families),blackbox_models/summary_b_ddfit.csv,YAN,DDfit_over_model_dSMB,35,0.5915036767120818,163,0.535127362797628,-0.05637631391445386
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,YAN,T0,35,-0.25,163,0.15,0.4
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,YAN,R2_val,35,0.6348986193759322,163,0.67782276108168,0.042924141705747876
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,YAN,dSMB_model,35,-5.64589918749265,163,-7.37419124843284,-1.7282920609401904
+black box 10b DD3 fit: teacher COSIPY,blackbox_models/summary_b_ddfit.csv,YAN,DDfit_over_model_dSMB,35,0.36811737507086045,163,0.31536178216220395,-0.0527555929086565
+black box 10a importance (all seasons): MBM,blackbox_models/summary_a_importance.csv,ZON,perm_share_T,793,0.05682057954240988,915,0.07725397941710706,0.02043339987469718
+black box 10a importance (all seasons): MBM,blackbox_models/summary_a_importance.csv,ZON,shap_share_T,793,0.2657876080176238,915,0.30429809093886223,0.03851048292123843
+black box 10a importance (all seasons): ML1,blackbox_models/summary_a_importance.csv,ZON,perm_share_T,793,0.06293595194659803,915,0.08892420269202937,0.025988250745431346
+black box 10a importance (all seasons): ML1,blackbox_models/summary_a_importance.csv,ZON,ig_share_T,793,0.3051752783295995,915,0.3283646688884494,0.023189390558849887
+black box 10a importance (all seasons): ML2,blackbox_models/summary_a_importance.csv,ZON,perm_share_T,793,0.06259791667869077,915,0.08701696953578023,0.02441905285708945
+black box 10a importance (all seasons): MBM,blackbox_models/summary_a_importance.csv,SG,perm_share_T,129,0.02712035239017624,172,0.03874736918327697,0.011627016793100728
+black box 10a importance (all seasons): MBM,blackbox_models/summary_a_importance.csv,SG,shap_share_T,129,0.17909445852094327,172,0.13629342468813307,-0.0428010338328102
+black box 10a importance (all seasons): ML1,blackbox_models/summary_a_importance.csv,SG,perm_share_T,129,0.025390674193643877,172,0.05939347897707516,0.03400280478343129
+black box 10a importance (all seasons): ML1,blackbox_models/summary_a_importance.csv,SG,ig_share_T,129,0.14321857650773645,172,0.1849285785968898,0.04171000208915335
+black box 10a importance (all seasons): ML2,blackbox_models/summary_a_importance.csv,SG,perm_share_T,129,0.04790704310512962,172,0.07578268069915403,0.027875637594024415
+black box 10a importance (all seasons): MBM,blackbox_models/summary_a_importance.csv,YAN,perm_share_T,35,0.2730962971511427,163,0.19809012058950975,-0.07500617656163294
+black box 10a importance (all seasons): MBM,blackbox_models/summary_a_importance.csv,YAN,shap_share_T,35,0.35939341473744746,163,0.33498009114239974,-0.02441332359504772
+black box 10a importance (all seasons): ML1,blackbox_models/summary_a_importance.csv,YAN,perm_share_T,35,0.24701318472349226,163,0.1668717369514035,-0.08014144777208876
+black box 10a importance (all seasons): ML1,blackbox_models/summary_a_importance.csv,YAN,ig_share_T,35,0.4198253573944477,163,0.36944878184989055,-0.050376575544557156
+black box 10a importance (all seasons): ML2,blackbox_models/summary_a_importance.csv,YAN,perm_share_T,35,0.28195202815917114,163,0.1874886230467886,-0.09446340511238255
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,ZON,bias,COSIPY m793,-0.06003049143223077,COSIPY m915,0.0253681707324391,0.08539866216466988
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,ZON,MAE,COSIPY m793,0.2136575543766682,COSIPY m915,0.19909988599961514,-0.014557668377053051
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,ZON,frac_wrong_state,COSIPY m793,0.34429028815368196,COSIPY m915,0.34429028815368196,0.0
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,SG,bias,COSIPY m129,-0.00173135334537238,COSIPY m172,-0.12817315831283135,-0.12644180496745897
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,SG,MAE,COSIPY m129,0.19082670081030556,COSIPY m172,0.22656587095953915,0.035739170149233584
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,SG,frac_wrong_state,COSIPY m129,0.2878228782287823,COSIPY m172,0.5350553505535055,0.24723247232472323
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,ANT,bias,COSIPY m959,-0.03551321124493255,COSIPY m795,0.06112139878061456,0.0966346100255471
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,ANT,MAE,COSIPY m959,0.1689602035692686,COSIPY m795,0.2054882185397472,0.036528014970478584
+"albedo by phase, COSIPY point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,ANT,frac_wrong_state,COSIPY m959,0.36519114688128773,COSIPY m795,0.3551307847082495,-0.01006036217303824
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ZON,abl_cosipy_rate,793,5.338067007516668,915,4.117775447421287,-1.2202915600953812
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ZON,excess_rate,793,3.1725266947447675,915,4.392818254840149,1.2202915600953816
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ZON,share_excess_deposit_wrong_state,793,0.02467949729019182,915,0.02768801423384016,0.0030085169436483393
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ZON,share_excess_any_day_wrong_state_ice_vs_snow,793,0.5519126636271737,915,0.5570300640757823,0.005117400448608533
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,SG,abl_cosipy_rate,129,7.830268018187239,172,10.18366539451969,2.3533973763324507
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,SG,excess_rate,129,2.2900485924425897,172,-0.0633487838898622,-2.353397376332452
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,SG,share_excess_deposit_wrong_state,129,0.017924243069756766,172,0.02537178501358438,0.007447541943827615
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,SG,share_excess_any_day_wrong_state_ice_vs_snow,129,0.3790500784448733,172,0.4419720469420082,0.06292196849713488
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ANT,abl_cosipy_rate,959,6.629627837141259,795,5.121038719892633,-1.5085891172486257
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ANT,excess_rate,959,-0.9789274380544876,795,0.5296616791941379,1.5085891172486254
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ANT,share_excess_deposit_wrong_state,959,-0.051368560875742285,795,0.21334562127176632,0.2647141821475086
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,ANT,share_excess_any_day_wrong_state_ice_vs_snow,959,-0.5937628229270376,795,2.395118331105558,2.9888811540325957
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,ZON,bias_F,COSIPY m793,0.19627305846594686,COSIPY m915,0.2684845340682452,0.07221147560229832
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,ZON,RMSE_F,COSIPY m793,0.5535413543839569,COSIPY m915,0.5894706825861659,0.035929328202208954
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,ZON,bias_change_Am,COSIPY m793,0.27185105199329707,COSIPY m915,0.21148728298164127,-0.0603637690116558
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,ZON,bias_F,COSIPY m793,0.0990241413387718,COSIPY m915,0.1704964875492439,0.0714723462104721
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,ZON,RMSE_F,COSIPY m793,0.24024456449967288,COSIPY m915,0.25527657864837033,0.015032014148697453
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,ZON,bias_change_Am,COSIPY m793,0.48830418215670357,COSIPY m915,0.3674179687466123,-0.12088621341009126
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,SG,bias_F,COSIPY m129,-0.19710073071642303,COSIPY m172,-0.8817413244317994,-0.6846405937153763
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,SG,RMSE_F,COSIPY m129,0.19710073071642303,COSIPY m172,0.8817413244317994,0.6846405937153763
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,SG,bias_change_Am,COSIPY m129,-0.7426578335987262,COSIPY m172,-1.1565637136994997,-0.41390588010077356
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,YAN,bias_F,COSIPY m35,-0.023742167034126422,COSIPY m163,0.04832241313278328,0.0720645801669097
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,YAN,RMSE_F,COSIPY m35,0.19883220845254446,COSIPY m163,0.3340247595319593,0.13519255107941486
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,YAN,bias_change_Am,COSIPY m35,0.2112983193114725,COSIPY m163,0.22405066536088158,0.012752346049409086
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,YAN,bias_F,COSIPY m35,0.009123329840655503,COSIPY m163,0.3017266707373184,0.2926033408966629
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,YAN,RMSE_F,COSIPY m35,0.009123329840655503,COSIPY m163,0.3017266707373184,0.2926033408966629
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,YAN,bias_change_Am,COSIPY m35,0.24772702682327868,COSIPY m163,0.266119175921374,0.018392149098095334
+ZON AWS point vs FoG stakes (non-test years),area_fixed/zon_point_stakes.csv,ZON,mean(COSIPY point - stake),COSIPY point m793,-3.10000378493821,COSIPY point m915,-1.7319522508781315,1.3680515340600785
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB HAS snow (thin/old snow optics in TropSEB) | n_days",793,1228.0,915,1228.0,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB HAS snow (thin/old snow optics in TropSEB) | share_of_days",793,0.26211312700106726,915,0.26211312700106726,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB HAS snow (thin/old snow optics in TropSEB) | share_of_excess",793,0.24803814836612276,915,0.25520000646517105,0.0071618580990482905
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB NO snow, COSIPY snow (mass: COSIPY keeps snow that TropSEB lacks) | n_days",793,0.0,915,345.0,345.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB NO snow, COSIPY snow (mass: COSIPY keeps snow that TropSEB lacks) | share_of_days",793,0.0,915,0.0736392742796158,0.0736392742796158
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB NO snow, COSIPY snow (mass: COSIPY keeps snow that TropSEB lacks) | share_of_excess",793,0.0,915,0.1113956398389502,0.1113956398389502
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB NO snow, COSIPY NO snow but bright (COSIPY bright ice; no model has snow mass) | n_days",793,1364.0,915,1019.0,-345.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB NO snow, COSIPY NO snow but bright (COSIPY bright ice; no model has snow mass) | share_of_days",793,0.2911419423692636,915,0.2175026680896478,-0.07363927427961581
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, TropSEB NO snow, COSIPY NO snow but bright (COSIPY bright ice; no model has snow mass) | share_of_excess",793,0.31561747685272695,915,0.2012413069340287,-0.11437616991869826
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, both NO snow, COSIPY dark | n_days",793,0.0,915,0.0,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, both NO snow, COSIPY dark | share_of_days",793,0.0,915,0.0,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs bright, TropSEB dark, both NO snow, COSIPY dark | share_of_excess",793,0.0,915,0.0,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs ICE (<= alpha_ice + 0.05), COSIPY bright without snow (COSIPY ice too bright) | n_days",793,1116.0,915,1016.0,-100.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs ICE (<= alpha_ice + 0.05), COSIPY bright without snow (COSIPY ice too bright) | share_of_days",793,0.23820704375667023,915,0.2168623265741729,-0.021344717182497336
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs ICE (<= alpha_ice + 0.05), COSIPY bright without snow (COSIPY ice too bright) | share_of_excess",793,0.32229343255730064,915,0.23536057587533826,-0.08693285668196238
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs ICE, COSIPY bright WITH snow | n_days",793,22.0,915,122.0,100.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs ICE, COSIPY bright WITH snow | share_of_days",793,0.004695837780149413,915,0.026040554962646744,0.02134471718249733
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,"obs ICE, COSIPY bright WITH snow | share_of_excess",793,0.004860981229273706,915,0.052116349656996165,0.04725536842772246
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with COSIPY bright and no snow (any obs) | n_days,793,4253.0,915,3249.0,-1004.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with COSIPY bright and no snow (any obs) | share_of_days,793,0.9077908217716115,915,0.6934898612593383,-0.2143009605122732
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with COSIPY bright and no snow (any obs) | share_of_excess,793,0.9752015089468448,915,0.6500359693596687,-0.3251655395871761
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with COSIPY snow on the ground | n_days,793,432.0,915,1436.0,1004.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with COSIPY snow on the ground | share_of_days,793,0.09220917822838848,915,0.3065101387406617,0.2143009605122732
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with COSIPY snow on the ground | share_of_excess,793,0.024798491053155042,915,0.3499640306403312,0.3251655395871762
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with TropSEB snow on the ground | n_days,793,1972.0,915,1972.0,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with TropSEB snow on the ground | share_of_days,793,0.4209178228388474,915,0.4209178228388474,0.0
+ZON albedo x snow mass classes,zon_mass/zon_albedo_mass_classes.csv,ZON,all days with TropSEB snow on the ground | share_of_excess,793,0.31775035811018904,915,0.36312887478132994,0.0453785166711409

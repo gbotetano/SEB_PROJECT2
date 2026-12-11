@@ -1,0 +1,9 @@
+version,model,metric,glacier_equal,glacier_equal_median_of_glaciers,members_pooled_median,members_pooled_mean,n_members,n_glaciers
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,ratio_h,0.315,0.312,0.257,0.294,84,7
+"stop15 (calendar-year stop set), max 60 epochs",ML1,ratio_h,0.313,0.312,0.257,0.291,84,7
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,ratio_h,0.298,0.299,0.258,0.266,84,7
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,ratio_h,0.34,0.329,0.325,0.334,84,7
+"stop15 (calendar-year stop set), max 300 epochs [P0]",ML1,r_val_daily,0.873,0.893,0.889,0.878,84,7
+"stop15 (calendar-year stop set), max 60 epochs",ML1,r_val_daily,0.854,0.86,0.83,0.833,84,7
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML1,r_val_daily,0.875,0.897,0.898,0.883,84,7
+"stop15n (last 15 % of train days by count, 14-day gap), max 300 epochs [P0b]",ML2,r_val_daily,0.876,0.887,0.902,0.893,84,7

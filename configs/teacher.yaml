@@ -1,0 +1,14 @@
+# Experiment: the teachers. Not re-run in this repository (their outputs are in the data releases); this file records what they are.
+cosipy:
+  model: COSIPY, cryotools/cosipy release 2.0.3 (commit b3383a0), unchanged; HRUs = 50 m elevation band x 4 aspect classes
+  members: 84 accepted GLUE members (v21); parameters in data release cosipy/member_parameters_v21.csv
+  runs: "control and +2 K (T + 2, constant RH, coherent LW = hourly cloud factor of the control kept, clear-sky emissivity recomputed)"
+  daily_outputs: data release part 2, cosipy_daily_fullprec/ (SMB, noon albedo, snow cover, control and +2 K)
+  targets: python -u src/training/teacher_dSMB_harmonized.py     # dSMB(+2 K) on the students' window (window start -> last val day)
+tropseb:
+  model: TropSEB (tropical surface energy balance, M2 v2; base member 577), 600 LHS members (seeds 20261206 band, 20261207 wide)
+  accepted: results/supplement/tropseb_accepted_members_params_dSMB_val.csv
+  outputs: data release tropseb/ (benchmark500, sel500, outputs/*.npz)
+  daily_albedo_rerun: results/tropseb_daily_alb/   # PENDING
+splits: data release splits/splits_v8.csv (train / val / test, 14-day gaps; test opened once, 2026-12-10 16:56:51)
+seeds: configs/seeds.yaml

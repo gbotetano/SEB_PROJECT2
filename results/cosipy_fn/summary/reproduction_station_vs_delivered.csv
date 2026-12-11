@@ -1,0 +1,13 @@
+code,member,case,delivered,n_days,n_days_delivered,maxabs_daily_smb_mm,maxabs_alb_noon_gw
+ZON,915,control,${gia_root}/hru_ext_v1/runs_t2/ZON/m0915_control/data/output/ZON_hx_m0915_control_20030902-20250901.nc,8036,8036,0.0,0.0
+ZON,915,T+2,${gia_root}/hru_ext_v1/runs_t2/ZON/m0915_T+2/data/output/ZON_hx_m0915_T+2_20030902-20250901.nc,8036,8036,0.0,0.0
+SG,172,control,${gia_root}/hru_ext_v1/runs_t2/SG/m0172_control/data/output/SG_hx_m0172_control_20090725-20120919.nc,1153,1153,0.0,0.0
+SG,172,T+2,${gia_root}/hru_ext_v1/runs_t2/SG/m0172_T+2/data/output/SG_hx_m0172_T+2_20090725-20120919.nc,1153,1153,0.0,0.0
+YAN,163,control,${gia_root}/hru_ext_v1/runs_t2/YAN/m0163_control/data/output/YAN_hx_m0163_control_20100113-20220228.nc,4430,4430,0.0,0.0
+YAN,163,T+2,${gia_root}/hru_ext_v1/runs_t2/YAN/m0163_T+2/data/output/YAN_hx_m0163_T+2_20100113-20220228.nc,4430,4430,0.0,0.0
+QQG,123,control,${gia_root}/hru_ext_v1/runs_t2/QQG/m0123_control/data/output/QQG_hx_m0123_control_20101027-20160825.nc,2131,2131,0.0,0.0
+QQG,123,T+2,${gia_root}/hru_ext_v1/runs_t2/QQG/m0123_T+2/data/output/QQG_hx_m0123_T+2_20101027-20160825.nc,2131,2131,0.0,0.0
+QIC,561,control,${gia_root}/hru_ext_v1/runs_t2/QIC/m0561_control/data/output/QIC_hx_m0561_control_20131014-20250928.nc,4368,4368,0.0,0.0
+QIC,561,T+2,${gia_root}/hru_ext_v1/runs_t2/QIC/m0561_T+2/data/output/QIC_hx_m0561_T+2_20131014-20250928.nc,4368,4368,0.0,0.0
+ANT,795,control,${gia_root}/hru_ext_v1/runs_t2_v21/ANT/m0795_control/data/output/ANT_hx_m0795_control_20031121-20090101.nc,1868,1868,0.0,0.0
+ANT,795,T+2,${gia_root}/hru_ext_v1/runs_t2_v21/ANT/m0795_T+2/data/output/ANT_hx_m0795_T+2_20031121-20090101.nc,1868,1868,0.0,0.0

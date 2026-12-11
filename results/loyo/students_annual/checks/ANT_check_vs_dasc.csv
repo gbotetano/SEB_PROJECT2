@@ -1,0 +1,140 @@
+code,what,member,absdiff
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,124,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,280,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,306,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,319,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,387,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,424,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,473,2.220446049250313e-16
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,627,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,766,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,795,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,819,0.0
+ANT,Oerlemans annual (main) test RMSE_obs vs dasc,959,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,124,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,280,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,306,1.1102230246251565e-16
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,319,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,387,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,424,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,473,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,627,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,766,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,795,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,819,0.0
+ANT,Oerlemans annual albedo_free test RMSE_obs vs dasc,959,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,124,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,280,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,306,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,319,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,387,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,424,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,473,2.220446049250313e-16
+ANT,LUPI L1 test RMSE_obs vs dasc,627,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,766,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,795,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,819,0.0
+ANT,LUPI L1 test RMSE_obs vs dasc,959,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,124,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,280,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,306,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,319,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,387,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,424,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,473,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,627,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,766,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,795,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,819,0.0
+ANT,LUPI L2 test RMSE_obs vs dasc,959,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,124,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,280,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,306,1.1102230246251565e-16
+ANT,LUPI L2_annual test RMSE_obs vs dasc,319,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,387,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,424,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,473,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,627,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,766,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,795,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,819,0.0
+ANT,LUPI L2_annual test RMSE_obs vs dasc,959,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,124,2.220446049250313e-16
+ANT,L2_phaseT test RMSE_obs vs dasc,280,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,306,2.220446049250313e-16
+ANT,L2_phaseT test RMSE_obs vs dasc,319,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,387,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,424,1.1102230246251565e-16
+ANT,L2_phaseT test RMSE_obs vs dasc,473,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,627,2.220446049250313e-16
+ANT,L2_phaseT test RMSE_obs vs dasc,766,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,795,0.0
+ANT,L2_phaseT test RMSE_obs vs dasc,819,1.1102230246251565e-16
+ANT,L2_phaseT test RMSE_obs vs dasc,959,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,124,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,280,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,306,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,319,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,387,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,424,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,473,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,627,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,766,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,795,0.0
+ANT,annual_main_phaseT test RMSE_obs vs dasc,819,1.1102230246251565e-16
+ANT,annual_main_phaseT test RMSE_obs vs dasc,959,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,124,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,280,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,306,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,319,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,387,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,424,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,473,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,627,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,766,1.1102230246251565e-16
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,795,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,819,0.0
+ANT,L2_phaseT_c1phys test RMSE_obs vs dasc,959,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,124,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,280,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,306,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,319,1.1102230246251565e-16
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,387,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,424,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,473,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,627,2.220446049250313e-16
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,766,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,795,2.220446049250313e-16
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,819,0.0
+ANT,annual_main_phaseT_c1phys test RMSE_obs vs dasc,959,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,124,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,280,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,306,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,319,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,387,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,424,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,473,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,627,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,766,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,795,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,819,0.0
+ANT,DD (teacher) test RMSE_obs vs dasc,959,0.0
+ANT,PDD (teacher) test RMSE_obs vs dasc,124,3.5822277366648336e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,280,3.5622251814970696e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,306,3.50221718292687e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,319,3.5822277366648336e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,387,3.80424192147899e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,424,3.522219960139239e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,473,3.514218915867673e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,627,3.6022305138772026e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,766,3.6137226544497025e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,795,3.5822277366648336e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,819,3.6137226544497025e-09
+ANT,PDD (teacher) test RMSE_obs vs dasc,959,3.422206740211209e-09
+ANT,Oerlemans main (obs-calibrated) train_RMSE vs dasc,-1,0.0
+ANT,DD (obs-calibrated) test RMSE_obs vs dasc baseline,-1,0.0
+ANT,DD (obs-calibrated) val RMSE_obs vs dasc baseline,-1,0.0
+ANT,PDD (obs-calibrated) test RMSE_obs vs dasc baseline,-1,3.442209295378973e-09
+ANT,PDD (obs-calibrated) val RMSE_obs vs dasc baseline,-1,3.605603288159287e-09
+ANT,Oerlemans main (obs-calibrated) test RMSE_obs vs dasc baseline,-1,0.0
+ANT,Oerlemans main (obs-calibrated) val RMSE_obs vs dasc baseline,-1,0.0

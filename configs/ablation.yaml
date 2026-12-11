@@ -1,0 +1,21 @@
+# Experiment: ablations. (1) regularization of the neural students (rule written before running, below, unchanged); (2) TropSEB process
+# ablation (what each process change brings; results/tropseb_process_ablation/, PENDING: being produced). Run: make train_ablation.
+regularization:
+  # Regularization ablation (written before running, 10-dic): the default (final) ML1 / ML2 with ONE change, everything else identical
+  # (stop train15n, max 300 epochs, patience, lr 1e-3, hidden, layers, seq, seeds 20261210-19, 84 members). VAL ONLY (no ML_FULL).
+  # Baseline = default P0b rows (val identical with and without test input, P6 provenance check). Compared: RMSE_val_daily, r_val_daily,
+  # RMSE_val_annual, ratio dSMB(+2) (harmonized teacher); paired per member (seed mean), hierarchical bootstrap 90 %, 5000, seed 20261210.
+  variants:
+    drop02: {ML_DROPOUT: 0.2}
+    wd1e4: {ML_WD: 0.0001}
+    both: {ML_DROPOUT: 0.2, ML_WD: 0.0001}   # added 10-dic (Gianella), before any ablation result was read
+  script: src/models/ml_student_v3.py
+  command: ML_STOP=train15n <variant env> ML_OUT=${gia_root}/model_v8_dev/m2/seb/ablation_reg/<MODEL>_<variant> ML_SEEDS=20261210,...,20261219 python -u src/models/ml_student_v3.py <CODE> <MEMBER> <MODEL> main 300
+  runs: 84 members x 10 seeds x 2 networks (ML1, ML2) x 3 variants, 1-core CPU tasks (make train_ablation)
+  outputs: results/core/ablation_reg/<MODEL>_<variant>/rows/<CODE>_m<M>_<MODEL>_main.csv (one row per seed), ablation_summary.csv, ablation_paired_vs_base.csv
+  baseline: results/core/per_seed/ml_p0b/rows/ (default P0b configuration)
+  results: results/core/ablation_reg/ (rows per member and seed, ablation_summary.csv, ablation_paired_vs_base.csv)
+  summary: python -u src/metrics/ablation_reg_summary.py
+tropseb_process:
+  results: results/tropseb_process_ablation/   # PENDING
+  notebook: notebooks/03_tropseb.ipynb

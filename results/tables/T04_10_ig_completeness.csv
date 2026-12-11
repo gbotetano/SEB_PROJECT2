@@ -1,0 +1,8 @@
+code,completeness_err_max_mm,completeness_err_median_mm,pred_minus_baseline_absmean_mm
+AG,0.00015,0.00011,4.73677
+ANT,1.58794,0.00018,2.58702
+QIC,4.60873,0.25318,2.85892
+QQG,0.00021,0.00012,3.20049
+SG,0.00016,0.00011,5.64686
+YAN,5.05698,0.00025,4.65725
+ZON,158.09628,0.00018,2.117

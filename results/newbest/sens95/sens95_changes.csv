@@ -1,0 +1,232 @@
+artefact,file,code,quantity,newbest_member,newbest_value,sens95_member,sens95_value,diff,note
+COSIPY teacher dSMB(+2 K),harmonized/teacher_dSMB_harmonized.csv,AG,dSMB_teacher_harmonized,113,-5.6682025018764595,376,-4.188035708006649,1.4801667938698104,
+COSIPY teacher dSMB(+2 K),harmonized/teacher_dSMB_harmonized.csv,AG,dSMB_teacher_old_d,113,-5.82605,376,-4.28259,1.5434600000000005,
+DASC P3 test vs observed: COSIPY teacher,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,1.0433379338051953,376,1.5062511352214782,0.4629132014162829,n_obs_years 1
+DASC P3 test vs observed: COSIPY teacher,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-1.0433379338051953,376,-1.5062511352214782,-0.4629132014162829,n_obs_years 1
+DASC P3 test vs observed: DD,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.2554887833005712,376,0.5140569209134551,0.25856813761288394,n_obs_years 1
+DASC P3 test vs observed: DD,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.2554887833005712,376,-0.5140569209134551,-0.25856813761288394,n_obs_years 1
+DASC P3 test vs observed: L2_phaseT,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.30930555863320736,376,0.6786275456730397,0.3693219870398324,n_obs_years 1
+DASC P3 test vs observed: L2_phaseT,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.3029591563992493,376,-0.6786275456730397,-0.3756683892737904,n_obs_years 1
+DASC P3 test vs observed: L2_phaseT_c1phys,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.27429213855082624,376,0.6049276815874405,0.33063554303661424,n_obs_years 1
+DASC P3 test vs observed: L2_phaseT_c1phys,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.24355223706753054,376,-0.6049276815874405,-0.36137544451990994,n_obs_years 1
+DASC P3 test vs observed: LUPI L1,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.4858254798709386,376,0.6781773775686912,0.19235189769775263,n_obs_years 1
+DASC P3 test vs observed: LUPI L1,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.4858254798709386,376,-0.6781773775686912,-0.19235189769775263,n_obs_years 1
+DASC P3 test vs observed: LUPI L2,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.3999998959536746,376,0.6967503635076666,0.29675046755399204,n_obs_years 1
+DASC P3 test vs observed: LUPI L2,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.35506450622788766,376,-0.6967503635076666,-0.34168585727977896,n_obs_years 1
+DASC P3 test vs observed: LUPI L2_annual,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.3317107744113542,376,0.6808522312925627,0.34914145688120846,n_obs_years 1
+DASC P3 test vs observed: LUPI L2_annual,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.3317107744113542,376,-0.6808522312925627,-0.34914145688120846,n_obs_years 1
+"DASC P3 test vs observed: ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.2817963018449915,376,0.6307468331094245,0.348950531264433,n_obs_years 1
+"DASC P3 test vs observed: ML1 (stop15n, 300 ep)",dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.2817963018449915,376,-0.6307468331094245,-0.348950531264433,n_obs_years 1
+"DASC P3 test vs observed: ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.2961088800032168,376,0.6754606770462085,0.3793517970429917,n_obs_years 1
+"DASC P3 test vs observed: ML2 (stop15n, 300 ep)",dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.2961088800032168,376,-0.6754606770462085,-0.3793517970429917,n_obs_years 1
+DASC P3 test vs observed: Oerlemans annual (main),dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.32783652175955236,376,0.6496674228575074,0.3218309010979551,n_obs_years 1
+DASC P3 test vs observed: Oerlemans annual (main),dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.32783652175955236,376,-0.6496674228575074,-0.3218309010979551,n_obs_years 1
+DASC P3 test vs observed: Oerlemans annual albedo_free,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.3317107744113542,376,0.6808522312925627,0.34914145688120846,n_obs_years 1
+DASC P3 test vs observed: Oerlemans annual albedo_free,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.3317107744113542,376,-0.6808522312925627,-0.34914145688120846,n_obs_years 1
+DASC P3 test vs observed: PDD,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.29028731193541796,376,0.5158477355054949,0.22556042357007694,n_obs_years 1
+DASC P3 test vs observed: PDD,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.29028731193541796,376,-0.5158477355054949,-0.22556042357007694,n_obs_years 1
+DASC P3 test vs observed: annual_main_phaseT,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.315902939590082,376,0.559023635972353,0.24312069638227107,n_obs_years 1
+DASC P3 test vs observed: annual_main_phaseT,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.315902939590082,376,-0.559023635972353,-0.24312069638227107,n_obs_years 1
+DASC P3 test vs observed: annual_main_phaseT_c1phys,dasc/P3_test_obs.csv,AG,RMSE_obs_mean,113,0.3058241433906687,376,0.478643814105998,0.17281967071532928,n_obs_years 1
+DASC P3 test vs observed: annual_main_phaseT_c1phys,dasc/P3_test_obs.csv,AG,bias_obs_mean,113,-0.3058241433906687,376,-0.478643814105998,-0.17281967071532928,n_obs_years 1
+DASC P3 test vs teacher: DD,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.00602408270305604,376,0.0060418758613553,1.7793158299260307e-05,
+DASC P3 test vs teacher: DD,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.26153146141551775,376,0.4253039384741024,0.16377247705858466,
+DASC P3 test vs teacher: DD,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.26153146141551775,376,0.4253039384741024,0.16377247705858466,
+DASC P3 test vs teacher: L2_phaseT,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.004931563065743821,376,0.0049586603103314525,2.709724458763163e-05,
+DASC P3 test vs teacher: L2_phaseT,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.5175636747010115,376,0.5742148932982968,0.05665121859728528,
+DASC P3 test vs teacher: L2_phaseT,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.5175636747010115,376,0.5742148932982968,0.05665121859728528,
+DASC P3 test vs teacher: L2_phaseT_c1phys,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.005289563380270989,376,0.005230750131172765,-5.881324909822426e-05,
+DASC P3 test vs teacher: L2_phaseT_c1phys,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.5760608352886379,376,0.6270970420638491,0.051036206775211146,
+DASC P3 test vs teacher: L2_phaseT_c1phys,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.5760608352886379,376,0.6270970420638491,0.051036206775211146,
+DASC P3 test vs teacher: LUPI L1,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.004180977749549544,376,0.004638112921459586,0.00045713517191004263,
+DASC P3 test vs teacher: LUPI L1,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.4208960410018235,376,0.6457896333647899,0.2248935923629664,
+DASC P3 test vs teacher: LUPI L1,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.4208960410018235,376,0.6457896333647899,0.2248935923629664,
+DASC P3 test vs teacher: LUPI L2,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.004901228022350764,376,0.004764360315420149,-0.00013686770693061533,
+DASC P3 test vs teacher: LUPI L2,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.4815819064886666,376,0.5769792908577396,0.09539738436907297,
+DASC P3 test vs teacher: LUPI L2,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.4815819064886666,376,0.5769792908577396,0.09539738436907297,
+DASC P3 test vs teacher: LUPI L2_annual,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.0083792448485467,376,0.007896304913564143,-0.0004829399349825566,
+DASC P3 test vs teacher: LUPI L2_annual,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.766770595882027,376,0.817997830461892,0.051227234579865,
+DASC P3 test vs teacher: LUPI L2_annual,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.766770595882027,376,0.817997830461892,0.051227234579865,
+"DASC P3 test vs teacher: ML1 (stop15n, 300 ep)",dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.004510914167544103,376,0.004450999351539158,-5.991481600494536e-05,
+"DASC P3 test vs teacher: ML1 (stop15n, 300 ep)",dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.43772047956595783,376,0.5533943604912512,0.1156738809252934,
+"DASC P3 test vs teacher: ML1 (stop15n, 300 ep)",dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.43772047956595783,376,0.5533943604912512,0.1156738809252934,
+"DASC P3 test vs teacher: ML2 (stop15n, 300 ep)",dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.0049479221390983635,376,0.004763595920332533,-0.00018432621876583039,
+"DASC P3 test vs teacher: ML2 (stop15n, 300 ep)",dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.41789559841222906,376,0.490737175247083,0.07284157683485393,
+"DASC P3 test vs teacher: ML2 (stop15n, 300 ep)",dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.41789559841222906,376,0.490737175247083,0.07284157683485393,
+DASC P3 test vs teacher: Oerlemans annual (main),dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.008465164468625183,376,0.008472391476533963,7.227007908779809e-06,
+DASC P3 test vs teacher: Oerlemans annual (main),dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.771102363164381,376,0.9116494496742756,0.14054708650989467,
+DASC P3 test vs teacher: Oerlemans annual (main),dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.771102363164381,376,0.9116494496742756,0.14054708650989467,
+DASC P3 test vs teacher: Oerlemans annual albedo_free,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.0083792448485467,376,0.007896304913564143,-0.0004829399349825566,
+DASC P3 test vs teacher: Oerlemans annual albedo_free,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.766770595882027,376,0.817997830461892,0.051227234579865,
+DASC P3 test vs teacher: Oerlemans annual albedo_free,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.766770595882027,376,0.817997830461892,0.051227234579865,
+DASC P3 test vs teacher: PDD,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.00615956701212231,376,0.006023034843290905,-0.00013653216883140456,
+DASC P3 test vs teacher: PDD,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.27589383750077245,376,0.46842389438283294,0.19253005688206049,
+DASC P3 test vs teacher: PDD,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.27589383750077245,376,0.46842389438283294,0.19253005688206049,
+DASC P3 test vs teacher: annual_main_phaseT,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.007097422979086274,376,0.008152634784593571,0.0010552118055072975,
+DASC P3 test vs teacher: annual_main_phaseT,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.6112995659456762,376,0.8199566865287796,0.20865712058310337,
+DASC P3 test vs teacher: annual_main_phaseT,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.6112995659456762,376,0.8199566865287796,0.20865712058310337,
+DASC P3 test vs teacher: annual_main_phaseT_c1phys,dasc/P3_test_members.csv,AG,RMSE_test_daily_mean,113,0.005080154051019843,376,0.006063135054223458,0.0009829810032036153,
+DASC P3 test vs teacher: annual_main_phaseT_c1phys,dasc/P3_test_members.csv,AG,RMSE_test_rate_mean,113,0.507120529378493,376,0.7180876678031187,0.21096713842462578,
+DASC P3 test vs teacher: annual_main_phaseT_c1phys,dasc/P3_test_members.csv,AG,bias_test_rate_mean,113,0.507120529378493,376,0.7180876678031187,0.21096713842462578,
+DASC M1 maps: COSIPY teacher,dasc/M1_check_AG.csv,AG,glacierwide_control,113,-0.732262931290027,376,-1.0537786336007138,-0.3215157023106868,
+DASC M1 maps: COSIPY teacher,dasc/M1_check_AG.csv,AG,dSMB_T2_from_hru,113,-5.668202501876464,376,-4.188035708006654,1.4801667938698095,
+DASC M1 maps: DD,dasc/M1_check_AG.csv,AG,glacierwide_control,113,-0.8964631321129232,376,-1.1319101528132842,-0.23544702070036105,
+DASC M1 maps: DD,dasc/M1_check_AG.csv,AG,dSMB_T2_from_hru,113,-7.672989428471289,376,-7.553680372871879,0.11930905559940985,
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_AG.csv,AG,glacierwide_control,113,-1.0065561771377496,376,-1.2403320849864448,-0.23377590784869517,
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_check_AG.csv,AG,dSMB_T2_from_hru,113,-2.3996782394431753,376,-2.600020305821322,-0.20034206637814655,
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_AG.csv,AG,glacierwide_control,113,-0.8560570732459637,376,-1.210446439362555,-0.3543893661165912,
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_check_AG.csv,AG,dSMB_T2_from_hru,113,-6.858131174562732,376,-4.965671789701299,1.8924593848614322,
+DASC M1 maps: COSIPY teacher,dasc/M1_hru_smb_AG.csv,AG,dsmb_T2 per HRU min / max,113,-9.34 / -0.23,376,-6.18 / -0.22,,
+DASC M1 maps: DD,dasc/M1_hru_smb_AG.csv,AG,dsmb_T2 per HRU min / max,113,-14.65 / -0.00,376,-14.59 / -0.00,,
+DASC M1 maps: LUPI L2 (best of 10),dasc/M1_hru_smb_AG.csv,AG,dsmb_T2 per HRU min / max,113,-12.86 / -0.03,376,-7.49 / -0.12,,
+DASC M1 maps: Oerlemans main (best of 10),dasc/M1_hru_smb_AG.csv,AG,dsmb_T2 per HRU min / max,113,-4.13 / -0.26,376,-5.11 / -0.14,,
+structured student best of 10: L2_phaseT,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-8.677169468253634,376,-8.26017559599422,0.41699387225941464,
+structured student best of 10: L2_phaseT,multistart/multistart_members_best.csv,AG,dS / dT,113,1.489374356254003,376,1.9287803866338407,0.4394060303798377,
+structured student best of 10: L2_phaseT_c1phys,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-5.508242194310017,376,-5.504288943456513,0.0039532508535042865,
+structured student best of 10: L2_phaseT_c1phys,multistart/multistart_members_best.csv,AG,dS / dT,113,0.9454505530007495,376,1.2852710494015334,0.3398204964007838,
+structured student best of 10: LUPI L1,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-6.842138695541618,376,-6.513496894627597,0.3286418009140215,
+structured student best of 10: LUPI L1,multistart/multistart_members_best.csv,AG,dS / dT,113,1.1744043898596164,376,1.5209246961832903,0.3465203063236739,
+structured student best of 10: LUPI L2,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-6.8581311873526465,376,-4.965671781361659,1.8924594059909872,
+structured student best of 10: LUPI L2,multistart/multistart_members_best.csv,AG,dS / dT,113,1.1771493872096268,376,1.159502025961313,-0.017647361248313898,
+structured student best of 10: LUPI L2_annual,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-2.7082040021521823,376,-3.270261828955462,-0.5620578268032799,
+structured student best of 10: LUPI L2_annual,multistart/multistart_members_best.csv,AG,dS / dT,113,0.46484393408092656,376,0.7636177707778382,0.29877383669691165,
+structured student best of 10: Oerlemans annual (main),multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-2.3996782196557946,376,-2.6000203919212437,-0.20034217226544904,
+structured student best of 10: Oerlemans annual (main),multistart/multistart_members_best.csv,AG,dS / dT,113,0.4118876802732202,376,0.6071140108955664,0.19522633062234618,
+structured student best of 10: Oerlemans annual albedo_free,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-2.7082040021521823,376,-3.270261828955462,-0.5620578268032799,
+structured student best of 10: Oerlemans annual albedo_free,multistart/multistart_members_best.csv,AG,dS / dT,113,0.46484393408092656,376,0.7636177707778382,0.29877383669691165,
+structured student best of 10: annual_main_phaseT,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-5.846647045726426,376,-5.630292240056306,0.2163548056701199,
+structured student best of 10: annual_main_phaseT,multistart/multistart_members_best.csv,AG,dS / dT,113,1.0035353362443553,376,1.3146932674050764,0.3111579311607211,
+structured student best of 10: annual_main_phaseT_c1phys,multistart/multistart_members_best.csv,AG,dS (dSMB +2 K),113,-7.755689397502811,376,-8.719733330445493,-0.9640439329426815,
+structured student best of 10: annual_main_phaseT_c1phys,multistart/multistart_members_best.csv,AG,dS / dT,113,1.3312088632096895,376,2.0360887524711666,0.7048798892614772,
+"ML1 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML1_main.csv,AG,dSMB_ml,113,-3.5314916376925023,376,-3.205372917449564,0.3261187202429383,
+"ML1 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML1_main.csv,AG,RMSE_val_daily,113,0.003319068283177372,376,0.0033704802240946043,5.141194091723249e-05,
+"ML1 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML1_main.csv,AG,r_val_daily,113,0.8883882640803815,376,0.8394017157298967,-0.04898654835048477,
+"ML1 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML1_main.csv,AG,RMSE_test_daily,113,0.004504762778187629,376,0.004463396808750652,-4.136596943697668e-05,
+"ML1 P0b (10 seeds, median)",rows + harmonized teacher,AG,ratio dSMB_ml / teacher (harmonized),113,0.6230355454879041,376,0.7653642759830249,0.14232873049512085,
+"ML2 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML2_main.csv,AG,dSMB_ml,113,-3.6576856170389083,376,-3.136030523613642,0.5216550934252662,
+"ML2 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML2_main.csv,AG,RMSE_val_daily,113,0.003228225367474866,376,0.003253561968037463,2.5336600562596984e-05,
+"ML2 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML2_main.csv,AG,r_val_daily,113,0.8945267543401364,376,0.8523214608805213,-0.0422052934596151,
+"ML2 P0b (10 seeds, median)",ml_student_stop15n_weights/rows/AG_m<M>_ML2_main.csv,AG,RMSE_test_daily,113,0.004944023750166567,376,0.00473620559880563,-0.00020781815136093704,
+"ML2 P0b (10 seeds, median)",rows + harmonized teacher,AG,ratio dSMB_ml / teacher (harmonized),113,0.6452990371864856,376,0.7488070165252428,0.10350797933875722,
+"MBM student (10 seeds, median)",mbm_student/rows/cosipy/AG_m<M>.csv,AG,dSMB_ml,113,-2.137878166044012,376,-1.6498448513923805,0.4880333146516316,
+TI teacher-calibrated,p0/ti_teacher_dSMB.csv,AG,dSMB_DD,113,-7.673011501756476,376,-7.55370226574011,0.1193092360163659,
+TI teacher-calibrated,p0/ti_teacher_dSMB.csv,AG,dSMB_PDD,113,-7.762102685522254,376,-7.64737884142176,0.11472384410049408,
+TI teacher-calibrated,p0/ti_teacher_dSMB.csv,AG,DD_RMSE_val,113,0.9969531072647525,376,0.9791417402685373,-0.017811366996215217,
+TI teacher-calibrated,p0/ti_teacher_dSMB.csv,AG,PDD_RMSE_val,113,0.7213752730588894,376,0.7867134216342365,0.06533814857534714,
+ML convergence curve ML1,ml_convergence,AG,ratio_median N=5,113,0.5180473768018801,376,0.5865876293769198,0.0685402525750397,
+ML convergence curve ML1,ml_convergence,AG,ratio_median N=10,113,0.5141437289244587,376,0.5883862381269758,0.07424250920251707,
+ML convergence curve ML1,ml_convergence,AG,ratio_median N=100,113,0.4998067411557459,376,NA (needs training),,
+ML convergence curve ML2,ml_convergence,AG,ratio_median N=5,113,0.5455802534599451,376,0.6586094638730956,0.1130292104131505,
+ML convergence curve ML2,ml_convergence,AG,ratio_median N=10,113,0.5558524368658487,376,0.6599926792403721,0.10414024237452335,
+ML convergence curve ML2,ml_convergence,AG,ratio_median N=100,113,0.53391334138717,376,NA (needs training),,
+black box 10a season: DD (obs-calibrated),blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-7.710951400707465,376,-7.710951400707465,0.0,
+black box 10a season: DD (obs-calibrated),blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,1.3603874240828115,376,1.8411856866372316,0.48079826255442004,
+black box 10a season: DD (obs-calibrated),blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.6962370692644301,376,0.6962370692644301,0.0,
+black box 10a season: MBM,blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-2.1379362931488255,376,-1.6498447715813387,0.4880915215674868,
+black box 10a season: MBM,blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,0.3771806480874777,376,0.39394238411749466,0.01676173603001696,
+black box 10a season: MBM,blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.6249915088067366,376,0.5926525543641815,-0.03233895444255508,
+black box 10a season: ML1,blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-3.5314916376925023,376,-3.2053729174495635,0.32611872024293875,
+black box 10a season: ML1,blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,0.6230355454879041,376,0.7653642759830249,0.14232873049512085,
+black box 10a season: ML1,blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.6485054390912313,376,0.6096832346006943,-0.03882220449053697,
+black box 10a season: ML2,blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-3.657685617038908,376,-3.136030523613642,0.5216550934252657,
+black box 10a season: ML2,blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,0.6452990371864855,376,0.7488070165252431,0.10350797933875755,
+black box 10a season: ML2,blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.6641630318541195,376,0.6428941950713607,-0.021268836782758815,
+black box 10a season: PDD (obs-calibrated),blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-7.823382498177476,376,-7.823382498177476,0.0,
+black box 10a season: PDD (obs-calibrated),blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,1.380222830004317,376,1.8680314695552391,0.48780863955092224,
+black box 10a season: PDD (obs-calibrated),blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.7000146223046578,376,0.7000146223046578,0.0,
+black box 10a season: structured (median 9 families),blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-5.846647045726421,376,-5.504288943456519,0.3423581022699018,
+black box 10a season: structured (median 9 families),blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,1.0314816811486336,376,1.3142889237867457,0.2828072426381121,
+black box 10a season: structured (median 9 families),blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.6537706156867404,376,0.6492216598086867,-0.0045489558780537065,
+black box 10a season: teacher COSIPY,blackbox/summary_a_season_dSMBdT.csv,AG,dSMB_T2_annual,113,-5.6682025018764595,376,-4.188035708006648,1.4801667938698113,
+black box 10a season: teacher COSIPY,blackbox/summary_a_season_dSMBdT.csv,AG,ratio_vs_teacher_annual,113,1.0,376,1.0,0.0,
+black box 10a season: teacher COSIPY,blackbox/summary_a_season_dSMBdT.csv,AG,wet_share_of_dSMB,113,0.6494563391033675,376,0.6748991699956918,0.025442830892324242,
+black box 10b DD3 fit: MBM,blackbox/summary_b_ddfit.csv,AG,T0,113,-1.3,376,-1.6,-0.30000000000000004,
+black box 10b DD3 fit: MBM,blackbox/summary_b_ddfit.csv,AG,R2_val,113,0.851527375605447,376,0.7822238978098153,-0.06930347779563173,
+black box 10b DD3 fit: MBM,blackbox/summary_b_ddfit.csv,AG,DDfit_over_model_dSMB,113,2.0650457604920134,376,2.3213270360704232,0.25628127557840985,
+black box 10b DD3 fit: ML1,blackbox/summary_b_ddfit.csv,AG,T0,113,-1.05,376,-1.25,-0.19999999999999996,
+black box 10b DD3 fit: ML1,blackbox/summary_b_ddfit.csv,AG,R2_val,113,0.9023236411496248,376,0.8346272473548996,-0.06769639379472525,
+black box 10b DD3 fit: ML1,blackbox/summary_b_ddfit.csv,AG,DDfit_over_model_dSMB,113,1.398779196162471,376,1.3364807922438,-0.06229840391867092,
+black box 10b DD3 fit: ML2,blackbox/summary_b_ddfit.csv,AG,T0,113,-1.1,376,-1.35,-0.25,
+black box 10b DD3 fit: ML2,blackbox/summary_b_ddfit.csv,AG,R2_val,113,0.8599665978037512,376,0.8129970165216176,-0.04696958128213358,
+black box 10b DD3 fit: ML2,blackbox/summary_b_ddfit.csv,AG,DDfit_over_model_dSMB,113,1.353627143717627,376,1.4009721884145048,0.047345044696877725,
+black box 10b DD3 fit: structured (median 9 families),blackbox/summary_b_ddfit.csv,AG,T0,113,-0.95,376,-1.15,-0.19999999999999996,
+black box 10b DD3 fit: structured (median 9 families),blackbox/summary_b_ddfit.csv,AG,R2_val,113,0.7386148719852623,376,0.6611223075284323,-0.07749256445683006,
+black box 10b DD3 fit: structured (median 9 families),blackbox/summary_b_ddfit.csv,AG,DDfit_over_model_dSMB,113,0.9652672016218654,376,0.8519002172003661,-0.11336698442149928,
+black box 10b DD3 fit: teacher COSIPY,blackbox/summary_b_ddfit.csv,AG,T0,113,-1.25,376,-1.45,-0.19999999999999996,
+black box 10b DD3 fit: teacher COSIPY,blackbox/summary_b_ddfit.csv,AG,R2_val,113,0.7215726249609898,376,0.5882781971524023,-0.13329442780858758,
+black box 10b DD3 fit: teacher COSIPY,blackbox/summary_b_ddfit.csv,AG,DDfit_over_model_dSMB,113,0.8266282844242802,376,1.0039264374502945,0.17729815302601437,
+black box 10a importance: MBM,blackbox/summary_a_importance.csv,AG,perm_share_T,113,0.032420805216236144,376,0.038145716777572496,0.005724911561336352,
+black box 10a importance: MBM,blackbox/summary_a_importance.csv,AG,shap_share_T,113,0.27316043796494816,376,0.2797554542367398,0.006595016271791654,
+black box 10a importance: ML1,blackbox/summary_a_importance.csv,AG,perm_share_T,113,0.04308388345208108,376,0.04669329527168454,0.0036094118196034614,
+black box 10a importance: ML1,blackbox/summary_a_importance.csv,AG,ig_share_T,113,0.27000833740779084,376,0.30146706386675837,0.03145872645896752,
+black box 10a importance: ML2,blackbox/summary_a_importance.csv,AG,perm_share_T,113,0.041611830237721255,376,0.05060706679562342,0.008995236557902166,
+"albedo by phase, COSIPY AWS point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,AG,bias,COSIPY m113,0.059193587341534196,COSIPY m376,0.15697571926110043,0.09778213191956624,
+"albedo by phase, COSIPY AWS point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,AG,MAE,COSIPY m113,0.14648910228401352,COSIPY m376,0.21366310085541582,0.0671739985714023,
+"albedo by phase, COSIPY AWS point (all phases, train+val)",albedo_phase/albedo_by_phase.csv,AG,frac_wrong_state,COSIPY m113,0.18040258260539307,COSIPY m376,0.7200911507785795,0.5396885681731864,
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,AG,abl_cosipy_rate,113,9.640746368989621,376,7.581905976878477,-2.0588403921111444,
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,AG,excess_rate,113,1.586516475559903,376,3.6453568676710484,2.0588403921111453,
+over-melt by phase (TropSEB - COSIPY point),albedo_phase/overmelt_by_phase.csv,AG,share_excess_any_day_wrong_state_ice_vs_snow,113,0.4262597227930405,376,0.22251332174480504,-0.20374640104823544,
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,AG,bias_F,113,0.1775364059044938,376,-0.15931313611418343,-0.33684954201867723,
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,AG,RMSE_F,113,0.36932393123976115,376,0.43428798569274124,0.06496405445298009,
+"fixed-area effect, COSIPY HRU (train)",area_fixed/area_fixed_summary.csv,AG,bias_change_Am,113,-0.3756699604306766,376,-0.2708038009649145,0.10486615946576205,
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,AG,bias_F,113,-0.2566255485727302,376,-0.699979353738396,-0.44335380516566586,
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,AG,RMSE_F,113,0.30582024530748025,376,0.7599538488306405,0.4541336035231603,
+"fixed-area effect, COSIPY HRU (val)",area_fixed/area_fixed_summary.csv,AG,bias_change_Am,113,-0.23662962592353892,376,-0.13602755337934913,0.10060207254418979,
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,AG,train mean (m w.e. d-1),113,-0.0020782538317553547,376,-0.002861943765938399,-0.0007836899341830445,
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,AG,val mean (m w.e. d-1),113,-0.0010766887968610937,376,-0.0025550090395222882,-0.0014783202426611945,
+course a3: teacher daily SMB of the selected member,course_req/a/a3_teacher_daily_smb_stats.csv,AG,test mean (m w.e. d-1),113,-0.002837810079696901,376,-0.004035586884027782,-0.0011977768043308812,
+COSIPY teacher dSMB(+2 K) harmonized (glacier-wide HRU),-,QQG,-,123,see newbest tables,16,NA,,"NA: QQG 16 is not among the 84 v21 accepted members (no HRU run, no students, no ML / MBM, no maps, no black box)"
+"DASC P3 test vs observed (teacher, structured, ML1 / ML2)",-,QQG,-,123,see newbest tables,16,NA,,"NA: QQG 16 is not among the 84 v21 accepted members (no HRU run, no students, no ML / MBM, no maps, no black box)"
+DASC M1 maps,-,QQG,-,123,see newbest tables,16,NA,,"NA: QQG 16 is not among the 84 v21 accepted members (no HRU run, no students, no ML / MBM, no maps, no black box)"
+structured / ML / MBM / TI students,-,QQG,-,123,see newbest tables,16,NA,,"NA: QQG 16 is not among the 84 v21 accepted members (no HRU run, no students, no ML / MBM, no maps, no black box)"
+black box,-,QQG,-,123,see newbest tables,16,NA,,"NA: QQG 16 is not among the 84 v21 accepted members (no HRU run, no students, no ML / MBM, no maps, no black box)"
+course a3,-,QQG,-,123,see newbest tables,16,NA,,"NA: QQG 16 is not among the 84 v21 accepted members (no HRU run, no students, no ML / MBM, no maps, no black box)"
+"COSIPY AWS POINT run (150 m column; NOT glacier-wide, flagged)",benchmark_v8/results/cosipy_signatures_per_member_all_members.csv,QQG,dSMB_T+2_main,123,-2.69065,16,-2.66734,0.023310000000000386,point value only
+"COSIPY AWS POINT run (150 m column; NOT glacier-wide, flagged)",benchmark_v8/results/cosipy_signatures_per_member_all_members.csv,QQG,dSMB_T+1_main,123,-1.54832,16,-1.41646,0.13185999999999987,point value only
+"COSIPY AWS POINT run (150 m column; NOT glacier-wide, flagged)",benchmark_v8/results/cosipy_signatures_per_member_all_members.csv,QQG,sig_ii_dalbedo_T+2_main,123,-0.068015,16,-0.055079,0.012936000000000003,point value only
+COSIPY AWS POINT control SMB (flagged),benchmark_v8/results/cosipy_control_per_member.csv,QQG,SMB_mwe_a,123,-4.00529,16,-5.04692,-1.0416300000000005,point value only
+"TropSEB main dSMB(+2 K) glacier-wide, 500 m column",supplement *_500m.csv (22 set members),AG,dSMB_T2_glacierwide_500m,495,-7.384828123631604,447,NA (not in the 22-member set: no +2 K run),,
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,AG,train_rmse,495,0.25349196930222956,447,0.2824443822171458,0.028952412914916237,annual MB with the 500 m column
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,AG,train_bias,495,-0.08794785852157161,447,-0.021938814756806868,0.06600904376476474,annual MB with the 500 m column
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,AG,val_rmse,495,0.562400722595039,447,0.6404034922283552,0.0780027696333162,annual MB with the 500 m column
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,AG,val_bias,495,-0.446652443799988,447,-0.4314139623345666,0.015238481465421394,annual MB with the 500 m column
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,AG,n_val_years,495,2.0,447,2.0,0.0,annual MB with the 500 m column
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,AG,val_rmse_500m,495,0.5624007227273577,447,NA (not in the 22-member set),,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,AG,val_bias_500m,495,-0.4466524444718076,447,NA (not in the 22-member set),,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,AG,train_rmse_recomputed_500m,495,0.25349196930294043,447,NA (not in the 22-member set),,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,AG,train_bias_500m,495,-0.08794785852366305,447,NA (not in the 22-member set),,
+"TropSEB train RMSE, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,AG,train_rmse_95pct,495,0.25665302715094807,447,0.2562104564129374,-0.0004425707380106836,n years 5 / 5; 500 m column
+"TropSEB train bias, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,AG,train_bias_95pct,495,-0.0581263811864021,447,0.05124403126185913,0.10937041244826123,n years 5 / 5; 500 m column
+"TropSEB val RMSE, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,AG,val_rmse_95pct,495,0.10489790144111788,447,0.04187096871760854,-0.06302693272350934,n years 1 / 1; 500 m column
+"TropSEB val bias, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,AG,val_bias_95pct,495,-0.10489790144111788,447,0.04187096871760854,0.14676887015872642,n years 1 / 1; 500 m column
+"TropSEB students of the main (structured TropSEB students, ML TropSEB teacher, LUPI 500)",students_tropseb / ml_tropseb_teacher,AG,available,495,yes (set member),447,NA (not in the 22-member set),,
+"TropSEB main dSMB(+2 K) glacier-wide, 500 m column",supplement *_500m.csv (22 set members),QQG,dSMB_T2_glacierwide_500m,445,-4.3020544750811505,432,-4.90271416768785,-0.6006596926066994,
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QQG,train_rmse,445,1.244162953112552,432,1.259554132829574,0.015391179717022085,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QQG,train_bias,445,0.7820735046868147,432,0.03356886816960014,-0.7485046365172145,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QQG,val_rmse,445,,432,,,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QQG,val_bias,445,,432,,,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QQG,n_val_years,445,0.0,432,0.0,0.0,annual MB with the 150 m column (flag: 150 m)
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QQG,val_rmse_500m,445,,432,,,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QQG,val_bias_500m,445,,432,,,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QQG,train_rmse_recomputed_500m,445,1.2440751263875087,432,1.2583253693896443,0.01425024300213562,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QQG,train_bias_500m,445,0.783143191635699,432,0.03550796788198318,-0.7476352237537158,
+"TropSEB train RMSE, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QQG,train_rmse_95pct,445,1.3681268010296688,432,0.971663428691457,-0.3964633723382117,n years 3 / 3; 150 m column (flag: 150 m)
+"TropSEB train bias, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QQG,train_bias_95pct,445,1.2958463427607876,432,0.6695710848531303,-0.6262752579076573,n years 3 / 3; 150 m column (flag: 150 m)
+"TropSEB val RMSE, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QQG,val_rmse_95pct,445,,432,,,n years 0 / 0; 150 m column (flag: 150 m)
+"TropSEB val bias, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QQG,val_bias_95pct,445,,432,,,n years 0 / 0; 150 m column (flag: 150 m)
+"TropSEB students of the main (structured TropSEB students, ML TropSEB teacher, LUPI 500)",students_tropseb / ml_tropseb_teacher,QQG,available,445,yes (set member),432,yes (set member),,
+"TropSEB main dSMB(+2 K) glacier-wide, 500 m column",supplement *_500m.csv (22 set members),QIC,dSMB_T2_glacierwide_500m,565,-13.544262508692162,485,NA (not in the 22-member set: no +2 K run),,
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QIC,train_rmse,565,0.4860902431837591,485,0.5183492467649091,0.032259003581150025,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QIC,train_bias,565,0.06767558828199008,485,-0.158366224585348,-0.22604181286733807,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QIC,val_rmse,565,,485,,,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QIC,val_bias,565,,485,,,annual MB with the 150 m column (flag: 150 m)
+"TropSEB sel500 metrics (delivered definition, all train / val years)",tropseb/out/sel500/member_metrics.csv,QIC,n_val_years,565,0.0,485,0.0,0.0,annual MB with the 150 m column (flag: 150 m)
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QIC,val_rmse_500m,565,,485,NA (not in the 22-member set),,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QIC,val_bias_500m,565,,485,NA (not in the 22-member set),,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QIC,train_rmse_recomputed_500m,565,0.48580863074341213,485,NA (not in the 22-member set),,
+"TropSEB metrics, 500 m column (supplement)",supplement/tropseb_accepted_members_params_dSMB_val_full_500m.csv,QIC,train_bias_500m,565,0.06648063399310615,485,NA (not in the 22-member set),,
+"TropSEB train RMSE, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QIC,train_rmse_95pct,565,0.4515584109300074,485,0.3997837741593272,-0.05177463677068023,n years 5 / 5; 150 m column (flag: 150 m)
+"TropSEB train bias, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QIC,train_bias_95pct,565,0.20741329778221812,485,-0.009708626957376242,-0.21712192473959435,n years 5 / 5; 150 m column (flag: 150 m)
+"TropSEB val RMSE, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QIC,val_rmse_95pct,565,,485,,,n years 0 / 0; 150 m column (flag: 150 m)
+"TropSEB val bias, 95 % coverage years only",sel500/member_annual.csv + loyo/year_coverage.csv,QIC,val_bias_95pct,565,,485,,,n years 0 / 0; 150 m column (flag: 150 m)
+"TropSEB students of the main (structured TropSEB students, ML TropSEB teacher, LUPI 500)",students_tropseb / ml_tropseb_teacher,QIC,available,565,yes (set member),485,NA (not in the 22-member set),,

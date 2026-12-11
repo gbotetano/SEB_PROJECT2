@@ -1,0 +1,10 @@
+family,ratio_median__mean_over_10_starts,ratio_median__std_over_10_starts,relerr_median__mean_over_10_starts,relerr_median__std_over_10_starts
+L2_phaseT,1.325,0.099,0.463,0.077
+L2_phaseT_c1phys,1.164,0.077,0.33,0.067
+LUPI L1,1.006,0.097,0.291,0.059
+LUPI L2,1.336,0.112,0.491,0.083
+LUPI L2_annual,1.056,0.142,0.443,0.142
+Oerlemans annual (main),0.928,0.068,0.279,0.033
+Oerlemans annual albedo_free,1.056,0.142,0.443,0.142
+annual_main_phaseT,0.971,0.072,0.253,0.059
+annual_main_phaseT_c1phys,1.046,0.021,0.284,0.018

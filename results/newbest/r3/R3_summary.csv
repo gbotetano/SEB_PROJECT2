@@ -1,0 +1,6 @@
+model,files,numeric_columns,max_abs_diff,nan_mismatch,text_mismatch,problems,timing_columns_excluded
+DD (ti_teacher),1,24,0.0,0,0,0,
+LUPI L2,10,240,0.0,0,0,0,
+ML1,12,105,4.336808689942018e-19,0,0,0,"dropout, hidden, layers, lr, sec, seq, weight_decay"
+ML2,12,105,4.336808689942018e-19,0,0,0,"dropout, hidden, layers, lr, sec, seq, weight_decay"
+Oerlemans main,10,190,0.0,0,0,0,

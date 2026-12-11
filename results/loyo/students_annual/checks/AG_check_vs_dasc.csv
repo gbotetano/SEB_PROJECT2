@@ -1,0 +1,206 @@
+code,what,member,absdiff
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,16,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,81,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,113,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,135,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,141,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,159,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,202,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,328,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,356,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,376,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,436,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,448,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,563,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,623,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,791,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,898,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,920,0.0
+AG,Oerlemans annual (main) test RMSE_obs vs dasc,927,3.3306690738754696e-16
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,16,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,81,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,113,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,135,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,141,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,159,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,202,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,328,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,356,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,376,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,436,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,448,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,563,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,623,5.551115123125783e-17
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,791,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,898,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,920,0.0
+AG,Oerlemans annual albedo_free test RMSE_obs vs dasc,927,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,16,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,81,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,113,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,135,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,141,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,159,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,202,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,328,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,356,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,376,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,436,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,448,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,563,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,623,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,791,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,898,0.0
+AG,LUPI L1 test RMSE_obs vs dasc,920,5.551115123125783e-17
+AG,LUPI L1 test RMSE_obs vs dasc,927,1.1102230246251565e-16
+AG,LUPI L2 test RMSE_obs vs dasc,16,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,81,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,113,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,135,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,141,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,159,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,202,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,328,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,356,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,376,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,436,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,448,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,563,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,623,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,791,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,898,0.0
+AG,LUPI L2 test RMSE_obs vs dasc,920,2.220446049250313e-16
+AG,LUPI L2 test RMSE_obs vs dasc,927,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,16,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,81,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,113,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,135,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,141,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,159,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,202,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,328,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,356,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,376,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,436,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,448,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,563,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,623,5.551115123125783e-17
+AG,LUPI L2_annual test RMSE_obs vs dasc,791,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,898,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,920,0.0
+AG,LUPI L2_annual test RMSE_obs vs dasc,927,0.0
+AG,L2_phaseT test RMSE_obs vs dasc,16,0.0
+AG,L2_phaseT test RMSE_obs vs dasc,81,1.1102230246251565e-16
+AG,L2_phaseT test RMSE_obs vs dasc,113,5.551115123125783e-17
+AG,L2_phaseT test RMSE_obs vs dasc,135,1.1102230246251565e-16
+AG,L2_phaseT test RMSE_obs vs dasc,141,0.0
+AG,L2_phaseT test RMSE_obs vs dasc,159,5.551115123125783e-17
+AG,L2_phaseT test RMSE_obs vs dasc,202,1.1102230246251565e-16
+AG,L2_phaseT test RMSE_obs vs dasc,328,5.551115123125783e-17
+AG,L2_phaseT test RMSE_obs vs dasc,356,1.6653345369377348e-16
+AG,L2_phaseT test RMSE_obs vs dasc,376,0.0
+AG,L2_phaseT test RMSE_obs vs dasc,436,2.220446049250313e-16
+AG,L2_phaseT test RMSE_obs vs dasc,448,2.0816681711721685e-17
+AG,L2_phaseT test RMSE_obs vs dasc,563,2.220446049250313e-16
+AG,L2_phaseT test RMSE_obs vs dasc,623,2.7755575615628914e-16
+AG,L2_phaseT test RMSE_obs vs dasc,791,2.7755575615628914e-17
+AG,L2_phaseT test RMSE_obs vs dasc,898,2.220446049250313e-16
+AG,L2_phaseT test RMSE_obs vs dasc,920,3.469446951953614e-17
+AG,L2_phaseT test RMSE_obs vs dasc,927,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,16,5.551115123125783e-17
+AG,annual_main_phaseT test RMSE_obs vs dasc,81,5.551115123125783e-17
+AG,annual_main_phaseT test RMSE_obs vs dasc,113,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,135,1.1102230246251565e-16
+AG,annual_main_phaseT test RMSE_obs vs dasc,141,1.1102230246251565e-16
+AG,annual_main_phaseT test RMSE_obs vs dasc,159,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,202,1.249000902703301e-16
+AG,annual_main_phaseT test RMSE_obs vs dasc,328,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,356,1.3877787807814457e-16
+AG,annual_main_phaseT test RMSE_obs vs dasc,376,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,436,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,448,5.551115123125783e-17
+AG,annual_main_phaseT test RMSE_obs vs dasc,563,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,623,8.326672684688674e-17
+AG,annual_main_phaseT test RMSE_obs vs dasc,791,1.1102230246251565e-16
+AG,annual_main_phaseT test RMSE_obs vs dasc,898,2.7755575615628914e-17
+AG,annual_main_phaseT test RMSE_obs vs dasc,920,0.0
+AG,annual_main_phaseT test RMSE_obs vs dasc,927,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,16,8.326672684688674e-17
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,81,5.551115123125783e-17
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,113,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,135,2.220446049250313e-16
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,141,2.220446049250313e-16
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,159,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,202,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,328,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,356,8.326672684688674e-17
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,376,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,436,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,448,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,563,0.0
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,623,1.1102230246251565e-16
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,791,5.551115123125783e-17
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,898,8.326672684688674e-17
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,920,5.551115123125783e-17
+AG,L2_phaseT_c1phys test RMSE_obs vs dasc,927,5.551115123125783e-17
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,16,2.220446049250313e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,81,1.3877787807814457e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,113,1.1102230246251565e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,135,1.1102230246251565e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,141,0.0
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,159,0.0
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,202,1.6653345369377348e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,328,1.1102230246251565e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,356,0.0
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,376,1.1102230246251565e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,436,1.1102230246251565e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,448,8.326672684688674e-17
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,563,0.0
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,623,0.0
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,791,0.0
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,898,1.6653345369377348e-16
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,920,5.551115123125783e-17
+AG,annual_main_phaseT_c1phys test RMSE_obs vs dasc,927,2.7755575615628914e-17
+AG,DD (teacher) test RMSE_obs vs dasc,16,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,81,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,113,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,135,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,141,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,159,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,202,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,328,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,356,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,376,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,436,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,448,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,563,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,623,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,791,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,898,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,920,0.0
+AG,DD (teacher) test RMSE_obs vs dasc,927,0.0
+AG,PDD (teacher) test RMSE_obs vs dasc,16,1.0659779225985488e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,81,1.0736182554094142e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,113,1.0736182554094142e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,135,1.0736182554094142e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,141,1.4965777173081563e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,159,2.6143240017262315e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,202,2.6143240017262315e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,328,2.6143240017262315e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,356,2.6143240017262315e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,376,1.2590128939393708e-10
+AG,PDD (teacher) test RMSE_obs vs dasc,436,4.0866976469544625e-11
+AG,PDD (teacher) test RMSE_obs vs dasc,448,2.1212198664244397e-13
+AG,PDD (teacher) test RMSE_obs vs dasc,563,4.0866976469544625e-11
+AG,PDD (teacher) test RMSE_obs vs dasc,623,2.1212198664244397e-13
+AG,PDD (teacher) test RMSE_obs vs dasc,791,1.0736182554094142e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,898,1.4965777173081563e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,920,2.6143240017262315e-08
+AG,PDD (teacher) test RMSE_obs vs dasc,927,2.5457711272380834e-08
+AG,Oerlemans main (obs-calibrated) train_RMSE vs dasc,-1,0.0
+AG,DD (obs-calibrated) test RMSE_obs vs dasc baseline,-1,0.0
+AG,DD (obs-calibrated) val RMSE_obs vs dasc baseline,-1,0.0
+AG,PDD (obs-calibrated) test RMSE_obs vs dasc baseline,-1,1.4965777173081563e-08
+AG,PDD (obs-calibrated) val RMSE_obs vs dasc baseline,-1,9.671266232302855e-09
+AG,Oerlemans main (obs-calibrated) test RMSE_obs vs dasc baseline,-1,0.0
+AG,Oerlemans main (obs-calibrated) val RMSE_obs vs dasc baseline,-1,0.0

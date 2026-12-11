@@ -1,0 +1,30 @@
+group,model,dSMB_window,n_glaciers,dSMB_T2_median,err_vs_teacher_median,RMSE_val_obs_median,n_glaciers_val_obs,RMSE_test_obs_median,n_glaciers_test_obs,core_h,gpu_h
+earlier benchmark (study 1),COSIPY,A: window start .. window_end (incl. test period),7,-5.026,0.0,0.30559000000000003,4,,0,3357.6723378638885,0.0
+earlier benchmark (study 1),TI-ODINN,A: window start .. window_end (incl. test period),7,-4.203,0.09399999999999986,0.43272913615799513,4,,0,,
+earlier benchmark (study 1),TI-V&T23,A: window start .. window_end (incl. test period),7,-3.855,2.029,0.39816739831144704,4,,0,,
+earlier benchmark (study 1),ETI,A: window start .. window_end (incl. test period),7,-5.707,-1.0140000000000002,0.7108222471223062,4,,0,,
+earlier benchmark (study 1),ETI-F16,A: window start .. window_end (incl. test period),7,-5.773,-1.117,0.6940469073144807,4,,0,,
+earlier benchmark (study 1),ITGG-2.0,A: window start .. window_end (incl. test period),7,-1.265,3.6268000000000002,0.3705777796029165,4,,0,,
+earlier benchmark (study 1),OGGM,A: window start .. window_end (incl. test period),7,-9.388,-4.234000000000001,0.849491270712166,4,,0,,
+earlier benchmark (study 1),MBM,A: window start .. window_end (incl. test period),7,-0.03608,5.021273,0.22370920460768168,4,,0,158.3711111111111,0.0
+earlier benchmark (study 1),Lasso,A: window start .. window_end (incl. test period),7,-0.9012,3.7448,0.2305171940318722,4,,0,,
+earlier benchmark (study 1),ANN,A: window start .. window_end (incl. test period),7,-0.3513,4.5121,0.2508994518160339,4,,0,,
+SEB_PROJECT,COSIPY (teacher),B: window start .. last val day (harmonized),7,-5.234328794752919,0.0,0.3349895720157543,4,0.4373099707292976,5,64.18206008611111,0.0
+SEB_PROJECT,COSIPY (teacher),A: window start .. window_end (incl. test period),7,-5.025945,0.0,0.3349895720157543,4,0.4373099707292976,5,64.18206008611111,0.0
+SEB_PROJECT,TropSEB (main member),B: window start .. last val day (harmonized),7,-7.150581081513613,-2.3917679494675146,0.3983584433845981,4,,0,154.49555555555557,11.828333333333333
+SEB_PROJECT,ML1 student (P0b),B: window start .. last val day (harmonized),7,-1.3246076003737146,3.7303096087784313,0.34300938593361474,4,0.43073014003142235,5,29.998389908026954,0.0
+SEB_PROJECT,ML2 student (P0b),B: window start .. last val day (harmonized),7,-1.2550918424897706,3.417081453764414,0.2986341038893347,4,0.4318821951908583,5,0.3482767586397134,0.0
+SEB_PROJECT,structured: L2_phaseT,B: window start .. last val day (harmonized),7,-7.251518509249644,-1.4271371603187362,0.2941242295956654,4,0.3025029677421972,5,52.105555555555554,0.0
+SEB_PROJECT,structured: L2_phaseT_c1phys,B: window start .. last val day (harmonized),7,-6.798903217181664,-1.2529043363435708,0.3234609121685442,4,0.5825760177427541,5,52.105555555555554,0.0
+SEB_PROJECT,structured: LUPI L1,B: window start .. last val day (harmonized),7,-4.757494709014715,0.10244886588668489,0.3859823716403956,4,0.48135612046169424,5,52.105555555555554,0.0
+SEB_PROJECT,structured: LUPI L2,B: window start .. last val day (harmonized),7,-6.8581311873526465,-1.5041353567009592,0.2383397503621592,4,0.3611415878877753,5,52.105555555555554,0.0
+SEB_PROJECT,structured: LUPI L2_annual,B: window start .. last val day (harmonized),7,-4.611612024514708,0.48271656971480414,0.33974565286816105,4,0.4583072174292354,5,52.105555555555554,0.0
+SEB_PROJECT,structured: Oerlemans annual (main),B: window start .. last val day (harmonized),7,-4.427572027600644,0.2959591751098869,0.4015885750853277,4,0.3800160831887528,5,52.105555555555554,0.0
+SEB_PROJECT,structured: Oerlemans annual albedo_free,B: window start .. last val day (harmonized),7,-4.611612024514708,0.48271656971480414,0.33974565286816105,4,0.4583072174292354,5,52.105555555555554,0.0
+SEB_PROJECT,structured: annual_main_phaseT,B: window start .. last val day (harmonized),7,-4.65557309419549,0.12282256218540599,0.4437062853895416,4,0.3232894280393962,5,52.105555555555554,0.0
+SEB_PROJECT,structured: annual_main_phaseT_c1phys,B: window start .. last val day (harmonized),7,-5.584684562333621,0.12342558091238942,0.34794579869789366,4,0.32793996904203204,5,52.105555555555554,0.0
+SEB_PROJECT,DD (teacher-calibrated),per p0/ti_teacher_dSMB.csv (v8 window (COSIPY HRU run)),7,-3.8023023244011687,0.7728426026052966,0.36659246845305515,4,0.36435920741485794,5,,
+SEB_PROJECT,PDD (teacher-calibrated),per p0/ti_teacher_dSMB.csv (v8 window (COSIPY HRU run)),7,-4.543943091521137,0.809399057960434,0.35642677857264815,4,0.4835226896455119,5,,
+SEB_PROJECT (no teacher),DD (obs-calibrated),B: window start .. last val day (harmonized),7,-4.545702487237927,-0.5681373907380403,0.3258683053712719,4,0.36435920741485817,5,,
+SEB_PROJECT (no teacher),PDD (obs-calibrated),B: window start .. last val day (harmonized),7,-4.561676511913573,-0.7709756781229471,0.33608454750038746,4,0.4835226891067755,5,,
+SEB_PROJECT (no teacher),Oerlemans main (obs-calibrated),B: window start .. last val day (harmonized),7,-6.477973136790322,-1.1995742223720125,0.349795790809638,4,0.34282371573467435,5,,

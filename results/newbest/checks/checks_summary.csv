@@ -1,0 +1,17 @@
+check,source,max_abs_diff,nan_mismatch,text_mismatch,problems
+"all-member DASC tables (test_structured, test_obs_teacher), M1 cells/outline (ZON, SG, YAN) and course a1/a2/a4/a5 re-computed with newbest = delivered",checks/unchanged_dasc_course_a.csv,0.0,0,0,0
+"DASC P0, P3_test_members, P3_test_summary, P2_series AG/QQG/QIC/ANT with newbest = delivered",checks/unchanged_dasc_summary.csv,0.0,0,0,0
+DASC P4_baseline_obs and the non-ML rows of P3_test_obs: identical after sorting (row order = glob order of the input files only),checks/unchanged_dasc_summary.csv + sorted comparison,0.0,0,0,0
+"scripts with overrides UNSET (r3 members) reproduce the delivered albedo_phase, overmelt, area_fixed, zon_mass and black-box SG parts",checks/r3repro_point_and_blackbox.csv,0.0,0,0,0
+newbest_convergence.py with the r3 members reproduces the delivered ml_convergence.csv,checks/r3repro_ml_convergence.csv,0.0,0,0,0
+"newbest ML predictions (ZON 915, SG 172, YAN 163): dSMB, RMSE/r val daily, RMSE test daily / annual rate vs delivered rows",ml_pred/*_check.csv,0.0,0,0,0
+"inference method on r3 members (ZON 793, SG 129, YAN 35) vs delivered pred npz and rows",checks/ml_pred_r3member/*_check.csv,3.469446951953614e-18,0,0,0
+"black box struct (ZON 915, SG 172, YAN 163): dSMB recomputed vs delivered",blackbox/parts/struct/*_verify.csv,1.7763568394002505e-14,0,0,0
+"black box mbm (ZON 915, SG 172, YAN 163): dSMB recomputed vs delivered",blackbox/parts/mbm/*_verify.csv,5.436702710248653e-08,0,0,0
+"black box ml_ig128 (ZON 915, SG 172, YAN 163): dSMB recomputed vs delivered; daily control vs npz max 0.0e+00",blackbox/parts/ml_ig128/*_verify.csv,0.0,0,0,0
+"black box outputs of AG, QQG, QIC, ANT (same member) in ddfit / season / summaries = delivered",blackbox/*.csv vs blackbox_models/*.csv,0.0,0,0,0
+"R3 newbest re-run from scratch: DD (ti_teacher) (ZON 915, SG 172, YAN 163) vs delivered","r3/R3_summary.csv, r3/R3_compare.csv",0.0,0,0,0
+"R3 newbest re-run from scratch: LUPI L2 (ZON 915, SG 172, YAN 163) vs delivered","r3/R3_summary.csv, r3/R3_compare.csv",0.0,0,0,0
+"R3 newbest re-run from scratch: ML1 (ZON 915, SG 172, YAN 163) vs delivered","r3/R3_summary.csv, r3/R3_compare.csv",4.336808689942018e-19,0,0,0
+"R3 newbest re-run from scratch: ML2 (ZON 915, SG 172, YAN 163) vs delivered","r3/R3_summary.csv, r3/R3_compare.csv",4.336808689942018e-19,0,0,0
+"R3 newbest re-run from scratch: Oerlemans main (ZON 915, SG 172, YAN 163) vs delivered","r3/R3_summary.csv, r3/R3_compare.csv",0.0,0,0,0

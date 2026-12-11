@@ -1,0 +1,17 @@
+model,core_h,gpu_h,ratio_core_h_vs_COSIPY_HRU84,ratio_core_h_vs_COSIPY_full_chain
+COSIPY (84 miembros HRU),64.1821,0.0,1.0,0.0191
+COSIPY (cadena completa),3357.6723,0.0,52.3148,1.0
+TropSEB benchmark500,154.4956,11.8283,2.4071,0.046
+"Estudiantes estructurados (Oerlemans + LUPI + LUPI fase), mejor de 10",52.1056,0.0,0.8118,0.0155
+"Estudiantes estructurados (Oerlemans + LUPI + LUPI fase), mejor de 10 + maestro COSIPY HRU84",116.2876,0.0,1.8118,0.0346
+LSTM (ML1) P0b,29.9984,0.0,0.4674,0.0089
+LSTM (ML1) P0b + maestro COSIPY HRU84,94.1804,0.0,1.4674,0.028
+Densa (ML2) P0b,0.3483,0.0,0.0054,0.0001
+Densa (ML2) P0b + maestro COSIPY HRU84,64.5303,0.0,1.0054,0.0192
+ML1 + ML2 P0b + HPO compartida,45.7067,0.4733,0.7121,0.0136
+ML1 + ML2 P0b + HPO compartida + maestro COSIPY HRU84,109.8887,0.4733,1.7121,0.0327
+LSTM multi-glaciar (LOGO),2.7489,0.3436,0.0428,0.0008
+LSTM multi-glaciar (LOGO) + maestro COSIPY HRU84,66.9309,0.3436,1.0428,0.0199
+ForcingNet (v8c),0.9667,0.1208,0.0151,0.0003
+"MBM (XGBoost) benchmark_v8, todas las corridas",158.3711,0.0,2.4675,0.0472
+MBM estudiante (seb),,,,

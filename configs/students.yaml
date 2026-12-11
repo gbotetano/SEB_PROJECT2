@@ -1,0 +1,22 @@
+# Experiment: students WITHOUT climate (they see only T and P, plus potential radiation for the structured ones), distilled from each teacher member.
+structured:   # Oerlemans-type energy-balance student; LUPI L1 / L2 / L2_annual (daily privileged teacher information); variants with the teacher member's rain-snow partition (phaseT) and the physical c1
+  configs: [configs/detail/student_oerlemans.yaml, configs/detail/lupi.yaml, configs/detail/multistart/]   # start 1 and starts 2-10 (LHS seeds)
+  scripts: [src/training/student_oerlemans.py, src/training/lupi.py, src/training/lupi_phase.py, src/training/multistart_compare.py]
+  c1_phys: results/core/c1_phys/c1_phys.csv (src/training/c1_phys.py; needs the AWS point inputs of COSIPY v8, not released)
+  run: make train_structured
+temperature_index:   # degree-day and PDD calibrated on the teacher's annual MB (grid search; bounds Braithwaite 2008)
+  script: src/training/ti_teacher.py
+networks:     # ML1 LSTM 1 x 32 (365-day sequences), ML2 dense 8-32-32-1; stop on the last 15 % of train (14-day gap), max 300 epochs
+  script: src/models/ml_student_v3.py
+  seeds: ml_reported of configs/seeds.yaml (10)
+  search: [configs/detail/dasc_hpo.yaml, configs/detail/dasc_hpo_r0b2.yaml]   # P6 random search (24 configurations) + R0b re-evaluation (10 seeds)
+  run: make train_networks
+multi_glacier: {script: src/models/ml_multi_test.py, run: make train_ml_multi}   # leave one glacier out, GPU
+mbm: {results: results/mbm_student/}                                            # gradient-boosting MBM student
+black_box:
+  results: results/blackbox_models/
+  interpretation: permutation importance on val days (PRIMARY); integrated gradients only for AG, QQG and SG (completeness errors elsewhere)
+  benchmark_study1: results/blackbox_models/benchmark_study1_ratio_windowA.csv   # response relative to COSIPY in the study-1 window
+baseline_without_teacher: {script: src/training/dasc_baseline_obs.py}          # DD / PDD / Oerlemans calibrated on observed MB
+evaluation: [src/metrics/dasc_test_structured.py, src/metrics/students_scorecard.py, src/metrics/rigor_stats.py, src/metrics/dasc_summary.py]
+notebook: notebooks/04_students_no_climate.ipynb

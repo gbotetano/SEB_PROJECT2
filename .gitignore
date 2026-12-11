@@ -1,0 +1,9 @@
+# environment test area, data releases and the regenerated workspace are never part of the repository
+_envtest/
+data/
+workspace/
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+_release_assets/

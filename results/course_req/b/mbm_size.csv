@@ -1,0 +1,2 @@
+network,status,missing,jobs_maxrss,to_complete
+MBM (XGBoost black-box student),pending,${gia_root}/model_v8_dev/m2/seb/mbm_student does not exist; no sacct job named *mbm* started on/after 2026-12-11,none,when the model is saved: ${gia_root}/benchmark_v8/env_mbm/bin/python -u src/course_b_mbm.py (replaces this pending row only)

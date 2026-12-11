@@ -1,0 +1,4 @@
+# Selected COSIPY teacher member per glacier used everywhere a single member appears in the manuscript and the notebooks ("newbest").
+# The delivered reproducibility check R3 (configs/detail/r3.yaml) used the earlier selection (v21: ZON 793, SG 129, YAN 35); only that check keeps it.
+members: {ZON: 915, AG: 113, SG: 172, YAN: 163, QQG: 123, QIC: 561, ANT: 795}
+artefacts: results/newbest/   # single-member series and tables regenerated with this selection (PENDING: being produced)

@@ -1,0 +1,15 @@
+label,file,column,n,text_mismatch,max_abs_diff,nan_mismatch
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,code,70,0.0,,
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,member,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,model,70,0.0,,
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,N,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,n_available,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,ratio_median,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,ratio_p10,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,ratio_p90,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,RMSE_val_daily_median,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,RMSE_val_daily_p10,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,RMSE_val_daily_p90,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,RMSE_val_annual_median,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,RMSE_val_annual_p10,70,,0.0,0.0
+newbest_convergence.py with r3 members vs delivered,ml_convergence_newbest_r3check.csv,RMSE_val_annual_p90,70,,0.0,0.0

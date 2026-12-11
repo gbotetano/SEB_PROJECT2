@@ -1,0 +1,11 @@
+seed,delivered_file,n_rows,n_numeric_columns,max_abs_diff,nan_pattern_identical,non_numeric_identical,max_abs_diff_note
+20261210,${gia_root}/model_v8_dev/m2/seb/lupi/lupi_members.csv,84,24,4.440892098500626e-16,True,True,"start 1 (delivered with 4 threads, job 1585389) vs this run (1 thread): see check_threads_YAN.csv"
+20261211,${gia_root}/model_v8_dev/m2/seb/multistart/s20261211/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261212,${gia_root}/model_v8_dev/m2/seb/multistart/s20261212/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261213,${gia_root}/model_v8_dev/m2/seb/multistart/s20261213/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261214,${gia_root}/model_v8_dev/m2/seb/multistart/s20261214/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261215,${gia_root}/model_v8_dev/m2/seb/multistart/s20261215/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261216,${gia_root}/model_v8_dev/m2/seb/multistart/s20261216/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261217,${gia_root}/model_v8_dev/m2/seb/multistart/s20261217/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261218,${gia_root}/model_v8_dev/m2/seb/multistart/s20261218/lupi/lupi_members.csv,84,24,0.0,True,True,
+20261219,${gia_root}/model_v8_dev/m2/seb/multistart/s20261219/lupi/lupi_members.csv,84,24,0.0,True,True,

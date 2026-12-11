@@ -1,0 +1,116 @@
+# Reproducibility check of the delivered tables (make checks / make check_<name>): every table of results/core that can be regenerated from the data release and the
+# per-seed results of results/core, in dependency order. For each group, src/metrics/reproduce_table.py deletes the outputs from the workspace,
+# runs the commands (repository root; env of the Makefile: gia_root, cosipy_v8, TEACHER_DAILY_DIR, MEMBER_PARAMS_CSV, PYTHONPATH, NPROC) and
+# compares every output with its delivered copy.
+#   outputs:  globs on the `source` column of results/core/FILES.csv (paths inside ${gia_root}/model_v8_dev/m2/seb)
+#   extra:    [workspace path inside the outputs dir, repository path] pairs compared outside results/core (retrain checks)
+#   expected: equal (default) | rounding (sums in another order: |diff| ~1e-16) | provenance (git dates of the original repository)
+tables:
+  teacher_dSMB_harmonized:
+    run: ["python -u src/training/teacher_dSMB_harmonized.py"]
+    outputs: ["harmonized/teacher_dSMB_harmonized.csv"]
+  ti_teacher:
+    run: ["python -u src/training/ti_teacher.py"]
+    outputs: ["p0/ti_teacher_dSMB.csv"]
+  p0_summary:
+    run: ["python -u src/metrics/summarize_p0.py"]
+    outputs: ["p0/p0_summary.csv", "p0/p0_rule.csv"]
+  p0_daily_ci:
+    run: ["python -u src/metrics/p0_daily_ci.py"]
+    outputs: ["p0/p0_daily_ci.csv"]
+  spearman_members:
+    run: ["python -u src/metrics/spearman_members.py"]
+    outputs: ["p0/p0_spearman.csv", "student/student_spearman.csv"]
+  student_criteria:
+    run: ["python -u src/metrics/student_criteria.py"]
+    outputs: ["student/student_criteria.csv"]
+  lupi_criteria:
+    run: ["python -u src/metrics/lupi_criteria.py"]
+    outputs: ["lupi/lupi_criteria.csv", "lupi/lupi_spearman.csv"]
+  lupi_phase_summary:
+    run: ["python -u src/metrics/lupi_phase_summary.py"]
+    outputs: ["lupi_phase/lupi_phase_members.csv", "lupi_phase/lupi_phase_summary.csv", "lupi_phase/lupi_phase_mechanism_c1.csv"]
+  multistart:
+    run: ["python -u src/training/multistart_compare.py"]
+    outputs: ["multistart/multistart_criteria.csv", "multistart/multistart_bestfit_change.csv", "multistart/multistart_members_best.csv",
+              "multistart/multistart_verdict_counts.csv"]
+  ml_summary:
+    run: ["python -u src/metrics/ml_summary.py",
+          "ML_OUT=$gia_root/model_v8_dev/m2/seb/ml_student_stop15 python -u src/metrics/ml_summary.py"]
+    outputs: ["ml_student*/ml_members_seeds.csv", "ml_student*/ml_rule.csv", "ml_student*/ml_by_glacier.csv", "ml_student*/ml_convergence.csv"]
+  rigor_stats:
+    run: ["python -u src/metrics/rigor_stats.py"]
+    outputs: ["multistart/multistart_dSMB_distribution.csv"]
+  rigor_stats_harmonized:
+    run: ["HARMONIZED=1 python -u src/metrics/rigor_stats.py"]
+    outputs: ["multistart/multistart_dSMB_distribution_v2_harmonized.csv"]
+  students_scorecard:
+    run: ["python -u src/metrics/students_scorecard.py"]
+    outputs: ["scorecard/students_scorecard.csv", "scorecard/paired_differences.csv", "scorecard/threshold_sensitivity.csv", "ml_student*/ml_student_seeds.csv"]
+  students_scorecard_harmonized:
+    run: ["HARMONIZED=1 python -u src/metrics/students_scorecard.py"]
+    outputs: ["scorecard/*_v2_harmonized.csv"]
+  lupi_vs_annual:
+    run: ["python -u src/metrics/lupi_vs_annual.py"]
+    outputs: ["lupi_vs_annual/*.csv"]
+  test_structured:
+    run: ["printf '%s\\n' ZON AG SG YAN QQG QIC ANT | xargs -P ${NPROC:-8} -I{} python -u src/metrics/dasc_test_structured.py {}"]
+    outputs: ["dasc/test_structured_*.csv", "dasc/test_obs_teacher_*.csv", "dasc/series_struct_*.csv"]
+  baseline_obs:
+    run: ["printf '%s\\n' ZON AG SG YAN QQG QIC ANT | xargs -P ${NPROC:-8} -I{} python -u src/training/dasc_baseline_obs.py {}"]
+    outputs: ["dasc/baseline_obs_*.csv"]
+  dasc_summary:
+    run: ["python -u src/metrics/dasc_summary.py"]
+    outputs: ["dasc/P0_P0b_*.csv", "dasc/P1_curves_long.csv", "dasc/P2_series_*.csv", "dasc/P3_*.csv", "dasc/P4_baseline_obs.csv"]
+  ml_multi_summary:
+    run: ["python -u src/metrics/ml_multi_summary.py"]
+    outputs: ["ml_multi_e200/ml_multi_*.csv"]
+  ml_multi_retrain_check:
+    run: ["mkdir -p $gia_root/model_v8_dev/m2/seb/ml_multi_e200_test && cp results/core/retrain/ml_multi/fold_*_seed*.csv $gia_root/model_v8_dev/m2/seb/ml_multi_e200_test/",
+          "python -u src/metrics/ml_multi_test_summary.py"]
+    extra: [["ml_multi_e200_test/check_vs_ml_multi_e200.csv", "results/core/retrain/ml_multi/check_vs_ml_multi_e200.csv"],
+            ["ml_multi_e200_test/ratio_plus2.csv", "results/core/retrain/ml_multi/ratio_plus2.csv"],
+            ["ml_multi_e200_test/test_summary.csv", "results/core/retrain/ml_multi/test_summary.csv"]]
+    expected: rounding
+  forcingnet_summary:
+    run: ["python -u src/metrics/forcingnet_summary.py"]
+    outputs: ["forcingnet/forcingnet_monthly_summary.csv", "forcingnet/forcingnet_rule.csv"]
+  forcingnet_retrain_check:
+    run: ["F=$gia_root/model_v8_dev/m2/seb/forcingnet_v8c_weights; mkdir -p $F/weights && cp results/core/retrain/forcingnet_v8c/*_seed*_monthly.csv results/core/retrain/forcingnet_v8c/*_seed*_summary.json results/core/retrain/forcingnet_v8c/*_hist.csv $F/ && cp ${SEB_DATA:-data}/weights_SEB_PROJECT2/forcingnet_v8c/*.pt $F/weights/",
+          "python -u src/metrics/forcingnet_v8c_summary.py"]
+    extra: [["forcingnet_v8c_weights/retrain_metrics.csv", "results/core/retrain/forcingnet_v8c/retrain_metrics.csv"],
+            ["forcingnet_v8c_weights/check_vs_delivered.csv", "results/core/retrain/forcingnet_v8c/check_vs_delivered.csv"]]
+  hpo_select:
+    run: ["python -u src/training/dasc_hpo_select.py select"]
+    outputs: ["dasc_hpo/hpo_trials.csv"]
+    expected: rounding
+  hpo_r0b:
+    run: ["python -u src/training/dasc_hpo_r0b.py"]
+    outputs: ["dasc_hpo_r0b/P6_table_24_plus_4.csv", "dasc_hpo_r0b/R0b_*"]
+    expected: rounding
+  hpo_provenance:
+    run: ["python -u src/metrics/dasc_hpo_provenance.py"]
+    outputs: ["dasc_hpo/P6_provenance_*.csv", "dasc_hpo/P6_reference_full_vs_nofull.csv"]
+    expected: provenance
+    note: P6_provenance_dates.csv lists git commit dates of the original working repository (not part of this repository)
+  hpo_compare:
+    run: ["python -u src/metrics/dasc_hpo_compare.py"]
+    outputs: ["dasc_hpo_r0b/R0_final_vs_candidates.csv", "dasc_hpo_r0b/R0_timeline.csv"]
+    expected: provenance
+    note: the timeline and two columns are git commit dates of the original working repository
+  ablation_reg:
+    run: ["python -u src/metrics/ablation_reg_summary.py"]
+    outputs: ["ablation_reg/ablation_summary.csv", "ablation_reg/ablation_paired_vs_base.csv"]
+    expected: rounding
+    note: the summary script was written for this repository (the delivered tables were computed with the same steps); percentiles differ by ~1e-16
+# Delivered tables that are NOT regenerated here, and why (the data or code they need is not in the repository / data release):
+delivered_only:
+  "dasc/M1_*": "per-HRU maps; dasc_maps.py reads the hourly per-HRU COSIPY NetCDF outputs (not released; the M1 tables are the release)"
+  "dasc/efficiency*.csv, dasc/M2_efficiency_calib_memory.csv": "measured run times, memory and sacct core-hours of the delivered runs"
+  "p2_final/C/*": "cost per glacier-year from COSIPY / TropSEB run logs and npz files (not released)"
+  "p0/p0_daily_members.csv, p0/p0_daily_corr.csv": "p0_daily.py reads the hourly COSIPY NetCDF outputs (not released)"
+  "audit/audit_fixed_params.csv": "audit of fixed parameters made in the original working tree"
+  "albedo_phase/*, eval/*, pfisica_T2/*, e5/*, snowdiag_v2/*": "TropSEB experiments (TropSEB code not released; inputs in the data release)"
+  "c1_phys/c1_phys.csv": "src/training/c1_phys.py reads the AWS point input files of COSIPY v8 (not released)"
+  "diag_terms/*": "energy-balance term diagnostics of the students and of COSIPY (hourly COSIPY NetCDF outputs, not released)"
+  "per-seed fits and network rows": "regenerated by training (make smoke re-runs QQG end to end; results/core/retrain: retraining checks)"

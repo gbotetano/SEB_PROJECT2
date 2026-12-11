@@ -1,0 +1,16 @@
+model,n_rows,max_abs_diff,reference
+DD (obs-calibrated),7,0.0,diff_vs_startfile
+L2_phaseT,84,0.0,diff_vs_startfile
+L2_phaseT_c1phys,84,0.0,diff_vs_startfile
+LUPI L1,84,0.0,diff_vs_startfile
+LUPI L2,84,0.0,diff_vs_startfile
+LUPI L2_annual,84,0.0,diff_vs_startfile
+Oerlemans annual (main),84,0.0,diff_vs_startfile
+Oerlemans annual albedo_free,84,4.440892098500626e-16,diff_vs_startfile
+PDD (obs-calibrated),7,0.0,diff_vs_startfile
+annual_main_phaseT,84,0.0,diff_vs_startfile
+annual_main_phaseT_c1phys,84,0.0,diff_vs_startfile
+ML1,840,0.0,diff_vs_delivered
+ML2,840,0.0,diff_vs_delivered
+ML1 six-glacier,840,0.003541985677698256,diff_vs_delivered
+COSIPY (harmonized T+2),84,0.0,harmonized/teacher_dSMB_harmonized.csv

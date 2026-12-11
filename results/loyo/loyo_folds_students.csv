@@ -1,0 +1,646 @@
+label,model,code,year,split,MB_obs,sigma_obs,forcing_days,evaluable_300d,member,member_full,member_changed,n_seeds,MB_model,note,err
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-0.587617,,1.51338
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-1.02262,,1.07838
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-0.886498,,1.2145
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-1.15327,,0.947726
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-0.830746,,1.27025
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-0.925931,,1.17507
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2005,train,-2.101,0.489,365,True,915,915,False,10,-0.641054,,1.45995
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2005,train,-2.101,0.489,365,True,915,915,False,10,-0.527312,,1.57369
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2005,train,-2.101,0.489,365,True,915,915,False,10,-0.571035,,1.52997
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-1.09503,,1.00597
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-0.925931,,1.17507
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-0.642375,,1.45863
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-1.05615,,1.04485
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2005,train,-2.101,0.489,365,True,915,915,False,1,-1.00132,,1.09968
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2005,train,-2.101,0.489,365,True,915,915,False,10,-0.908832,,1.19217
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.600822,,0.137178
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.782084,,-0.0440838
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.688059,,0.0499411
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-1.04696,,-0.308961
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.646997,,0.0910033
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.713652,,0.0243478
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2006,train,-0.738,0.489,365,True,915,915,False,10,-0.584661,,0.153339
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2006,train,-0.738,0.489,365,True,915,915,False,10,-0.424785,,0.313215
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2006,train,-0.738,0.489,365,True,915,915,False,10,-0.534047,,0.203953
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.908144,,-0.170144
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.713652,,0.0243478
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.642732,,0.095268
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.725007,,0.0129928
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2006,train,-0.738,0.489,365,True,915,915,False,1,-0.798569,,-0.0605686
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2006,train,-0.738,0.489,365,True,915,915,False,10,-0.690515,,0.0474851
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.3501,,0.2529
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.728524,,-0.125524
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.685148,,-0.0821482
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.902529,,-0.299529
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.62118,,-0.0181799
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.665704,,-0.0627042
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2007,train,-0.603,0.489,365,True,915,915,False,10,-0.697081,,-0.0940807
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2007,train,-0.603,0.489,365,True,915,915,False,10,-0.450686,,0.152314
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2007,train,-0.603,0.489,365,True,915,915,False,10,-0.565008,,0.0379921
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.856847,,-0.253847
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.665704,,-0.0627042
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.386169,,0.216831
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.791397,,-0.188397
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2007,train,-0.603,0.489,365,True,915,915,False,1,-0.790062,,-0.187062
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2007,train,-0.603,0.489,365,True,915,915,False,10,-0.6987,,-0.0957004
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.266913,,-0.122913
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.650775,,-0.506775
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.69652,,-0.55252
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.581629,,-0.437629
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.547792,,-0.403792
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.644203,,-0.500203
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2008,train,-0.144,0.489,366,True,915,915,False,10,-0.577649,,-0.433649
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2008,train,-0.144,0.489,366,True,915,915,False,10,-0.451526,,-0.307526
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2008,train,-0.144,0.489,366,True,915,915,False,10,-0.476429,,-0.332429
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.67218,,-0.52818
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.644203,,-0.500203
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.266838,,-0.122838
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.509901,,-0.365901
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2008,train,-0.144,0.489,366,True,915,915,False,1,-0.684242,,-0.540242
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2008,train,-0.144,0.489,366,True,915,915,False,10,-0.651366,,-0.507366
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.366625,,0.567375
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.642937,,0.291063
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.704477,,0.229523
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.601388,,0.332612
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.400172,,0.533828
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.646921,,0.287079
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2009,train,-0.934,0.489,365,True,915,915,False,10,-0.546797,,0.387203
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2009,train,-0.934,0.489,365,True,915,915,False,10,-0.430388,,0.503612
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2009,train,-0.934,0.489,365,True,915,915,False,10,-0.499024,,0.434976
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.716723,,0.217277
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.646921,,0.287079
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.379859,,0.554141
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.581532,,0.352468
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2009,train,-0.934,0.489,365,True,915,915,False,1,-0.708138,,0.225862
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2009,train,-0.934,0.489,365,True,915,915,False,10,-0.696262,,0.237738
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.909945,,0.145055
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.779932,,0.275068
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.824298,,0.230702
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.68043,,0.37457
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.57276,,0.48224
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.782336,,0.272664
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2010,train,-1.055,0.489,365,True,915,915,False,10,-0.620658,,0.434342
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2010,train,-1.055,0.489,365,True,915,915,False,10,-0.523724,,0.531276
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2010,train,-1.055,0.489,365,True,915,915,False,10,-0.503409,,0.551591
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.86303,,0.19197
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.782336,,0.272664
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.985941,,0.0690594
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.733529,,0.321471
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2010,train,-1.055,0.489,365,True,915,915,False,1,-0.826016,,0.228984
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2010,train,-1.055,0.489,365,True,915,915,False,10,-1.11665,,-0.06165
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.170394,,0.431606
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.126306,,0.475694
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.607279,,-0.0052787
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.00524709,,0.596753
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.0773095,,0.524691
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.548024,,0.0539762
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2011,train,-0.602,0.489,365,True,915,915,False,10,-0.4082,,0.1938
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2011,train,-0.602,0.489,365,True,915,915,False,10,-0.30152,,0.30048
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2011,train,-0.602,0.489,365,True,915,915,False,10,-0.333854,,0.268146
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.185304,,0.416696
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.548024,,0.0539762
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.126207,,0.475793
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.10215,,0.49985
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2011,train,-0.602,0.489,365,True,915,915,False,1,-0.228759,,0.373241
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2011,train,-0.602,0.489,365,True,915,915,False,10,-0.391723,,0.210277
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.147406,,1.05459
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,0.146963,,1.34896
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.548885,,0.653115
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,0.335599,,1.5376
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,0.196466,,1.39847
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.373297,,0.828703
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2012,train,-1.202,0.489,366,True,915,915,False,10,-0.261801,,0.940199
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2012,train,-1.202,0.489,366,True,915,915,False,10,-0.261456,,0.940544
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2012,train,-1.202,0.489,366,True,915,915,False,10,-0.227848,,0.974152
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.00837499,,1.19363
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.373297,,0.828703
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.0495873,,1.15241
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,0.0586455,,1.26065
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2012,train,-1.202,0.489,366,True,915,915,False,1,-0.0350025,,1.167
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2012,train,-1.202,0.489,366,True,915,915,False,10,-0.318218,,0.883782
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.38217,,-0.06217
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.349688,,-0.0296879
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.492735,,-0.172735
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,0.0614254,,0.381425
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.294336,,0.0256643
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.255222,,0.0647779
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2013,train,-0.32,0.489,365,True,915,915,False,10,-0.452853,,-0.132853
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2013,train,-0.32,0.489,365,True,915,915,False,10,-0.41778,,-0.0977801
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2013,train,-0.32,0.489,365,True,915,915,False,10,-0.430419,,-0.110419
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.179454,,0.140546
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.255222,,0.0647779
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.348279,,-0.0282785
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.0778166,,0.242183
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2013,train,-0.32,0.489,365,True,915,915,False,1,-0.16486,,0.15514
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2013,train,-0.32,0.489,365,True,915,915,False,10,-0.700067,,-0.380067
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.449907,,0.0240932
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.501743,,-0.0277426
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.415161,,0.0588387
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.0551166,,0.418883
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.405031,,0.0689686
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.17221,,0.30179
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2014,train,-0.474,0.489,365,True,915,915,False,10,-0.473165,,0.000835201
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2014,train,-0.474,0.489,365,True,915,915,False,10,-0.433833,,0.0401666
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2014,train,-0.474,0.489,365,True,915,915,False,10,-0.406498,,0.0675019
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.284538,,0.189462
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.17221,,0.30179
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.447497,,0.0265028
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.12215,,0.35185
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2014,train,-0.474,0.489,365,True,915,915,False,1,-0.242512,,0.231488
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2014,train,-0.474,0.489,365,True,915,915,False,10,-0.751134,,-0.277134
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.176395,,-0.168395
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.0714271,,-0.0634271
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.309589,,-0.301589
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,0.177087,,0.185087
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,0.0378831,,0.0458831
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.0743123,,-0.0663123
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2015,train,-0.008,0.489,365,True,915,915,False,10,-0.278956,,-0.270956
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2015,train,-0.008,0.489,365,True,915,915,False,10,-0.29944,,-0.29144
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2015,train,-0.008,0.489,365,True,915,915,False,10,-0.264222,,-0.256222
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.104772,,-0.0967717
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.0743123,,-0.0663123
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.120684,,-0.112684
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.0178501,,-0.0098501
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2015,train,-0.008,0.489,365,True,915,915,False,1,-0.12288,,-0.11488
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2015,train,-0.008,0.489,365,True,915,915,False,10,-0.428369,,-0.420369
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.648027,,0.751973
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-1.05561,,0.344393
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.538328,,0.861672
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.375497,,1.0245
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-1.01045,,0.389551
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.337476,,1.06252
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2016,train,-1.4,0.489,366,True,915,915,False,10,-0.619896,,0.780104
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2016,train,-1.4,0.489,366,True,915,915,False,10,-0.596279,,0.803721
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2016,train,-1.4,0.489,366,True,915,915,False,10,-0.622424,,0.777576
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.430246,,0.969754
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.337476,,1.06252
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.673577,,0.726423
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.37773,,1.02227
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2016,train,-1.4,0.489,366,True,915,915,False,1,-0.365062,,1.03494
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2016,train,-1.4,0.489,366,True,915,915,False,10,-1.03758,,0.362421
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.12579,,0.58621
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.0793639,,0.632636
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.286263,,0.425737
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.102469,,0.609531
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,0.00392855,,0.715929
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.0739055,,0.638095
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2017,train,-0.712,0.489,365,True,915,915,False,10,-0.350411,,0.361589
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2017,train,-0.712,0.489,365,True,915,915,False,10,-0.2822,,0.4298
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2017,train,-0.712,0.489,365,True,915,915,False,10,-0.285099,,0.426901
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.22381,,0.48819
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.0739055,,0.638095
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.0453716,,0.666628
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.218224,,0.493776
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2017,train,-0.712,0.489,365,True,915,915,False,1,-0.180913,,0.531087
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2017,train,-0.712,0.489,365,True,915,915,False,10,-0.357206,,0.354794
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.259448,,-0.168448
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,0.0684521,,0.159452
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.250922,,-0.159922
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,0.224785,,0.315785
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,0.150056,,0.241056
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.0201912,,0.0708088
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2018,train,-0.091,0.489,365,True,915,915,False,10,-0.321595,,-0.230595
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2018,train,-0.091,0.489,365,True,915,915,False,10,-0.276839,,-0.185839
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2018,train,-0.091,0.489,365,True,915,915,False,10,-0.232068,,-0.141068
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.0308763,,0.0601237
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.0201912,,0.0708088
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.186061,,-0.0950606
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.0365655,,0.0544345
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2018,train,-0.091,0.489,365,True,915,915,False,1,-0.052418,,0.038582
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2018,train,-0.091,0.489,365,True,915,915,False,10,-0.39079,,-0.29979
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-1.14986,,-1.12686
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.900985,,-0.877985
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.708417,,-0.685417
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.698995,,-0.675995
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.711131,,-0.688131
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.373252,,-0.350252
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2019,train,-0.023,0.489,365,True,793,915,True,10,-0.707725,,-0.684725
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2019,train,-0.023,0.489,365,True,793,915,True,10,-0.631286,,-0.608286
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2019,train,-0.023,0.489,365,True,793,915,True,10,-0.652552,,-0.629552
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.386024,,-0.363024
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.373252,,-0.350252
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-1.16728,,-1.14428
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.508778,,-0.485778
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2019,train,-0.023,0.489,365,True,793,915,True,1,-0.382866,,-0.359866
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2019,train,-0.023,0.489,365,True,793,915,True,10,-1.20791,,-1.18491
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.348611,,0.362389
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.471805,,0.239195
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.146421,,0.564579
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.560321,,0.150679
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.602931,,0.108069
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.252519,,0.458481
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2020,val,-0.711,0.489,366,True,750,915,True,10,-0.150128,,0.560872
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2020,val,-0.711,0.489,366,True,750,915,True,10,-0.0422168,,0.668783
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2020,val,-0.711,0.489,366,True,750,915,True,10,-0.0858838,,0.625116
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.493503,,0.217497
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.252519,,0.458481
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.456784,,0.254216
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.342796,,0.368204
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2020,val,-0.711,0.489,366,True,750,915,True,1,-0.444462,,0.266538
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2020,val,-0.711,0.489,366,True,750,915,True,10,-0.787628,,-0.0766285
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.68445,,-0.41945
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.746037,,-0.481037
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.686815,,-0.421815
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.506035,,-0.241035
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.358025,,-0.0930247
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.281817,,-0.0168165
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ZON,2021,val,-0.265,0.489,365,True,793,915,True,10,-0.546944,,-0.281944
+complementary evaluation (LOYO); the main splits do not change,ML1,ZON,2021,val,-0.265,0.489,365,True,793,915,True,10,-0.4912,,-0.2262
+complementary evaluation (LOYO); the main splits do not change,ML2,ZON,2021,val,-0.265,0.489,365,True,793,915,True,10,-0.532108,,-0.267108
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.539629,,-0.274629
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.281817,,-0.0168165
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.691956,,-0.426956
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.753501,,-0.488501
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ZON,2021,val,-0.265,0.489,365,True,793,915,True,1,-0.660265,,-0.395265
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ZON,2021,val,-0.265,0.489,365,True,793,915,True,10,-0.91114,,-0.64614
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML1,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML2,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,AG,2005,train,-1.257,0.131,365,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-0.905264,,0.482736
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-1.16334,,0.224657
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-0.735967,,0.652033
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-0.974532,,0.413468
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-1.19567,,0.192328
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-1.20061,,0.187389
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),AG,2006,train,-1.388,0.131,365,True,436,376,True,10,-1.08515,,0.302846
+complementary evaluation (LOYO); the main splits do not change,ML1,AG,2006,train,-1.388,0.131,365,True,436,376,True,10,-0.937063,,0.450937
+complementary evaluation (LOYO); the main splits do not change,ML2,AG,2006,train,-1.388,0.131,365,True,436,376,True,10,-1.08393,,0.304066
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-0.987833,,0.400167
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-1.20061,,0.187389
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-0.934048,,0.453952
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-1.10031,,0.287686
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,AG,2006,train,-1.388,0.131,365,True,436,376,True,1,-0.911524,,0.476476
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,AG,2006,train,-1.388,0.131,365,True,436,376,True,10,-0.441898,,0.946102
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.18433,,0.0466684
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.68908,,-0.45808
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.06087,,0.170133
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.4606,,-0.229603
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.53233,,-0.301334
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.16353,,0.0674711
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),AG,2007,train,-1.231,0.131,365,True,376,376,False,10,-1.39424,,-0.163236
+complementary evaluation (LOYO); the main splits do not change,ML1,AG,2007,train,-1.231,0.131,365,True,376,376,False,10,-1.18937,,0.0416283
+complementary evaluation (LOYO); the main splits do not change,ML2,AG,2007,train,-1.231,0.131,365,True,376,376,False,10,-1.32586,,-0.0948607
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.27278,,-0.0417789
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.16353,,0.0674711
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.16369,,0.0673138
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.54798,,-0.316978
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,AG,2007,train,-1.231,0.131,365,True,376,376,False,1,-1.48326,,-0.252264
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,AG,2007,train,-1.231,0.131,365,True,376,376,False,10,-0.435015,,0.795985
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML1,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML2,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,AG,2008,train,0.762,0.131,366,False,237,376,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),AG,2009,train,-0.367,0.131,365,True,135,376,True,1,-0.691401,,-0.324401
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,-0.0844352,,0.282565
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,-0.21302,,0.15398
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,0.0376229,,0.404623
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,-0.234702,,0.132298
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,0.567123,,0.934123
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),AG,2009,train,-0.367,0.131,365,True,135,376,True,10,-0.41901,,-0.0520103
+complementary evaluation (LOYO); the main splits do not change,ML1,AG,2009,train,-0.367,0.131,365,True,135,376,True,10,-0.386324,,-0.0193238
+complementary evaluation (LOYO); the main splits do not change,ML2,AG,2009,train,-0.367,0.131,365,True,135,376,True,10,-0.266393,,0.100607
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),AG,2009,train,-0.367,0.131,365,True,135,376,True,1,0.247957,,0.614957
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,0.567123,,0.934123
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),AG,2009,train,-0.367,0.131,365,True,135,376,True,1,-0.694054,,-0.327054
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,0.532512,,0.899512
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,AG,2009,train,-0.367,0.131,365,True,135,376,True,1,-0.101737,,0.265263
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,AG,2009,train,-0.367,0.131,365,True,135,376,True,10,-0.124681,,0.242319
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-2.40104,,-1.64404
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-0.914679,,-0.157679
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.27369,,-0.516687
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.62338,,-0.866381
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.92367,,-1.16667
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-0.653647,,0.103353
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),AG,2010,val,-0.757,0.131,365,True,563,376,True,10,-1.6838,,-0.926802
+complementary evaluation (LOYO); the main splits do not change,ML1,AG,2010,val,-0.757,0.131,365,True,563,376,True,10,-1.77753,,-1.02053
+complementary evaluation (LOYO); the main splits do not change,ML2,AG,2010,val,-0.757,0.131,365,True,563,376,True,10,-1.76393,,-1.00693
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.45214,,-0.695141
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-0.653647,,0.103353
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.91991,,-1.16291
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.70117,,-0.944171
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,AG,2010,val,-0.757,0.131,365,True,563,376,True,1,-1.48188,,-0.724875
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,AG,2010,val,-0.757,0.131,365,True,563,376,True,10,-0.493303,,0.263697
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.822075,,0.633075
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.643515,,0.454515
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.862149,,0.673149
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.77913,,0.59013
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.622404,,0.433404
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.764521,,0.575521
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2011,train,0.189,0.801,353,True,163,163,False,10,0.486759,,0.297759
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2011,train,0.189,0.801,353,True,163,163,False,10,0.329578,,0.140578
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2011,train,0.189,0.801,353,True,163,163,False,10,0.480947,,0.291947
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.645317,,0.456317
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.764521,,0.575521
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.560129,,0.371129
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.674696,,0.485696
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2011,train,0.189,0.801,353,True,163,163,False,1,0.893749,,0.704749
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2011,train,0.189,0.801,353,True,163,163,False,10,0.637221,,0.448221
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.761974,,0.555974
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.554028,,0.348028
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.756397,,0.550397
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.588439,,0.382439
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.545538,,0.339538
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.73412,,0.52812
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2012,train,0.206,0.801,366,True,163,163,False,10,0.520979,,0.314979
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2012,train,0.206,0.801,366,True,163,163,False,10,0.336496,,0.130496
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2012,train,0.206,0.801,366,True,163,163,False,10,0.532156,,0.326156
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.581262,,0.375262
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.73412,,0.52812
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.581715,,0.375715
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.604995,,0.398995
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2012,train,0.206,0.801,366,True,163,163,False,1,0.725327,,0.519327
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2012,train,0.206,0.801,366,True,163,163,False,10,0.520687,,0.314687
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.0611185,,-0.0268815
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.259476,,0.171476
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.449183,,0.361183
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.251548,,0.163548
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.285639,,0.197639
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.143276,,0.0552763
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2013,train,0.088,0.801,365,True,163,163,False,10,0.0846314,,-0.00336858
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2013,train,0.088,0.801,365,True,163,163,False,10,-0.00469691,,-0.0926969
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2013,train,0.088,0.801,365,True,163,163,False,10,0.0389012,,-0.0490988
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.184779,,0.0967794
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.143276,,0.0552763
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2013,train,0.088,0.801,365,True,163,163,False,1,-0.0232238,,-0.111224
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.164852,,0.0768524
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2013,train,0.088,0.801,365,True,163,163,False,1,0.247053,,0.159053
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2013,train,0.088,0.801,365,True,163,163,False,10,0.459037,,0.371037
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2014,train,0.117,0.801,365,True,163,163,False,1,-0.0555398,,-0.17254
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.0945356,,-0.0224644
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.36993,,0.25293
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.168754,,0.0517543
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.137604,,0.0206044
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.0278994,,-0.0891006
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2014,train,0.117,0.801,365,True,163,163,False,10,0.111056,,-0.0059436
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2014,train,0.117,0.801,365,True,163,163,False,10,-0.0165929,,-0.133593
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2014,train,0.117,0.801,365,True,163,163,False,10,0.041946,,-0.075054
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.0368055,,-0.0801945
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.0278994,,-0.0891006
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2014,train,0.117,0.801,365,True,163,163,False,1,-0.305722,,-0.422722
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.0426012,,-0.0743988
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2014,train,0.117,0.801,365,True,163,163,False,1,0.0721074,,-0.0448926
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2014,train,0.117,0.801,365,True,163,163,False,10,0.321105,,0.204105
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.206935,,-0.254935
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.0927725,,-0.140772
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,0.215166,,0.167166
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.0139294,,-0.0619294
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.107997,,-0.155997
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.125602,,-0.173602
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2015,train,0.048,0.801,365,True,163,163,False,10,0.0834355,,0.0354355
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2015,train,0.048,0.801,365,True,163,163,False,10,-0.0735165,,-0.121517
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2015,train,0.048,0.801,365,True,163,163,False,10,0.0172742,,-0.0307258
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.0913406,,-0.139341
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.125602,,-0.173602
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.399331,,-0.447331
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.0999664,,-0.147966
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2015,train,0.048,0.801,365,True,163,163,False,1,-0.140413,,-0.188413
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2015,train,0.048,0.801,365,True,163,163,False,10,0.270094,,0.222094
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.3354,,-0.322401
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.24031,,-0.22731
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-0.600614,,0.412386
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.22182,,-0.208815
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.18135,,-0.168352
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.58986,,-0.576862
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2016,train,-1.013,0.801,366,True,163,163,False,10,-1.07827,,-0.0652667
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2016,train,-1.013,0.801,366,True,163,163,False,10,-0.930405,,0.0825946
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2016,train,-1.013,0.801,366,True,163,163,False,10,-1.12846,,-0.115462
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.5202,,-0.507196
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.58986,,-0.576862
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.36254,,-0.349542
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.58236,,-0.569364
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2016,train,-1.013,0.801,366,True,163,163,False,1,-1.49649,,-0.48349
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2016,train,-1.013,0.801,366,True,163,163,False,10,0.0663921,,1.07939
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.210839,,-0.010839
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.301125,,-0.101125
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,0.073136,,0.273136
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.277093,,-0.0770933
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.337429,,-0.137429
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.23181,,-0.0318102
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2017,train,-0.2,0.801,365,True,163,163,False,10,-0.0454142,,0.154586
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2017,train,-0.2,0.801,365,True,163,163,False,10,-0.15286,,0.0471399
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2017,train,-0.2,0.801,365,True,163,163,False,10,-0.101817,,0.098183
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.162341,,0.0376593
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.23181,,-0.0318102
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.564172,,-0.364172
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.16058,,0.0394195
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2017,train,-0.2,0.801,365,True,163,163,False,1,-0.17074,,0.0292602
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2017,train,-0.2,0.801,365,True,163,163,False,10,0.287672,,0.487672
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2018,train,0.147,0.801,365,True,35,163,True,1,0.0134952,,-0.133505
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.11128,,-0.25828
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.0521117,,-0.199112
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,0.1157,,-0.0313002
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,0.0369442,,-0.110056
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.0553193,,-0.202319
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2018,train,0.147,0.801,365,True,35,163,True,10,-0.0381108,,-0.185111
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2018,train,0.147,0.801,365,True,35,163,True,10,-0.0949178,,-0.241918
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2018,train,0.147,0.801,365,True,35,163,True,10,0.0248389,,-0.122161
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.0895327,,-0.236533
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.0553193,,-0.202319
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.00465316,,-0.151653
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.102107,,-0.249107
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2018,train,0.147,0.801,365,True,35,163,True,1,-0.0594967,,-0.206497
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2018,train,0.147,0.801,365,True,35,163,True,10,0.216017,,0.0690173
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.429768,,0.732768
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.504365,,0.807365
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.566854,,0.869854
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.640946,,0.943946
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.497097,,0.800097
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.397921,,0.700921
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),YAN,2019,val,-0.303,0.801,365,True,152,163,True,10,0.633806,,0.936806
+complementary evaluation (LOYO); the main splits do not change,ML1,YAN,2019,val,-0.303,0.801,365,True,152,163,True,10,0.561073,,0.864073
+complementary evaluation (LOYO); the main splits do not change,ML2,YAN,2019,val,-0.303,0.801,365,True,152,163,True,10,0.565183,,0.868183
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.519743,,0.822743
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.397921,,0.700921
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,-0.582201,,-0.279201
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.504871,,0.807871
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,YAN,2019,val,-0.303,0.801,365,True,152,163,True,1,0.489669,,0.792669
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,YAN,2019,val,-0.303,0.801,365,True,152,163,True,10,0.184903,,0.487903
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML1,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML2,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QQG,2012,train,0.029,0.794,366,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML1,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML2,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QQG,2013,train,0.004,0.794,365,False,844,16,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.292217,,0.314217
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.202732,,0.224732
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.588552,,0.610552
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.276921,,0.298921
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.775142,,0.797142
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.285017,,0.307017
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QQG,2014,train,-0.022,0.794,365,True,123,16,True,10,-0.473087,,-0.451087
+complementary evaluation (LOYO); the main splits do not change,ML1,QQG,2014,train,-0.022,0.794,365,True,123,16,True,10,-0.449914,,-0.427914
+complementary evaluation (LOYO); the main splits do not change,ML2,QQG,2014,train,-0.022,0.794,365,True,123,16,True,10,-0.452385,,-0.430385
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.0941637,,0.116164
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.285017,,0.307017
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.407431,,0.429431
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.266448,,0.288448
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QQG,2014,train,-0.022,0.794,365,True,123,16,True,1,0.113537,,0.135537
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QQG,2014,train,-0.022,0.794,365,True,123,16,True,10,-0.620329,,-0.598329
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML1,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML2,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QIC,2015,train,-0.028,0.792,365,False,888,561,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,0.102507,,1.35551
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-0.834651,,0.418349
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-1.60821,,-0.355212
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-0.991687,,0.261313
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-0.98581,,0.26719
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-1.17331,,0.0796853
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QIC,2016,train,-1.253,0.792,366,True,561,561,False,10,-1.09677,,0.156232
+complementary evaluation (LOYO); the main splits do not change,ML1,QIC,2016,train,-1.253,0.792,366,True,561,561,False,10,-1.12075,,0.132247
+complementary evaluation (LOYO); the main splits do not change,ML2,QIC,2016,train,-1.253,0.792,366,True,561,561,False,10,-1.32092,,-0.067925
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-1.46977,,-0.216769
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-1.17331,,0.0796853
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,0.192853,,1.44585
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-1.52078,,-0.267781
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QIC,2016,train,-1.253,0.792,366,True,561,561,False,1,-1.39944,,-0.146439
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QIC,2016,train,-1.253,0.792,366,True,561,561,False,10,-0.599476,,0.653524
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,0.554027,,0.941027
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,-0.141291,,0.245709
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,-0.59416,,-0.20716
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,0.578441,,0.965441
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,-0.141246,,0.245754
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,0.0849895,,0.47199
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QIC,2017,train,-0.387,0.792,365,True,561,561,False,10,-0.205995,,0.181005
+complementary evaluation (LOYO); the main splits do not change,ML1,QIC,2017,train,-0.387,0.792,365,True,561,561,False,10,0.0501981,,0.437198
+complementary evaluation (LOYO); the main splits do not change,ML2,QIC,2017,train,-0.387,0.792,365,True,561,561,False,10,-0.284948,,0.102052
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,-0.284081,,0.102919
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,0.0849895,,0.47199
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,0.581051,,0.968051
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,-0.270534,,0.116466
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QIC,2017,train,-0.387,0.792,365,True,561,561,False,1,-0.0342405,,0.35276
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QIC,2017,train,-0.387,0.792,365,True,561,561,False,10,-0.273715,,0.113285
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.574007,,0.462007
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.0727621,,-0.0392379
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.0653376,,-0.0466624
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.843342,,0.731342
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.0735051,,-0.0384949
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.240445,,0.128445
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QIC,2018,train,0.112,0.792,365,True,561,561,False,10,-0.0670767,,-0.179077
+complementary evaluation (LOYO); the main splits do not change,ML1,QIC,2018,train,0.112,0.792,365,True,561,561,False,10,0.0283634,,-0.0836366
+complementary evaluation (LOYO); the main splits do not change,ML2,QIC,2018,train,0.112,0.792,365,True,561,561,False,10,0.0930756,,-0.0189244
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.0162455,,-0.0957545
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.240445,,0.128445
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.601385,,0.489385
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.0228713,,-0.0891287
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QIC,2018,train,0.112,0.792,365,True,561,561,False,1,0.176421,,0.0644214
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QIC,2018,train,0.112,0.792,365,True,561,561,False,10,-0.101218,,-0.213218
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.654316,,0.893316
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.193645,,0.432645
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.536688,,0.775688
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.482696,,0.721696
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.479733,,0.718733
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.264692,,0.503692
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),QIC,2019,train,-0.239,0.792,365,True,348,561,True,10,-0.0500239,,0.188976
+complementary evaluation (LOYO); the main splits do not change,ML1,QIC,2019,train,-0.239,0.792,365,True,348,561,True,10,0.184172,,0.423172
+complementary evaluation (LOYO); the main splits do not change,ML2,QIC,2019,train,-0.239,0.792,365,True,348,561,True,10,-0.0257273,,0.213273
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.221527,,0.460527
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.264692,,0.503692
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.665118,,0.904118
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.717886,,0.956886
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,QIC,2019,train,-0.239,0.792,365,True,348,561,True,1,0.363908,,0.602908
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,QIC,2019,train,-0.239,0.792,365,True,348,561,True,10,-0.289726,,-0.0507264
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.129382,,0.656618
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.131086,,0.654914
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.291329,,0.494671
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.352175,,0.433825
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.352219,,0.433781
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.492678,,0.293322
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ANT,2005,train,-0.786,0.31,365,True,473,795,True,10,-0.272369,,0.513631
+complementary evaluation (LOYO); the main splits do not change,ML1,ANT,2005,train,-0.786,0.31,365,True,473,795,True,10,-0.35535,,0.43065
+complementary evaluation (LOYO); the main splits do not change,ML2,ANT,2005,train,-0.786,0.31,365,True,473,795,True,10,-0.25978,,0.52622
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.352175,,0.433825
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.492678,,0.293322
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.129373,,0.656627
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.341706,,0.444294
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ANT,2005,train,-0.786,0.31,365,True,473,795,True,1,-0.299473,,0.486527
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ANT,2005,train,-0.786,0.31,365,True,473,795,True,10,-0.222088,,0.563912
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML1,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,ML2,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ANT,2006,train,0.258,0.309,365,False,496,795,True,0,,NA: chosen COSIPY member has no student of this family,
+complementary evaluation (LOYO); the main splits do not change,DD (teacher-calibrated student),ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.799636,,-0.436636
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.481201,,-0.118201
+complementary evaluation (LOYO); the main splits do not change,L2_phaseT_c1phys,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.602331,,-0.239331
+complementary evaluation (LOYO); the main splits do not change,LUPI L1,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.851387,,-0.488387
+complementary evaluation (LOYO); the main splits do not change,LUPI L2,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.586168,,-0.223168
+complementary evaluation (LOYO); the main splits do not change,LUPI L2_annual,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.586168,,-0.223168
+complementary evaluation (LOYO); the main splits do not change,MBM student (XGBoost),ANT,2007,val,-0.363,0.309,365,True,319,795,True,10,-0.744797,,-0.381797
+complementary evaluation (LOYO); the main splits do not change,ML1,ANT,2007,val,-0.363,0.309,365,True,319,795,True,10,-0.85363,,-0.49063
+complementary evaluation (LOYO); the main splits do not change,ML2,ANT,2007,val,-0.363,0.309,365,True,319,795,True,10,-0.701875,,-0.338875
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual (main),ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.851387,,-0.488387
+complementary evaluation (LOYO); the main splits do not change,Oerlemans annual albedo_free,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.586168,,-0.223168
+complementary evaluation (LOYO); the main splits do not change,PDD (teacher-calibrated student),ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.758509,,-0.395509
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.677854,,-0.314854
+complementary evaluation (LOYO); the main splits do not change,annual_main_phaseT_c1phys,ANT,2007,val,-0.363,0.309,365,True,319,795,True,1,-0.700812,,-0.337812
+complementary evaluation (LOYO); the main splits do not change,six-glacier LSTM,ANT,2007,val,-0.363,0.309,365,True,319,795,True,10,-0.931927,,-0.568927

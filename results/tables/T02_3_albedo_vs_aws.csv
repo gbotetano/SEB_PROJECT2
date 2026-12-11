@@ -1,0 +1,429 @@
+code,split,obs_days,tropseb_control,model_class,family,teacher,albedo_definition,n_members,n_days,RMSE_median,RMSE_p10,RMSE_p90,bias_median,r_median
+AG,test,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),18,497,0.19,0.173,0.267,-0.074,0.357
+AG,test,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,497,0.193,0.193,0.193,-0.096,0.417
+AG,test,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),18,497,0.191,0.167,0.285,-0.04,0.434
+AG,test,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,497,0.17,0.162,0.207,0.004,0.442
+AG,test,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),18,497,0.182,0.177,0.184,0.007,0.423
+AG,test,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,497,0.178,0.178,0.178,-0.05,0.401
+AG,test,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),18,497,0.191,0.175,0.223,0.08,0.416
+AG,test,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,497,0.223,0.223,0.223,-0.11,0.409
+AG,test,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),18,497,0.211,0.197,0.24,0.019,0.424
+AG,test,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,497,0.223,0.223,0.223,-0.11,0.409
+AG,test,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),18,497,0.264,0.202,0.305,0.157,0.418
+AG,test,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),1,497,0.184,0.184,0.184,0.014,0.424
+AG,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),18,497,0.211,0.197,0.24,0.019,0.424
+AG,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),1,497,0.223,0.223,0.223,-0.11,0.409
+AG,test,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,497,0.178,0.178,0.178,-0.05,0.401
+AG,test,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),18,497,0.18,0.173,0.272,0.001,0.466
+AG,test,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,497,0.182,0.172,0.198,-0.047,0.457
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),18,497,0.19,0.173,0.267,-0.074,0.357
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,497,0.193,0.193,0.193,-0.096,0.417
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),18,497,0.191,0.167,0.285,-0.04,0.434
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,497,0.17,0.162,0.207,0.004,0.442
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),18,497,0.182,0.177,0.184,0.007,0.423
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,497,0.178,0.178,0.178,-0.05,0.401
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),18,497,0.191,0.175,0.223,0.08,0.416
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,497,0.223,0.223,0.223,-0.11,0.409
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),18,497,0.211,0.197,0.24,0.019,0.424
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,497,0.223,0.223,0.223,-0.11,0.409
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),18,497,0.264,0.202,0.305,0.157,0.418
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),1,497,0.184,0.184,0.184,0.014,0.424
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),18,497,0.211,0.197,0.24,0.019,0.424
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),1,497,0.223,0.223,0.223,-0.11,0.409
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,497,0.178,0.178,0.178,-0.05,0.401
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),18,497,0.18,0.173,0.272,0.001,0.466
+AG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,497,0.182,0.172,0.198,-0.047,0.457
+AG,val,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),18,460,0.185,0.162,0.237,-0.035,0.586
+AG,val,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,460,0.193,0.193,0.193,-0.094,0.587
+AG,val,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),18,460,0.196,0.181,0.29,-0.038,0.471
+AG,val,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,460,0.179,0.174,0.219,0.007,0.492
+AG,val,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),18,460,0.183,0.182,0.187,-0.005,0.53
+AG,val,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,460,0.19,0.19,0.19,-0.052,0.472
+AG,val,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),18,460,0.187,0.18,0.236,0.071,0.518
+AG,val,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,460,0.236,0.236,0.236,-0.121,0.519
+AG,val,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),18,460,0.223,0.209,0.263,0.011,0.476
+AG,val,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,460,0.236,0.236,0.236,-0.121,0.519
+AG,val,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),18,460,0.258,0.201,0.287,0.109,0.422
+AG,val,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),1,460,0.183,0.183,0.183,-0.005,0.541
+AG,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),18,460,0.223,0.209,0.263,0.011,0.476
+AG,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),1,460,0.236,0.236,0.236,-0.121,0.519
+AG,val,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,460,0.19,0.19,0.19,-0.052,0.472
+AG,val,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),18,460,0.197,0.181,0.288,0.024,0.54
+AG,val,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,460,0.189,0.182,0.203,-0.039,0.525
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),18,460,0.185,0.162,0.237,-0.035,0.586
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,460,0.193,0.193,0.193,-0.094,0.587
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),18,460,0.196,0.181,0.29,-0.038,0.471
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,460,0.179,0.174,0.219,0.007,0.492
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),18,460,0.183,0.182,0.187,-0.005,0.53
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,460,0.19,0.19,0.19,-0.052,0.472
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),18,460,0.187,0.18,0.236,0.071,0.518
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,460,0.236,0.236,0.236,-0.121,0.519
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),18,460,0.223,0.209,0.263,0.011,0.476
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),1,460,0.236,0.236,0.236,-0.121,0.519
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),18,460,0.258,0.201,0.287,0.109,0.422
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),1,460,0.183,0.183,0.183,-0.005,0.541
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),18,460,0.223,0.209,0.263,0.011,0.476
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),1,460,0.236,0.236,0.236,-0.121,0.519
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,460,0.19,0.19,0.19,-0.052,0.472
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),18,460,0.197,0.181,0.288,0.024,0.54
+AG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),18,460,0.189,0.182,0.203,-0.039,0.525
+ANT,test,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),12,209,0.165,0.133,0.324,0.032,0.133
+ANT,test,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,209,0.154,0.154,0.154,0.095,0.25
+ANT,test,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),1,209,0.213,0.213,0.213,-0.005,-0.03
+ANT,test,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),12,209,0.159,0.124,0.299,-0.0,0.176
+ANT,test,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,209,0.168,0.124,0.418,-0.026,0.236
+ANT,test,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),12,209,0.12,0.12,0.167,-0.005,0.31
+ANT,test,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,209,0.122,0.122,0.122,0.0,0.251
+ANT,test,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),12,209,0.155,0.128,0.388,0.016,0.232
+ANT,test,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,209,0.175,0.145,0.205,0.004,0.153
+ANT,test,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),12,209,0.136,0.125,0.391,-0.053,0.272
+ANT,test,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,209,0.175,0.145,0.205,0.004,0.153
+ANT,test,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),12,209,0.121,0.12,0.181,-0.009,0.254
+ANT,test,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),2,209,0.146,0.127,0.166,-0.022,0.127
+ANT,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),12,209,0.136,0.125,0.391,-0.053,0.272
+ANT,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),2,209,0.175,0.145,0.205,0.004,0.153
+ANT,test,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,209,0.123,0.123,0.123,0.005,0.245
+ANT,test,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),12,209,0.17,0.121,0.181,-0.044,0.038
+ANT,test,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,209,0.121,0.12,0.121,-0.007,0.27
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),12,209,0.165,0.133,0.324,0.032,0.133
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,209,0.154,0.154,0.154,0.095,0.25
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),1,209,0.213,0.213,0.213,-0.005,-0.03
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),12,209,0.159,0.124,0.299,-0.0,0.176
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,209,0.168,0.124,0.418,-0.026,0.236
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),12,209,0.12,0.12,0.167,-0.005,0.31
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,209,0.122,0.122,0.122,0.0,0.251
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),12,209,0.155,0.128,0.388,0.016,0.232
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,209,0.175,0.145,0.205,0.004,0.153
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),12,209,0.136,0.125,0.391,-0.053,0.272
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,209,0.175,0.145,0.205,0.004,0.153
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),12,209,0.121,0.12,0.181,-0.009,0.254
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),2,209,0.146,0.127,0.166,-0.022,0.127
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),12,209,0.136,0.125,0.391,-0.053,0.272
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),2,209,0.175,0.145,0.205,0.004,0.153
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,209,0.123,0.123,0.123,0.005,0.245
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),12,209,0.17,0.121,0.181,-0.044,0.038
+ANT,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,209,0.121,0.12,0.121,-0.007,0.27
+ANT,val,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),12,172,0.194,0.17,0.27,-0.065,0.523
+ANT,val,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,172,0.285,0.285,0.285,-0.078,0.396
+ANT,val,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),1,172,0.286,0.286,0.286,-0.087,0.324
+ANT,val,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),12,172,0.215,0.176,0.273,-0.064,0.371
+ANT,val,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,172,0.225,0.189,0.277,-0.044,0.211
+ANT,val,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),12,172,0.219,0.187,0.243,-0.101,0.419
+ANT,val,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,172,0.219,0.202,0.236,-0.038,0.119
+ANT,val,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),12,172,0.216,0.177,0.306,-0.041,0.283
+ANT,val,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,172,0.231,0.211,0.25,-0.035,0.25
+ANT,val,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),12,172,0.219,0.186,0.274,-0.032,0.103
+ANT,val,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,172,0.231,0.211,0.25,-0.035,0.25
+ANT,val,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),12,172,0.222,0.186,0.251,-0.103,0.338
+ANT,val,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),2,172,0.234,0.229,0.239,-0.064,0.109
+ANT,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),12,172,0.219,0.186,0.274,-0.032,0.103
+ANT,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),2,172,0.231,0.211,0.25,-0.035,0.25
+ANT,val,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,172,0.241,0.241,0.241,0.001,-0.183
+ANT,val,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),12,172,0.239,0.185,0.262,-0.101,0.339
+ANT,val,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,172,0.219,0.185,0.23,-0.103,0.421
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),12,172,0.194,0.17,0.27,-0.065,0.523
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,172,0.285,0.285,0.285,-0.078,0.396
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),1,172,0.286,0.286,0.286,-0.087,0.324
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),12,172,0.215,0.176,0.273,-0.064,0.371
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,172,0.225,0.189,0.277,-0.044,0.211
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),12,172,0.219,0.187,0.243,-0.101,0.419
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,172,0.219,0.202,0.236,-0.038,0.119
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),12,172,0.216,0.177,0.306,-0.041,0.283
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,172,0.231,0.211,0.25,-0.035,0.25
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),12,172,0.219,0.186,0.274,-0.032,0.103
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),2,172,0.231,0.211,0.25,-0.035,0.25
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),12,172,0.222,0.186,0.251,-0.103,0.338
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),2,172,0.234,0.229,0.239,-0.064,0.109
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),12,172,0.219,0.186,0.274,-0.032,0.103
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),2,172,0.231,0.211,0.25,-0.035,0.25
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,172,0.241,0.241,0.241,0.001,-0.183
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),12,172,0.239,0.185,0.262,-0.101,0.339
+ANT,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),12,172,0.219,0.185,0.23,-0.103,0.421
+QQG,test,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),1,269,0.237,0.237,0.237,0.149,0.37
+QQG,test,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,269,0.516,0.516,0.516,0.481,0.015
+QQG,test,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),4,269,0.497,0.472,0.506,0.46,0.024
+QQG,test,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),1,269,0.205,0.205,0.205,0.087,0.348
+QQG,test,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,269,0.199,0.199,0.199,0.004,0.264
+QQG,test,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),1,269,0.391,0.391,0.391,0.344,0.111
+QQG,test,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,269,0.397,0.389,0.398,0.35,0.041
+QQG,test,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),1,269,0.22,0.22,0.22,0.075,0.216
+QQG,test,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,269,0.497,0.474,0.502,0.459,0.104
+QQG,test,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),1,269,0.378,0.378,0.378,0.237,0.038
+QQG,test,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,269,0.228,0.228,0.372,-0.089,0.293
+QQG,test,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),1,269,0.295,0.295,0.295,0.194,0.211
+QQG,test,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),5,269,0.323,0.298,0.352,0.231,0.329
+QQG,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),1,269,0.378,0.378,0.378,0.237,0.038
+QQG,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),5,269,0.228,0.228,0.372,-0.089,0.293
+QQG,test,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,269,0.243,0.243,0.243,0.095,0.162
+QQG,test,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),1,269,0.322,0.322,0.322,0.216,0.1
+QQG,test,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,269,0.287,0.287,0.287,0.192,0.262
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),1,269,0.237,0.237,0.237,0.149,0.37
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,269,0.516,0.516,0.516,0.481,0.015
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),4,269,0.497,0.472,0.506,0.46,0.024
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),1,269,0.205,0.205,0.205,0.087,0.348
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,269,0.199,0.199,0.199,0.004,0.264
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),1,269,0.391,0.391,0.391,0.344,0.111
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,269,0.397,0.388,0.398,0.35,0.041
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),1,269,0.22,0.22,0.22,0.075,0.216
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,269,0.497,0.474,0.502,0.459,0.104
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),1,269,0.378,0.378,0.378,0.237,0.038
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,269,0.228,0.228,0.372,-0.089,0.293
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),1,269,0.295,0.295,0.295,0.194,0.211
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),5,269,0.323,0.298,0.352,0.231,0.329
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),1,269,0.378,0.378,0.378,0.237,0.038
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),5,269,0.228,0.228,0.372,-0.089,0.293
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,269,0.243,0.243,0.243,0.095,0.162
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),1,269,0.322,0.322,0.322,0.216,0.1
+QQG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,269,0.287,0.287,0.287,0.192,0.262
+QQG,val,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),1,261,0.196,0.196,0.196,0.021,0.293
+QQG,val,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,261,0.415,0.415,0.415,0.372,0.196
+QQG,val,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),4,261,0.397,0.375,0.402,0.351,0.205
+QQG,val,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),1,261,0.202,0.202,0.202,-0.045,0.24
+QQG,val,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,261,0.232,0.232,0.232,-0.106,0.246
+QQG,val,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),1,261,0.296,0.296,0.296,0.235,0.385
+QQG,val,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,261,0.303,0.296,0.304,0.241,0.369
+QQG,val,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),1,261,0.231,0.231,0.231,-0.07,0.106
+QQG,val,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,261,0.395,0.373,0.398,0.352,0.373
+QQG,val,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),1,261,0.256,0.256,0.256,0.184,0.597
+QQG,val,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,261,0.311,0.271,0.311,-0.167,0.122
+QQG,val,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),1,261,0.191,0.191,0.191,0.103,0.614
+QQG,val,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),5,261,0.258,0.199,0.305,0.205,0.554
+QQG,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),1,261,0.256,0.256,0.256,0.184,0.597
+QQG,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),5,261,0.311,0.271,0.311,-0.167,0.122
+QQG,val,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,261,0.318,0.318,0.318,0.096,-0.551
+QQG,val,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),1,261,0.211,0.211,0.211,0.155,0.672
+QQG,val,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,261,0.19,0.19,0.19,0.063,0.485
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),1,261,0.196,0.196,0.196,0.021,0.293
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,261,0.415,0.415,0.415,0.372,0.196
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),4,261,0.397,0.375,0.402,0.351,0.205
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),1,261,0.202,0.202,0.202,-0.045,0.24
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,261,0.232,0.232,0.232,-0.106,0.246
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),1,261,0.296,0.296,0.296,0.235,0.385
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,261,0.303,0.295,0.304,0.241,0.369
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),1,261,0.231,0.231,0.231,-0.07,0.106
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,261,0.395,0.373,0.398,0.352,0.373
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),1,261,0.256,0.256,0.256,0.184,0.597
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),5,261,0.311,0.271,0.311,-0.167,0.122
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),1,261,0.191,0.191,0.191,0.103,0.614
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),5,261,0.258,0.199,0.305,0.205,0.554
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),1,261,0.256,0.256,0.256,0.184,0.597
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),5,261,0.311,0.271,0.311,-0.167,0.122
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,261,0.318,0.318,0.318,0.096,-0.551
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),1,261,0.211,0.211,0.211,0.155,0.672
+QQG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),1,261,0.19,0.19,0.19,0.063,0.485
+SG,test,SG without flagged days (R1-R3),500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,110,0.549,0.164,0.597,0.529,0.18
+SG,test,SG without flagged days (R1-R3),500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,110,0.27,0.27,0.27,0.198,0.072
+SG,test,SG without flagged days (R1-R3),500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,110,0.321,0.176,0.583,0.206,0.002
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.546,0.161,0.575,0.525,0.071
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.538,0.197,0.573,0.518,0.074
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,110,0.512,0.507,0.515,0.49,0.045
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.512,0.507,0.515,0.49,0.051
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,110,0.534,0.202,0.595,0.513,0.066
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.535,0.314,0.58,0.515,0.06
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,110,0.503,0.162,0.512,0.481,-0.012
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,110,0.503,0.162,0.506,0.481,-0.014
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,110,0.327,0.327,0.327,0.24,0.094
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.495,0.161,0.504,0.473,0.121
+SG,test,SG without flagged days (R1-R3),500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.494,0.155,0.504,0.472,0.145
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,110,0.549,0.164,0.597,0.529,0.18
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,110,0.27,0.27,0.27,0.198,0.072
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,110,0.321,0.176,0.583,0.206,0.002
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.546,0.161,0.575,0.525,0.071
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.538,0.197,0.573,0.518,0.074
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,110,0.512,0.507,0.515,0.49,0.045
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.512,0.507,0.515,0.49,0.051
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,110,0.534,0.202,0.595,0.513,0.066
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.535,0.314,0.58,0.515,0.06
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,110,0.503,0.162,0.512,0.481,-0.012
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,110,0.503,0.162,0.506,0.481,-0.014
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,110,0.327,0.327,0.327,0.24,0.094
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.495,0.161,0.504,0.473,0.121
+SG,test,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.494,0.155,0.504,0.472,0.145
+SG,test,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,110,0.549,0.164,0.597,0.529,0.18
+SG,test,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,110,0.27,0.27,0.27,0.198,0.072
+SG,test,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,110,0.321,0.176,0.583,0.206,0.002
+SG,test,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.546,0.161,0.575,0.525,0.071
+SG,test,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.538,0.197,0.573,0.518,0.074
+SG,test,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,110,0.512,0.507,0.515,0.49,0.045
+SG,test,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.512,0.507,0.515,0.49,0.051
+SG,test,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,110,0.534,0.202,0.595,0.513,0.066
+SG,test,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.535,0.314,0.58,0.515,0.06
+SG,test,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,110,0.503,0.162,0.512,0.481,-0.012
+SG,test,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,110,0.503,0.162,0.506,0.481,-0.014
+SG,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,110,0.327,0.327,0.327,0.24,0.094
+SG,test,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.495,0.161,0.504,0.473,0.121
+SG,test,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.494,0.155,0.504,0.472,0.145
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,110,0.549,0.164,0.597,0.529,0.18
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,110,0.27,0.27,0.27,0.198,0.072
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,110,0.321,0.176,0.583,0.206,0.002
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.546,0.161,0.575,0.525,0.071
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.538,0.197,0.573,0.518,0.074
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,110,0.512,0.507,0.515,0.49,0.045
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.512,0.507,0.515,0.49,0.051
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,110,0.534,0.202,0.595,0.513,0.066
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.535,0.314,0.58,0.515,0.06
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,110,0.503,0.162,0.512,0.481,-0.012
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,110,0.503,0.162,0.506,0.481,-0.014
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,110,0.37,0.151,0.595,0.333,0.068
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,110,0.151,0.148,0.193,-0.035,0.091
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,110,0.327,0.327,0.327,0.24,0.094
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,110,0.495,0.161,0.504,0.473,0.121
+SG,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,110,0.494,0.155,0.504,0.472,0.145
+SG,val,SG without flagged days (R1-R3),500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,66,0.198,0.151,0.253,0.031,0.69
+SG,val,SG without flagged days (R1-R3),500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,66,0.122,0.122,0.122,-0.052,0.713
+SG,val,SG without flagged days (R1-R3),500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,66,0.222,0.151,0.321,-0.147,0.74
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,66,0.221,0.18,0.289,0.021,0.63
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,66,0.217,0.154,0.298,0.025,0.625
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,66,0.188,0.165,0.256,0.075,0.635
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,66,0.168,0.163,0.194,0.027,0.656
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,66,0.184,0.144,0.282,0.005,0.399
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,66,0.228,0.19,0.251,0.035,0.623
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,66,0.266,0.132,0.351,0.075,0.058
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,66,0.314,0.282,0.396,-0.29,0.099
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,66,0.254,0.176,0.273,0.115,0.077
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,66,0.18,0.176,0.274,-0.034,0.656
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,66,0.266,0.132,0.351,0.075,0.058
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,66,0.314,0.282,0.396,-0.29,0.099
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,66,0.215,0.215,0.215,-0.006,0.235
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,66,0.243,0.182,0.313,0.098,0.147
+SG,val,SG without flagged days (R1-R3),500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,66,0.245,0.188,0.294,0.098,0.147
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,66,0.198,0.151,0.253,0.031,0.69
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,66,0.122,0.122,0.122,-0.052,0.713
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,66,0.222,0.151,0.321,-0.147,0.74
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,66,0.221,0.18,0.289,0.021,0.63
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,66,0.217,0.154,0.298,0.025,0.625
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,66,0.188,0.165,0.256,0.075,0.635
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,66,0.168,0.163,0.194,0.027,0.656
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,66,0.184,0.144,0.282,0.005,0.399
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,66,0.228,0.19,0.251,0.035,0.623
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,66,0.266,0.132,0.351,0.075,0.058
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,66,0.314,0.282,0.396,-0.29,0.099
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,66,0.254,0.176,0.273,0.115,0.077
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,66,0.18,0.176,0.274,-0.034,0.656
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,66,0.266,0.132,0.351,0.075,0.058
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,66,0.314,0.282,0.396,-0.29,0.099
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,66,0.215,0.215,0.215,-0.006,0.235
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,66,0.243,0.182,0.313,0.098,0.147
+SG,val,SG without flagged days (R1-R3),c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,66,0.245,0.188,0.294,0.098,0.147
+SG,val,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,96,0.202,0.162,0.251,0.078,0.678
+SG,val,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,96,0.132,0.132,0.132,-0.018,0.607
+SG,val,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,96,0.215,0.155,0.305,-0.116,0.593
+SG,val,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,96,0.264,0.185,0.309,-0.011,0.227
+SG,val,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,96,0.265,0.163,0.325,0.029,0.165
+SG,val,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,96,0.227,0.177,0.3,0.123,0.418
+SG,val,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,96,0.184,0.18,0.265,0.056,0.539
+SG,val,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,96,0.188,0.161,0.338,-0.017,0.177
+SG,val,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,96,0.26,0.207,0.308,0.005,0.512
+SG,val,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,96,0.298,0.152,0.379,0.105,-0.019
+SG,val,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,96,0.298,0.269,0.375,-0.256,0.034
+SG,val,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,96,0.263,0.188,0.3,0.173,0.018
+SG,val,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,96,0.191,0.191,0.257,-0.05,0.511
+SG,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,96,0.298,0.152,0.379,0.105,-0.019
+SG,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,96,0.298,0.269,0.375,-0.256,0.034
+SG,val,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,96,0.25,0.25,0.25,0.052,0.086
+SG,val,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,96,0.286,0.201,0.299,0.153,0.05
+SG,val,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,96,0.28,0.216,0.297,0.146,0.051
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),28,96,0.202,0.162,0.251,0.078,0.678
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,96,0.132,0.132,0.132,-0.018,0.607
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),6,96,0.215,0.155,0.305,-0.116,0.593
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),28,96,0.264,0.185,0.309,-0.011,0.227
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,96,0.265,0.163,0.325,0.029,0.165
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),28,96,0.227,0.177,0.3,0.123,0.418
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,96,0.184,0.18,0.265,0.056,0.539
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),28,96,0.188,0.161,0.338,-0.017,0.177
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,96,0.26,0.207,0.308,0.005,0.512
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),28,96,0.298,0.152,0.379,0.105,-0.019
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),7,96,0.298,0.269,0.375,-0.256,0.034
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),28,96,0.263,0.188,0.3,0.173,0.018
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),7,96,0.191,0.191,0.257,-0.05,0.511
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),28,96,0.298,0.152,0.379,0.105,-0.019
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),7,96,0.298,0.269,0.375,-0.256,0.034
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,96,0.25,0.25,0.25,0.052,0.086
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),28,96,0.286,0.201,0.299,0.153,0.05
+SG,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),28,96,0.28,0.216,0.297,0.146,0.051
+ZON,test,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),7,153,0.165,0.164,0.172,0.037,0.419
+ZON,test,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,153,0.208,0.208,0.208,-0.151,0.773
+ZON,test,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),3,153,0.272,0.234,0.303,-0.169,0.622
+ZON,test,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),7,153,0.204,0.168,0.338,0.11,0.57
+ZON,test,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,153,0.334,0.274,0.349,0.303,0.739
+ZON,test,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),7,153,0.306,0.263,0.312,0.269,0.683
+ZON,test,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,153,0.193,0.188,0.278,-0.107,0.517
+ZON,test,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),7,153,0.182,0.173,0.338,0.105,0.526
+ZON,test,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,153,0.239,0.157,0.339,0.172,0.618
+ZON,test,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),7,153,0.244,0.168,0.286,0.197,0.719
+ZON,test,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,153,0.162,0.161,0.197,0.083,0.526
+ZON,test,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),7,153,0.303,0.264,0.312,0.266,0.698
+ZON,test,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),4,153,0.189,0.189,0.189,-0.127,0.533
+ZON,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),7,153,0.244,0.168,0.286,0.197,0.719
+ZON,test,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),4,153,0.162,0.161,0.197,0.083,0.526
+ZON,test,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,153,0.305,0.305,0.305,0.267,0.678
+ZON,test,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),7,153,0.303,0.203,0.312,0.266,0.602
+ZON,test,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,153,0.303,0.207,0.307,0.266,0.725
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),7,153,0.165,0.164,0.172,0.037,0.419
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,153,0.208,0.208,0.208,-0.151,0.773
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),3,153,0.272,0.234,0.303,-0.169,0.622
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),7,153,0.204,0.168,0.338,0.11,0.57
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,153,0.334,0.274,0.349,0.303,0.739
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),7,153,0.306,0.263,0.312,0.269,0.683
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,153,0.193,0.188,0.278,-0.107,0.517
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),7,153,0.182,0.173,0.338,0.105,0.526
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,153,0.239,0.157,0.339,0.172,0.618
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),7,153,0.244,0.168,0.286,0.197,0.719
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,153,0.162,0.161,0.197,0.083,0.526
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),7,153,0.303,0.264,0.312,0.266,0.698
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),4,153,0.189,0.189,0.189,-0.127,0.533
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),7,153,0.244,0.168,0.286,0.197,0.719
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),4,153,0.162,0.161,0.197,0.083,0.526
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,153,0.305,0.305,0.305,0.267,0.678
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),7,153,0.303,0.203,0.312,0.266,0.602
+ZON,test,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,153,0.303,0.207,0.307,0.266,0.725
+ZON,val,all usable days,500 m all members,COSIPY,COSIPY,-,11-14 h mean (hourly model),7,805,0.232,0.224,0.239,-0.011,0.302
+ZON,val,all usable days,500 m all members,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,805,0.28,0.28,0.28,-0.188,0.551
+ZON,val,all usable days,500 m all members,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),3,805,0.348,0.298,0.372,-0.198,0.447
+ZON,val,all usable days,500 m all members,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),7,805,0.242,0.211,0.358,0.052,0.506
+ZON,val,all usable days,500 m all members,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,805,0.348,0.299,0.35,0.264,0.518
+ZON,val,all usable days,500 m all members,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),7,805,0.326,0.325,0.329,0.239,0.546
+ZON,val,all usable days,500 m all members,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,805,0.25,0.228,0.313,-0.056,0.536
+ZON,val,all usable days,500 m all members,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),7,805,0.233,0.216,0.358,0.059,0.514
+ZON,val,all usable days,500 m all members,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,805,0.302,0.234,0.357,0.148,0.442
+ZON,val,all usable days,500 m all members,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),7,805,0.297,0.253,0.337,0.201,0.498
+ZON,val,all usable days,500 m all members,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,805,0.229,0.213,0.257,0.056,0.39
+ZON,val,all usable days,500 m all members,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),7,805,0.319,0.302,0.33,0.23,0.545
+ZON,val,all usable days,500 m all members,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),4,805,0.26,0.26,0.26,-0.129,0.39
+ZON,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),7,805,0.297,0.253,0.337,0.201,0.498
+ZON,val,all usable days,500 m all members,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),4,805,0.229,0.213,0.257,0.056,0.39
+ZON,val,all usable days,500 m all members,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,805,0.319,0.319,0.319,0.23,0.547
+ZON,val,all usable days,500 m all members,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),7,805,0.313,0.282,0.33,0.224,0.504
+ZON,val,all usable days,500 m all members,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,805,0.313,0.284,0.324,0.224,0.547
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,COSIPY,COSIPY,-,11-14 h mean (hourly model),7,805,0.232,0.224,0.239,-0.011,0.302
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB main,-,11-14 h mean (hourly model),1,805,0.28,0.28,0.28,-0.188,0.551
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,TropSEB,TropSEB set (non-main),-,11-14 h mean (hourly model),3,805,0.348,0.298,0.372,-0.198,0.447
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT,COSIPY,daily value (no 11-14 h),7,805,0.242,0.211,0.358,0.052,0.506
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,L2_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,805,0.348,0.299,0.35,0.264,0.518
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1,COSIPY,daily value (no 11-14 h),7,805,0.326,0.325,0.329,0.239,0.546
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L1 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,805,0.25,0.228,0.313,-0.056,0.536
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2,COSIPY,daily value (no 11-14 h),7,805,0.233,0.216,0.358,0.059,0.514
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2 (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,805,0.302,0.234,0.357,0.148,0.442
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual,COSIPY,daily value (no 11-14 h),7,805,0.297,0.253,0.337,0.201,0.498
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,LUPI L2_annual (TropSEB teacher),TropSEB,daily value (no 11-14 h),4,805,0.229,0.213,0.257,0.056,0.39
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),COSIPY,daily value (no 11-14 h),7,805,0.319,0.302,0.33,0.23,0.545
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual (main),TropSEB,daily value (no 11-14 h),4,805,0.26,0.26,0.26,-0.129,0.39
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,COSIPY,daily value (no 11-14 h),7,805,0.297,0.253,0.337,0.201,0.498
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans annual albedo_free,TropSEB,daily value (no 11-14 h),4,805,0.229,0.213,0.257,0.056,0.39
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,Oerlemans main (obs-calibrated),obs,daily value (no 11-14 h),1,805,0.319,0.319,0.319,0.23,0.547
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT,COSIPY,daily value (no 11-14 h),7,805,0.313,0.282,0.33,0.224,0.504
+ZON,val,all usable days,c150 legacy (set of SG/QQG/QIC/ANT 150 m) - sensitivity,structured student,annual_main_phaseT_c1phys,COSIPY,daily value (no 11-14 h),7,805,0.313,0.284,0.324,0.224,0.547

@@ -1,0 +1,13 @@
+variable,split,COSIPY,TropSEB
+Ts_mean,test,1.278,
+Ts_mean,train,1.389,1.791
+Ts_mean,val,1.0,1.725
+Ts_night,test,2.204,
+Ts_night,train,2.212,2.356
+Ts_night,val,1.72,2.094
+albedo_noon,test,0.18,
+albedo_noon,train,0.232,0.271
+albedo_noon,val,0.203,0.258
+dh_m,test,0.05,
+dh_m,train,0.017,0.016
+dh_m,val,0.041,0.041

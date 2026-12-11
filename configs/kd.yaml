@@ -1,0 +1,5 @@
+# Experiment: knowledge distillation from the outputs of the teacher (hourly students; classic KD = soft targets from the teacher outputs).
+lupi_kd_weight: {results: results/course_req/e/, note: weight of the daily teacher term in the LUPI loss (0.5, 1, 2), 10 starts}
+kd_classic: {results: results/exploratory/kd_classic/, status: exploratory, not part of the manuscript}
+kd_vs_no_kd: {results: results/obs_accuracy/5c_kd_vs_nokd_paired.csv}
+notebook: notebooks/05_students_climate.ipynb

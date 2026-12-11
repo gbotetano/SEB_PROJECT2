@@ -1,0 +1,7 @@
+# Experiment: KD + forcing ("student with climate"): ForcingNet (LSTM 1 x 32 on T and P) predicts the station forcing (RH, U, SW down, LW down);
+# the student runs with that forcing; variants with frozen forcing; does the student invent the climate?
+forcingnet: {scripts: [src/models/forcingnet_v8.py, src/models/forcingnet_v8b.py, src/models/forcingnet_v8c.py], run: make train_forcingnet,
+             seeds: forcingnet of configs/seeds.yaml, codes: [ZON, AG, SG, QQG, ANT, QIC]}
+hourly_climate_student: {results: results/hourly_climate_student/, large_series: release asset results_large_SEB_PROJECT2.zip}
+students_tropseb: {results: results/students_tropseb/ (HRU maps)}
+notebook: notebooks/05_students_climate.ipynb

@@ -1,0 +1,8 @@
+code,n_members,n_parametric_set,train_rmse_median,val_rmse_median,dSMB_T2_median
+AG,1,1,0.253,0.562,-7.385
+ANT,2,2,0.279,0.258,-7.059
+QIC,2,2,0.487,,-14.459
+QQG,5,5,1.273,,-4.393
+SG,7,7,0.837,,-6.11
+YAN,1,1,0.198,0.211,-10.332
+ZON,4,4,0.525,0.474,-5.009

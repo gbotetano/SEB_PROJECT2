@@ -1,0 +1,5 @@
+network,params_state_dict,MACs_per_day,bytes_float32
+"ML1 (LSTM, per glacier x member, ml_student_v3 STOP=train15n, P0b)",4641,1588512,18564
+"ML2 (dense, per glacier x member, ml_student_v3 STOP=train15n, P0b)",1377,1312,5508
+"ML1 multi-glacier (LSTM, leave-one-glacier-out, trained on 6 glaciers, ml_multi_e200 config)",6561,2289312,26244
+"ForcingNet v8c (LSTM, hourly, per glacier; 6 glaciers ZON AG SG QQG ANT QIC)",5892,135168,23568
